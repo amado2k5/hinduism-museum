@@ -1,0 +1,969 @@
+{
+ "religion": "hinduism",
+ "note": "Titles and other strings are the museums' own, copied as found. Manifest lines: /Volumes/LaCie/religion-museums/manifests/ (met, walters, cleveland, artic).",
+ "count": 16,
+ "figure_free_true": 3,
+ "figure_free_unsure": 5,
+ "without_holy_figure_flag": 8,
+ "objects": [
+  {
+   "museum": "Cleveland Museum of Art",
+   "catalogue_id": "114295",
+   "accession": "1933.503",
+   "title": "Page from the Prasnapradipa, a Hindu Astrology Text",
+   "object_name": "Manuscript",
+   "date_text": "c. 1700s",
+   "begin_year": 1700,
+   "end_year": 1799,
+   "culture_place": [
+    "Western India"
+   ],
+   "medium": "ink on paper",
+   "dimensions": "Overall: 11.1 x 26.6 cm (4 3/8 x 10 1/2 in.)",
+   "credit_line": "Edward L. Whittemore Fund",
+   "provenance": [
+    {
+     "description": "(Ananda K. Coomaraswamy [1877–1947] sold to the Cleveland Museum of Art)",
+     "date": "?–1933"
+    },
+    {
+     "description": "The Cleveland Museum of Art, Cleveland, OH",
+     "date": "1933–"
+    }
+   ],
+   "image_urls": [
+    "https://openaccess-cdn.clevelandart.org/1933.503/1933.503_web.jpg",
+    "https://openaccess-cdn.clevelandart.org/1933.503/1933.503_print.jpg",
+    "https://openaccess-cdn.clevelandart.org/1933.503/1933.503_full.tif"
+   ],
+   "public_domain": "CC0",
+   "object_url": "https://clevelandart.org/art/1933.503",
+   "inscriptions": null,
+   "marks": {
+    "hinduism": []
+   },
+   "no_preview_in_candidates": {
+    "hinduism": false
+   },
+   "flags": [],
+   "figure_free": "unsure",
+   "flags_basis": "the words of the record and the candidate marks; NO picture has been looked at",
+   "region_group_scout": "Western India",
+   "scout_note": "Astrology text page; the fields copied do not say whether it has pictures.",
+   "source": {
+    "file": "/Volumes/LaCie/religion-museums/datasets/museums/cleveland-data.json",
+    "record": "element with id = 114295",
+    "fields": {
+     "accession": "accession_number",
+     "title": "title",
+     "object_name": "type",
+     "date_text": "creation_date",
+     "begin_year": "creation_date_earliest",
+     "end_year": "creation_date_latest",
+     "culture_place": "culture",
+     "medium": "technique",
+     "dimensions": "measurements",
+     "credit_line": "creditline",
+     "provenance": "provenance[].description, .date",
+     "public_domain": "share_license_status",
+     "object_url": "url",
+     "image_urls": "images.*.url"
+    }
+   }
+  },
+  {
+   "museum": "Cleveland Museum of Art",
+   "catalogue_id": "114251",
+   "accession": "1933.492",
+   "title": "Pages from Ramayana",
+   "object_name": "Manuscript",
+   "date_text": "1800s",
+   "begin_year": 1800,
+   "end_year": 1900,
+   "culture_place": [
+    "Java"
+   ],
+   "medium": "ink on paper",
+   "dimensions": "Overall: 32.6 x 21 cm (12 13/16 x 8 1/4 in.)",
+   "credit_line": "Edward L. Whittemore Fund",
+   "provenance": null,
+   "image_urls": [
+    "https://openaccess-cdn.clevelandart.org/1933.492/1933.492_web.jpg",
+    "https://openaccess-cdn.clevelandart.org/1933.492/1933.492_print.jpg",
+    "https://openaccess-cdn.clevelandart.org/1933.492/1933.492_full.tif"
+   ],
+   "public_domain": "CC0",
+   "object_url": "https://clevelandart.org/art/1933.492",
+   "inscriptions": null,
+   "marks": {
+    "hinduism": []
+   },
+   "no_preview_in_candidates": {
+    "hinduism": false
+   },
+   "flags": [],
+   "figure_free": "unsure",
+   "flags_basis": "the words of the record and the candidate marks; NO picture has been looked at",
+   "region_group_scout": "Java",
+   "scout_note": "Manuscript pages; pictures not looked at.",
+   "source": {
+    "file": "/Volumes/LaCie/religion-museums/datasets/museums/cleveland-data.json",
+    "record": "element with id = 114251",
+    "fields": {
+     "accession": "accession_number",
+     "title": "title",
+     "object_name": "type",
+     "date_text": "creation_date",
+     "begin_year": "creation_date_earliest",
+     "end_year": "creation_date_latest",
+     "culture_place": "culture",
+     "medium": "technique",
+     "dimensions": "measurements",
+     "credit_line": "creditline",
+     "provenance": "provenance[].description, .date",
+     "public_domain": "share_license_status",
+     "object_url": "url",
+     "image_urls": "images.*.url"
+    }
+   }
+  },
+  {
+   "museum": "Art Institute of Chicago",
+   "catalogue_id": "130648",
+   "accession": "2016.425a-c",
+   "title": "<em>Linga</em> with Adorned Base",
+   "object_name": "Religious/Ritual Object",
+   "date_text": "Angkor period, 12th–13th century or later",
+   "begin_year": 1100,
+   "end_year": 1960,
+   "culture_place": "Southeast Asia",
+   "medium": "Bronze and Stone",
+   "dimensions": "24.6 x 17.5 x 17.5 cm (9 11/16 x 6 7/8 x 6 7/8 in.)\nBase: 8.7 x 17.5 x 17.5 cm (3 7/16 x 6 7/8 x 6 7/8 in.) Top: 15.9 x 17.0 x 17.5 cm (6 1/4 x 6 11/16 x 6 7/8 in.)",
+   "credit_line": "Gift of Marilynn B. Alsdorf",
+   "provenance": "With Spink & Son, London, by 1966. With James W. Alsdorf (1913–1990) and Marilynn B. Alsdorf (1925–2019), Winnetka, IL, by April 7, 1983 [on long-term loan at the Art Institute of Chicago, 1983]; by descent to Marilynn B. Alsdorf, Chicago, IL, 1990 [publicly promised as a gift to the Art Institute of Chicago, 1997; signed a promised gift agreement for the work, Mar. 11, 2002 and April 23, 2008]; given to the Art Institute of Chicago, Nov. 15, 2016.",
+   "image_urls": [],
+   "public_domain": true,
+   "object_url": "https://api.artic.edu/api/v1/artworks/130648",
+   "object_url_web_constructed": "https://www.artic.edu/artworks/130648",
+   "image_id": null,
+   "record_licence_text": null,
+   "archive_member": "artic-api-data/json/artworks/130648.json",
+   "picture_note": "artic.edu answers picture requests with a bot check (HARVEST-STATUS.md, 26 Dec): pictures not to be fetched",
+   "marks": {
+    "hinduism": []
+   },
+   "no_preview_in_candidates": {
+    "hinduism": false
+   },
+   "flags": [],
+   "figure_free": true,
+   "flags_basis": "the words of the record and the candidate marks; NO picture has been looked at",
+   "region_group_scout": "Thailand or Cambodia",
+   "scout_note": "A linga: an aniconic sacred emblem of Shiva; give it the respect given to an image.",
+   "source": {
+    "file": "/Volumes/LaCie/religion-museums/datasets/museums/artic-api-data.tar.bz2",
+    "record": "json/artworks member with id = 130648",
+    "fields": {
+     "accession": "main_reference_number",
+     "title": "title",
+     "object_name": "artwork_type_title",
+     "date_text": "date_display",
+     "begin_year": "date_start",
+     "end_year": "date_end",
+     "culture_place": "place_of_origin",
+     "medium": "medium_display",
+     "dimensions": "dimensions",
+     "credit_line": "credit_line",
+     "provenance": "provenance_text",
+     "public_domain": "is_public_domain",
+     "object_url": "api_link",
+     "image_urls": "image_id (identifier only)"
+    }
+   }
+  },
+  {
+   "museum": "The Metropolitan Museum of Art",
+   "catalogue_id": "37447",
+   "accession": "1987.142.332",
+   "title": null,
+   "object_name": "Linga",
+   "date_text": "11th–12th century(?)",
+   "begin_year": "1000",
+   "end_year": "1199",
+   "culture_place": {
+    "Culture": "Nepal (Kathmandu Valley)"
+   },
+   "medium": "Bronze",
+   "dimensions": "H. 3 3/16 in. (8.1 cm)",
+   "credit_line": "Samuel Eilenberg Collection, Gift of Samuel Eilenberg, 1987",
+   "provenance": null,
+   "image_urls": [],
+   "public_domain": "True",
+   "object_url": "http://www.metmuseum.org/art/collection/search/37447",
+   "tags": null,
+   "classification": "Sculpture",
+   "marks": {
+    "hinduism": []
+   },
+   "no_preview_in_candidates": {
+    "hinduism": false
+   },
+   "flags": [],
+   "figure_free": true,
+   "flags_basis": "the words of the record and the candidate marks; NO picture has been looked at",
+   "region_group_scout": "Nepal",
+   "scout_note": "Linga: sacred emblem.",
+   "source": {
+    "file": "/Volumes/LaCie/religion-museums/datasets/museums/MetObjects.csv",
+    "record": "row with Object ID = 37447",
+    "fields": {
+     "accession": "Object Number",
+     "title": "Title",
+     "object_name": "Object Name",
+     "date_text": "Object Date",
+     "begin_year": "Object Begin Date",
+     "end_year": "Object End Date",
+     "culture_place": "Culture / Period / City / Country / Region",
+     "medium": "Medium",
+     "dimensions": "Dimensions",
+     "credit_line": "Credit Line",
+     "provenance": "(none in the CSV)",
+     "public_domain": "Is Public Domain",
+     "object_url": "Link Resource",
+     "image_urls": "(none in the CSV)"
+    }
+   }
+  },
+  {
+   "museum": "The Metropolitan Museum of Art",
+   "catalogue_id": "38249",
+   "accession": "1987.425",
+   "title": null,
+   "object_name": "Linga",
+   "date_text": "8th century or earlier",
+   "begin_year": "700",
+   "end_year": "799",
+   "culture_place": {
+    "Culture": "India (Jammu and Kashmir, ancient kingdom of Kashmir)"
+   },
+   "medium": "Stone",
+   "dimensions": "H. 2 1/2 in. (6.4 cm); W. (incl. base) 3 7/8 in. (9.7 cm)",
+   "credit_line": "Gift of John Siudmak, 1987",
+   "provenance": null,
+   "image_urls": [],
+   "public_domain": "True",
+   "object_url": "http://www.metmuseum.org/art/collection/search/38249",
+   "tags": "Kashmir",
+   "classification": "Sculpture",
+   "marks": {
+    "hinduism": []
+   },
+   "no_preview_in_candidates": {
+    "hinduism": false
+   },
+   "flags": [],
+   "figure_free": "unsure",
+   "flags_basis": "the words of the record and the candidate marks; NO picture has been looked at",
+   "region_group_scout": "Kashmir",
+   "scout_note": "Linga: sacred emblem.",
+   "source": {
+    "file": "/Volumes/LaCie/religion-museums/datasets/museums/MetObjects.csv",
+    "record": "row with Object ID = 38249",
+    "fields": {
+     "accession": "Object Number",
+     "title": "Title",
+     "object_name": "Object Name",
+     "date_text": "Object Date",
+     "begin_year": "Object Begin Date",
+     "end_year": "Object End Date",
+     "culture_place": "Culture / Period / City / Country / Region",
+     "medium": "Medium",
+     "dimensions": "Dimensions",
+     "credit_line": "Credit Line",
+     "provenance": "(none in the CSV)",
+     "public_domain": "Is Public Domain",
+     "object_url": "Link Resource",
+     "image_urls": "(none in the CSV)"
+    }
+   }
+  },
+  {
+   "museum": "The Metropolitan Museum of Art",
+   "catalogue_id": "50096",
+   "accession": "1998.544.264",
+   "title": null,
+   "object_name": "Linga",
+   "date_text": "Second half of the 8th–second half of the 10th century",
+   "begin_year": "750",
+   "end_year": "999",
+   "culture_place": {
+    "Culture": "Indonesia (Java)",
+    "Period": "Central Javanese period"
+   },
+   "medium": "Gold",
+   "dimensions": "H. 1 in. (2.5 cm)",
+   "credit_line": "The Samuel Eilenberg-Jonathan P. Rosen Collection of Indonesian Gold, Bequest of Samuel Eilenberg and Gift of Jonathan P. Rosen, 1998",
+   "provenance": null,
+   "image_urls": [],
+   "public_domain": "True",
+   "object_url": "http://www.metmuseum.org/art/collection/search/50096",
+   "tags": null,
+   "classification": "Metalwork",
+   "marks": {
+    "hinduism": []
+   },
+   "no_preview_in_candidates": {
+    "hinduism": false
+   },
+   "flags": [],
+   "figure_free": true,
+   "flags_basis": "the words of the record and the candidate marks; NO picture has been looked at",
+   "region_group_scout": "Java",
+   "scout_note": "Linga: sacred emblem.",
+   "source": {
+    "file": "/Volumes/LaCie/religion-museums/datasets/museums/MetObjects.csv",
+    "record": "row with Object ID = 50096",
+    "fields": {
+     "accession": "Object Number",
+     "title": "Title",
+     "object_name": "Object Name",
+     "date_text": "Object Date",
+     "begin_year": "Object Begin Date",
+     "end_year": "Object End Date",
+     "culture_place": "Culture / Period / City / Country / Region",
+     "medium": "Medium",
+     "dimensions": "Dimensions",
+     "credit_line": "Credit Line",
+     "provenance": "(none in the CSV)",
+     "public_domain": "Is Public Domain",
+     "object_url": "Link Resource",
+     "image_urls": "(none in the CSV)"
+    }
+   }
+  },
+  {
+   "museum": "The Metropolitan Museum of Art",
+   "catalogue_id": "810836",
+   "accession": "2019.452.1",
+   "title": null,
+   "object_name": "Temple hanging",
+   "date_text": "Late 18th century",
+   "begin_year": "1767",
+   "end_year": "1799",
+   "culture_place": {
+    "Culture": "India, Rajasthan"
+   },
+   "medium": "Painted pigments (kalamkari) and glued gold on cotton",
+   "dimensions": "24 in. × 10 ft. 7 3/16 in. (61 × 323 cm)",
+   "credit_line": "Gift of Yukikazu and Kimiko Iwasa, in memory of Seizaburo and Shizuko Iwasa, 2019",
+   "provenance": null,
+   "image_urls": [],
+   "public_domain": "True",
+   "object_url": "http://www.metmuseum.org/art/collection/search/810836",
+   "tags": null,
+   "classification": "Textiles-Painted",
+   "marks": {
+    "hinduism": [],
+    "buddhism": []
+   },
+   "no_preview_in_candidates": {
+    "hinduism": false,
+    "buddhism": false
+   },
+   "flags": [],
+   "figure_free": "unsure",
+   "flags_basis": "the words of the record and the candidate marks; NO picture has been looked at",
+   "region_group_scout": "Rajasthan",
+   "scout_note": "'Temple hanging'; the screen rated it weak (no Hindu word): what it shows and whether it is Hindu is not stated in the fields copied. LOOK before use.",
+   "source": {
+    "file": "/Volumes/LaCie/religion-museums/datasets/museums/MetObjects.csv",
+    "record": "row with Object ID = 810836",
+    "fields": {
+     "accession": "Object Number",
+     "title": "Title",
+     "object_name": "Object Name",
+     "date_text": "Object Date",
+     "begin_year": "Object Begin Date",
+     "end_year": "Object End Date",
+     "culture_place": "Culture / Period / City / Country / Region",
+     "medium": "Medium",
+     "dimensions": "Dimensions",
+     "credit_line": "Credit Line",
+     "provenance": "(none in the CSV)",
+     "public_domain": "Is Public Domain",
+     "object_url": "Link Resource",
+     "image_urls": "(none in the CSV)"
+    }
+   }
+  },
+  {
+   "museum": "The Metropolitan Museum of Art",
+   "catalogue_id": "266095",
+   "accession": "1989.1033",
+   "title": "Juggernaut Car, Madras",
+   "object_name": "Photograph",
+   "date_text": "1850s",
+   "begin_year": "1850",
+   "end_year": "1859",
+   "culture_place": {},
+   "medium": "Salted paper print from paper negative",
+   "dimensions": "Image: 23.9 x 18.3 cm (9 7/16 x 7 3/16 in.)",
+   "credit_line": "Purchase, Cynthia Hazen Polsky Gift and The Horace W. Goldsmith Foundation Gift through Joyce and Robert Menschel, 1989",
+   "provenance": null,
+   "image_urls": [],
+   "public_domain": "True",
+   "object_url": "http://www.metmuseum.org/art/collection/search/266095",
+   "tags": "Men|Hinduism|Chariots",
+   "classification": "Photographs",
+   "marks": {
+    "hinduism": []
+   },
+   "no_preview_in_candidates": {
+    "hinduism": false
+   },
+   "flags": [],
+   "figure_free": "unsure",
+   "flags_basis": "the words of the record and the candidate marks; NO picture has been looked at",
+   "region_group_scout": "Tamil country (Madras)",
+   "scout_note": "Photograph of a processional car; Tags say 'Men|Hinduism|Chariots'. 'Juggernaut' is the wording of the colonial period: the title needs a note.",
+   "source": {
+    "file": "/Volumes/LaCie/religion-museums/datasets/museums/MetObjects.csv",
+    "record": "row with Object ID = 266095",
+    "fields": {
+     "accession": "Object Number",
+     "title": "Title",
+     "object_name": "Object Name",
+     "date_text": "Object Date",
+     "begin_year": "Object Begin Date",
+     "end_year": "Object End Date",
+     "culture_place": "Culture / Period / City / Country / Region",
+     "medium": "Medium",
+     "dimensions": "Dimensions",
+     "credit_line": "Credit Line",
+     "provenance": "(none in the CSV)",
+     "public_domain": "Is Public Domain",
+     "object_url": "Link Resource",
+     "image_urls": "(none in the CSV)"
+    }
+   }
+  },
+  {
+   "museum": "Cleveland Museum of Art",
+   "catalogue_id": "111811",
+   "accession": "1930.331",
+   "title": "Nataraja, Shiva as the Lord of Dance",
+   "object_name": "Sculpture",
+   "date_text": "1000s",
+   "begin_year": 1000,
+   "end_year": 1099,
+   "culture_place": [
+    "South India, Tamil Nadu, Chola period (900–1200s)"
+   ],
+   "medium": "Bronze",
+   "dimensions": "Overall: 113 x 102 x 30 cm (44 1/2 x 40 3/16 x 11 13/16 in.); Base: 35 x 24 cm (13 3/4 x 9 7/16 in.)",
+   "credit_line": "Purchase from the J. H. Wade Fund",
+   "provenance": [
+    {
+     "description": "(C.T. Loo 盧芹齋 [1880–1957], New York, NY, sold to the Cleveland Museum of Art)",
+     "date": "?–1930"
+    },
+    {
+     "description": "The Cleveland Museum of Art, Cleveland, OH",
+     "date": "1930-"
+    }
+   ],
+   "image_urls": [
+    "https://openaccess-cdn.clevelandart.org/1930.331/1930.331_web.jpg",
+    "https://openaccess-cdn.clevelandart.org/1930.331/1930.331_print.jpg",
+    "https://openaccess-cdn.clevelandart.org/1930.331/1930.331_full.tif"
+   ],
+   "public_domain": "CC0",
+   "object_url": "https://clevelandart.org/art/1930.331",
+   "inscriptions": null,
+   "marks": {
+    "hinduism": [
+     "holy-figure"
+    ]
+   },
+   "no_preview_in_candidates": {
+    "hinduism": true
+   },
+   "flags": [
+    "holy-figure"
+   ],
+   "figure_free": false,
+   "flags_basis": "the words of the record and the candidate marks; NO picture has been looked at",
+   "region_group_scout": "Tamil Nadu",
+   "source": {
+    "file": "/Volumes/LaCie/religion-museums/datasets/museums/cleveland-data.json",
+    "record": "element with id = 111811",
+    "fields": {
+     "accession": "accession_number",
+     "title": "title",
+     "object_name": "type",
+     "date_text": "creation_date",
+     "begin_year": "creation_date_earliest",
+     "end_year": "creation_date_latest",
+     "culture_place": "culture",
+     "medium": "technique",
+     "dimensions": "measurements",
+     "credit_line": "creditline",
+     "provenance": "provenance[].description, .date",
+     "public_domain": "share_license_status",
+     "object_url": "url",
+     "image_urls": "images.*.url"
+    }
+   }
+  },
+  {
+   "museum": "Cleveland Museum of Art",
+   "catalogue_id": "141270",
+   "accession": "1964.50",
+   "title": "Shiva and Parvati",
+   "object_name": "Sculpture",
+   "date_text": "800s",
+   "begin_year": 800,
+   "end_year": 899,
+   "culture_place": [
+    "East India, Bengal, Pala period, 9th Century"
+   ],
+   "medium": "bronze",
+   "dimensions": "Overall: 17.8 cm (7 in.)",
+   "credit_line": "John L. Severance Fund",
+   "provenance": [
+    {
+     "description": "(J.J. Klejman [1906–1995], New York, NY, sold to the Cleveland Museum of Art)",
+     "date": "?–1964"
+    },
+    {
+     "description": "The Cleveland Museum of Art, Cleveland, OH",
+     "date": "1964–"
+    }
+   ],
+   "image_urls": [
+    "https://openaccess-cdn.clevelandart.org/1964.50/1964.50_web.jpg",
+    "https://openaccess-cdn.clevelandart.org/1964.50/1964.50_print.jpg",
+    "https://openaccess-cdn.clevelandart.org/1964.50/1964.50_full.tif"
+   ],
+   "public_domain": "CC0",
+   "object_url": "https://clevelandart.org/art/1964.50",
+   "inscriptions": null,
+   "marks": {
+    "hinduism": [
+     "holy-figure"
+    ]
+   },
+   "no_preview_in_candidates": {
+    "hinduism": true
+   },
+   "flags": [
+    "holy-figure"
+   ],
+   "figure_free": false,
+   "flags_basis": "the words of the record and the candidate marks; NO picture has been looked at",
+   "region_group_scout": "Bengal",
+   "source": {
+    "file": "/Volumes/LaCie/religion-museums/datasets/museums/cleveland-data.json",
+    "record": "element with id = 141270",
+    "fields": {
+     "accession": "accession_number",
+     "title": "title",
+     "object_name": "type",
+     "date_text": "creation_date",
+     "begin_year": "creation_date_earliest",
+     "end_year": "creation_date_latest",
+     "culture_place": "culture",
+     "medium": "technique",
+     "dimensions": "measurements",
+     "credit_line": "creditline",
+     "provenance": "provenance[].description, .date",
+     "public_domain": "share_license_status",
+     "object_url": "url",
+     "image_urls": "images.*.url"
+    }
+   }
+  },
+  {
+   "museum": "Art Institute of Chicago",
+   "catalogue_id": "104992",
+   "accession": "1985.1034",
+   "title": "God Vishnu Astride His Mount, Garuda",
+   "object_name": "Sculpture",
+   "date_text": "17th/18th century",
+   "begin_year": 1601,
+   "end_year": 1800,
+   "culture_place": "Nepal",
+   "medium": "Gilt bronze",
+   "dimensions": "24.2 × 14.5 × 10.5 cm (9 1/2 × 5 3/4 × 4 3/4 in.)",
+   "credit_line": "James W. and Marilynn Alsdorf Collection",
+   "provenance": "Possibly with Marco Polo Galleries, Paris; sold to James W. Alsdorf (1913–1990) and Marilynn B. Alsdorf (1925–2019), Winnetka and Chicago, IL, Jan. 26, 1979 [receipt from Marco Polo Galleries, Jan. 26, 1979; copy in curatorial object file]; given to the Art Institute of Chicago, Dec. 30, 1985.",
+   "image_urls": [],
+   "public_domain": true,
+   "object_url": "https://api.artic.edu/api/v1/artworks/104992",
+   "object_url_web_constructed": "https://www.artic.edu/artworks/104992",
+   "image_id": "9f4d4686-9420-0c2b-dfc2-35f2c789074e",
+   "record_licence_text": null,
+   "archive_member": "artic-api-data/json/artworks/104992.json",
+   "picture_note": "artic.edu answers picture requests with a bot check (HARVEST-STATUS.md, 26 Dec): pictures not to be fetched",
+   "marks": {
+    "hinduism": [
+     "holy-figure"
+    ]
+   },
+   "no_preview_in_candidates": {
+    "hinduism": true
+   },
+   "flags": [
+    "holy-figure"
+   ],
+   "figure_free": false,
+   "flags_basis": "the words of the record and the candidate marks; NO picture has been looked at",
+   "region_group_scout": "Nepal",
+   "source": {
+    "file": "/Volumes/LaCie/religion-museums/datasets/museums/artic-api-data.tar.bz2",
+    "record": "json/artworks member with id = 104992",
+    "fields": {
+     "accession": "main_reference_number",
+     "title": "title",
+     "object_name": "artwork_type_title",
+     "date_text": "date_display",
+     "begin_year": "date_start",
+     "end_year": "date_end",
+     "culture_place": "place_of_origin",
+     "medium": "medium_display",
+     "dimensions": "dimensions",
+     "credit_line": "credit_line",
+     "provenance": "provenance_text",
+     "public_domain": "is_public_domain",
+     "object_url": "api_link",
+     "image_urls": "image_id (identifier only)"
+    }
+   }
+  },
+  {
+   "museum": "Art Institute of Chicago",
+   "catalogue_id": "151094",
+   "accession": "2016.110",
+   "title": "Ganesha",
+   "object_name": "Sculpture",
+   "date_text": "11th-12th century",
+   "begin_year": 1001,
+   "end_year": 1200,
+   "culture_place": "Eastern Java",
+   "medium": "Andesite",
+   "dimensions": "62.3 × 45.1 × 35.6 cm (24 1/2 × 17 3/4 × 14 in.)",
+   "credit_line": "Gift of Marilynn B. Alsdorf",
+   "provenance": "James W. Alsdorf (1913–1990) and Marilynn B. Alsdorf (1925–2019), Winnetka and Chicago, IL, [according to collecting practices of the Alsdorfs; on loan to the Art Institute of Chicago, Sept. 17, 1997; publicly promised as a gift to the Art Institute of Chicago, 1997; signed a promised gift agreement for the work, 2002]; given to the Art Institute of Chicago, June 21, 2016.",
+   "image_urls": [],
+   "public_domain": true,
+   "object_url": "https://api.artic.edu/api/v1/artworks/151094",
+   "object_url_web_constructed": "https://www.artic.edu/artworks/151094",
+   "image_id": "a891b515-179a-c74d-c842-495879114fdc",
+   "record_licence_text": null,
+   "archive_member": "artic-api-data/json/artworks/151094.json",
+   "picture_note": "artic.edu answers picture requests with a bot check (HARVEST-STATUS.md, 26 Dec): pictures not to be fetched",
+   "marks": {
+    "hinduism": [
+     "holy-figure"
+    ]
+   },
+   "no_preview_in_candidates": {
+    "hinduism": true
+   },
+   "flags": [
+    "holy-figure"
+   ],
+   "figure_free": false,
+   "flags_basis": "the words of the record and the candidate marks; NO picture has been looked at",
+   "region_group_scout": "Java",
+   "source": {
+    "file": "/Volumes/LaCie/religion-museums/datasets/museums/artic-api-data.tar.bz2",
+    "record": "json/artworks member with id = 151094",
+    "fields": {
+     "accession": "main_reference_number",
+     "title": "title",
+     "object_name": "artwork_type_title",
+     "date_text": "date_display",
+     "begin_year": "date_start",
+     "end_year": "date_end",
+     "culture_place": "place_of_origin",
+     "medium": "medium_display",
+     "dimensions": "dimensions",
+     "credit_line": "credit_line",
+     "provenance": "provenance_text",
+     "public_domain": "is_public_domain",
+     "object_url": "api_link",
+     "image_urls": "image_id (identifier only)"
+    }
+   }
+  },
+  {
+   "museum": "Cleveland Museum of Art",
+   "catalogue_id": "120411",
+   "accession": "1941.25",
+   "title": "Shiva",
+   "object_name": "Sculpture",
+   "date_text": "early 1100s",
+   "begin_year": 1100,
+   "end_year": 1125,
+   "culture_place": [
+    "Cambodia, Angkor, Baphuon, early 12th century"
+   ],
+   "medium": "gray sandstone",
+   "dimensions": "Overall: 76.8 cm (30 1/4 in.)",
+   "credit_line": "Purchase from the J. H. Wade Fund",
+   "provenance": [
+    {
+     "description": "(Paul Mallon [1884–1975], Paris, France, and New York, NY, sold to the Cleveland Museum of Art)",
+     "date": "?–1941"
+    },
+    {
+     "description": "The Cleveland Museum of Art, Cleveland, OH",
+     "date": "1941–"
+    }
+   ],
+   "image_urls": [
+    "https://openaccess-cdn.clevelandart.org/1941.25/1941.25_web.jpg",
+    "https://openaccess-cdn.clevelandart.org/1941.25/1941.25_print.jpg",
+    "https://openaccess-cdn.clevelandart.org/1941.25/1941.25_full.tif"
+   ],
+   "public_domain": "CC0",
+   "object_url": "https://clevelandart.org/art/1941.25",
+   "inscriptions": null,
+   "marks": {
+    "hinduism": [
+     "holy-figure"
+    ]
+   },
+   "no_preview_in_candidates": {
+    "hinduism": true
+   },
+   "flags": [
+    "holy-figure"
+   ],
+   "figure_free": false,
+   "flags_basis": "the words of the record and the candidate marks; NO picture has been looked at",
+   "region_group_scout": "Cambodia",
+   "source": {
+    "file": "/Volumes/LaCie/religion-museums/datasets/museums/cleveland-data.json",
+    "record": "element with id = 120411",
+    "fields": {
+     "accession": "accession_number",
+     "title": "title",
+     "object_name": "type",
+     "date_text": "creation_date",
+     "begin_year": "creation_date_earliest",
+     "end_year": "creation_date_latest",
+     "culture_place": "culture",
+     "medium": "technique",
+     "dimensions": "measurements",
+     "credit_line": "creditline",
+     "provenance": "provenance[].description, .date",
+     "public_domain": "share_license_status",
+     "object_url": "url",
+     "image_urls": "images.*.url"
+    }
+   }
+  },
+  {
+   "museum": "Art Institute of Chicago",
+   "catalogue_id": "153541",
+   "accession": "2021.232",
+   "title": "Four-Armed Standing God Vishnu with Personified Weapons (Ayudhapurusha)",
+   "object_name": "Sculpture",
+   "date_text": "8th/9th century",
+   "begin_year": 701,
+   "end_year": 900,
+   "culture_place": "Kashmir",
+   "medium": "Green chlorite",
+   "dimensions": "24.4 × 14 × 5.8 cm (9 9/16 × 5 1/2 × 2 5/16 in.)",
+   "credit_line": "James W. and Marilynn Alsdorf Collection. Gift of Marilynn Alsdorf",
+   "provenance": "With Bruce L. Miller, Kathmandu, Nepal, by Feb. 14, 1979 [this and the following according to receipt from Bruce L. Miller, Feb. 14, 1979; copy in curatorial object file]; sold to James W. Alsdorf (1913–1990) and Marilynn B. Alsdorf (1925–2019), Winnetka and Chicago, IL, Feb. 14, 1979; by descent to Marilynn B. Alsdorf, Chicago, 1990 [on long-term loan at the Art Institute of Chicago, Sept. 17, 1997; publicly promised as a gift to the Art Institute of Chicago, 1997; signed a promised gift agreement for the work, 2002]; given to the Art Institute of Chicago, 2021.",
+   "image_urls": [],
+   "public_domain": true,
+   "object_url": "https://api.artic.edu/api/v1/artworks/153541",
+   "object_url_web_constructed": "https://www.artic.edu/artworks/153541",
+   "image_id": "60026e50-3286-14f8-1caa-da6b03899e07",
+   "record_licence_text": null,
+   "archive_member": "artic-api-data/json/artworks/153541.json",
+   "picture_note": "artic.edu answers picture requests with a bot check (HARVEST-STATUS.md, 26 Dec): pictures not to be fetched",
+   "marks": {
+    "hinduism": [
+     "holy-figure"
+    ]
+   },
+   "no_preview_in_candidates": {
+    "hinduism": true
+   },
+   "flags": [
+    "holy-figure"
+   ],
+   "figure_free": false,
+   "flags_basis": "the words of the record and the candidate marks; NO picture has been looked at",
+   "region_group_scout": "Kashmir",
+   "source": {
+    "file": "/Volumes/LaCie/religion-museums/datasets/museums/artic-api-data.tar.bz2",
+    "record": "json/artworks member with id = 153541",
+    "fields": {
+     "accession": "main_reference_number",
+     "title": "title",
+     "object_name": "artwork_type_title",
+     "date_text": "date_display",
+     "begin_year": "date_start",
+     "end_year": "date_end",
+     "culture_place": "place_of_origin",
+     "medium": "medium_display",
+     "dimensions": "dimensions",
+     "credit_line": "credit_line",
+     "provenance": "provenance_text",
+     "public_domain": "is_public_domain",
+     "object_url": "api_link",
+     "image_urls": "image_id (identifier only)"
+    }
+   }
+  },
+  {
+   "museum": "Cleveland Museum of Art",
+   "catalogue_id": "136468",
+   "accession": "1960.45",
+   "title": "Krishna and the Gopis Gather for Rasamandala",
+   "object_name": "Painting",
+   "date_text": "c. 1720–30",
+   "begin_year": 1715,
+   "end_year": 1735,
+   "culture_place": [
+    "Northwestern India, Rajasthan, Rajput Kingdom of Kota"
+   ],
+   "medium": "Gum tempera, ink, and gold on paper",
+   "dimensions": "Image: 41.5 x 28.5 cm (16 5/16 x 11 1/4 in.); Overall: 50 x 32.5 cm (19 11/16 x 12 13/16 in.)",
+   "credit_line": "Mr. and Mrs. William H. Marlatt Fund",
+   "provenance": [
+    {
+     "description": "(Heeramaneck Galleries, New York, NY, sold to the Cleveland Museum of Art)",
+     "date": "?–1960"
+    },
+    {
+     "description": "The Cleveland Museum of Art, Cleveland, OH",
+     "date": "1960–"
+    }
+   ],
+   "image_urls": [
+    "https://openaccess-cdn.clevelandart.org/1960.45/1960.45_web.jpg",
+    "https://openaccess-cdn.clevelandart.org/1960.45/1960.45_print.jpg",
+    "https://openaccess-cdn.clevelandart.org/1960.45/1960.45_full.tif"
+   ],
+   "public_domain": "CC0",
+   "object_url": "https://clevelandart.org/art/1960.45",
+   "inscriptions": [
+    {
+     "inscription": " Inscription at top in Sanskrit (damaged): \"Moved by the coming of the Lord, the gopis went up to him and were overcome by the sight of Krishna, who was shining with moonlike splendor; then the Lord, who was a (love) thief, wearing yellow garments, smiled slightly with his lotuslike mouth. Radha said to her sakhi, 'He is certainly the God of Love.'\" At the bottom in Hindi: \"On the banks of the Jumna, the gopis are expressing their grief and sorrow as Krishna tells them he is leaving them.\"1  (Translation by J. Losty; although the Sanskrit verse is clearly from a Krishna text like the Gita Govinda, the source has not been identified.)",
+     "inscription_translation": null,
+     "inscription_remark": null,
+     "sortorder": null
+    }
+   ],
+   "marks": {
+    "hinduism": [
+     "holy-figure"
+    ]
+   },
+   "no_preview_in_candidates": {
+    "hinduism": true
+   },
+   "flags": [
+    "holy-figure"
+   ],
+   "figure_free": false,
+   "flags_basis": "the words of the record and the candidate marks; NO picture has been looked at",
+   "region_group_scout": "Rajasthan",
+   "source": {
+    "file": "/Volumes/LaCie/religion-museums/datasets/museums/cleveland-data.json",
+    "record": "element with id = 136468",
+    "fields": {
+     "accession": "accession_number",
+     "title": "title",
+     "object_name": "type",
+     "date_text": "creation_date",
+     "begin_year": "creation_date_earliest",
+     "end_year": "creation_date_latest",
+     "culture_place": "culture",
+     "medium": "technique",
+     "dimensions": "measurements",
+     "credit_line": "creditline",
+     "provenance": "provenance[].description, .date",
+     "public_domain": "share_license_status",
+     "object_url": "url",
+     "image_urls": "images.*.url"
+    }
+   }
+  },
+  {
+   "museum": "Cleveland Museum of Art",
+   "catalogue_id": "149995",
+   "accession": "1980.216.a",
+   "title": "Kali Dancing on Shiva (recto), from a Kalighat album",
+   "object_name": "Painting",
+   "date_text": "c. 1890",
+   "begin_year": 1875,
+   "end_year": 1905,
+   "culture_place": [
+    "Eastern India, Bengal, Kolkata, Kalighat"
+   ],
+   "medium": "Gum tempera, graphite, and ink on paper",
+   "dimensions": "Overall: 49.5 x 29 cm (19 1/2 x 11 7/16 in.)",
+   "credit_line": "Gift of Mr. and Mrs. William E. Ward in memory of Dr. William G. Archer",
+   "provenance": [
+    {
+     "description": "William E. Ward [1922-2004] and Ellen Svec Ward [1921-1989], Solon, OH, given to the Cleveland Museum of Art",
+     "date": "?-1980"
+    },
+    {
+     "description": "The Cleveland Museum of Art, Cleveland, OH",
+     "date": "1980-"
+    }
+   ],
+   "image_urls": [
+    "https://openaccess-cdn.clevelandart.org/1980.216.a/1980.216.a_web.jpg",
+    "https://openaccess-cdn.clevelandart.org/1980.216.a/1980.216.a_print.jpg",
+    "https://openaccess-cdn.clevelandart.org/1980.216.a/1980.216.a_full.tif"
+   ],
+   "public_domain": "CC0",
+   "object_url": "https://clevelandart.org/art/1980.216.a",
+   "inscriptions": null,
+   "marks": {
+    "hinduism": [
+     "holy-figure"
+    ]
+   },
+   "no_preview_in_candidates": {
+    "hinduism": true
+   },
+   "flags": [
+    "holy-figure"
+   ],
+   "figure_free": false,
+   "flags_basis": "the words of the record and the candidate marks; NO picture has been looked at",
+   "region_group_scout": "Bengal (Kalighat, popular painting)",
+   "source": {
+    "file": "/Volumes/LaCie/religion-museums/datasets/museums/cleveland-data.json",
+    "record": "element with id = 149995",
+    "fields": {
+     "accession": "accession_number",
+     "title": "title",
+     "object_name": "type",
+     "date_text": "creation_date",
+     "begin_year": "creation_date_earliest",
+     "end_year": "creation_date_latest",
+     "culture_place": "culture",
+     "medium": "technique",
+     "dimensions": "measurements",
+     "credit_line": "creditline",
+     "provenance": "provenance[].description, .date",
+     "public_domain": "share_license_status",
+     "object_url": "url",
+     "image_urls": "images.*.url"
+    }
+   }
+  }
+ ]
+}

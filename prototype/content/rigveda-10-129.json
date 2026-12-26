@@ -1,0 +1,167 @@
+{
+ "title": "Rigveda 10.129, the hymn on creation",
+ "reference_system": "book.hymn.verse",
+ "care_flags": [],
+ "warnings": [
+  "Griffith is a colonial translator of the 19th century: his words are one reading and old. This Wikisource page is not proofread against a scan; compare before publishing.",
+  "The Rigveda is first a sound: it was passed on by recitation."
+ ],
+ "versions": [
+  {
+   "lang": "sa",
+   "script": "Deva",
+   "dir": "ltr",
+   "edition": "Rigveda 10.129, Sanskrit Wikisource, revision 402226, plain text",
+   "translator": null,
+   "licence": "CC BY-SA 4.0 (Wikisource); the work itself is in the public domain",
+   "source_url": "https://sa.wikisource.org/w/index.php?oldid=402226",
+   "lines": [
+    [
+     "10.129.1",
+     "नासदासीन्नो सदासीत्तदानीं नासीद्रजो नो व्योमा परो यत्।\nकिमावरीवः कुह कस्य शर्मन्नम्भः किमासीद्गहनं गभीरम्"
+    ],
+    [
+     "10.129.2",
+     "न मृत्युरासीदमृतं न तर्हि न रात्र्या अह्न आसीत्प्रकेतः।\nआनीदवातं स्वधया तदेकं तस्माद्धान्यन्न परः किं चनास"
+    ],
+    [
+     "10.129.3",
+     "तम आसीत्तमसा गूळ्हमग्रेऽप्रकेतं सलिलं सर्वमा इदम्।\nतुच्छ्येनाभ्वपिहितं यदासीत्तपसस्तन्महिनाजायतैकम्"
+    ],
+    [
+     "10.129.4",
+     "कामस्तदग्रे समवर्तताधि मनसो रेतः प्रथमं यदासीत्।\nसतो बन्धुमसति निरविन्दन् हृदि प्रतीष्या कवयो मनीषा"
+    ],
+    [
+     "10.129.5",
+     "तिरश्चीनो विततो रश्मिरेषामधः स्विदासी३दुपरि स्विदासी३त्।\nरेतोधा आसन्महिमान आसन्त्स्वधा अवस्तात्प्रयतिः परस्तात्"
+    ],
+    [
+     "10.129.6",
+     "को अद्धा वेद क इह प्र वोचत्कुत आजाता कुत इयं विसृष्टिः।\nअर्वाग्देवा अस्य विसर्जनेनाथा को वेद यत आबभूव"
+    ],
+    [
+     "10.129.7",
+     "इयं विसृष्टिर्यत आबभूव यदि वा दधे यदि वा न।\nयो अस्याध्यक्षः परमे व्योमन्त्सो अङ्ग वेद यदि वा न वेद"
+    ]
+   ]
+  },
+  {
+   "lang": "sa",
+   "script": "Deva",
+   "dir": "ltr",
+   "edition": "Rigveda 10.129, Sanskrit Wikisource, revision 402226, text with accent marks",
+   "translator": null,
+   "licence": "CC BY-SA 4.0 (Wikisource); the work itself is in the public domain",
+   "source_url": "https://sa.wikisource.org/w/index.php?oldid=402226",
+   "lines": [
+    [
+     "10.129.1",
+     "नास॑दासी॒न्नो सदा॑सीत्त॒दानीं॒ नासी॒द्रजो॒ नो व्यो॑मा प॒रो यत्।\nकिमाव॑रीवः॒ कुह॒ कस्य॒ शर्म॒न्नम्भः॒ किमा॑सी॒द्गह॑नं गभी॒रम्"
+    ],
+    [
+     "10.129.2",
+     "न मृ॒त्युरा॑सीद॒मृतं॒ न तर्हि॒ न रात्र्या॒ अह्न॑ आसीत्प्रके॒तः।\nआनी॑दवा॒तं स्व॒धया॒ तदेकं॒ तस्मा॑द्धा॒न्यन्न प॒रः किं च॒नास॑"
+    ],
+    [
+     "10.129.3",
+     "तम॑ आसी॒त्तम॑सा गू॒ळ्हमग्रे॑ऽप्रके॒तं स॑लि॒लं सर्व॑मा इ॒दम् ।\nतु॒च्छ्येना॒भ्वपि॑हितं॒ यदासी॒त्तप॑स॒स्तन्म॑हि॒नाजा॑य॒तैक॑म्"
+    ],
+    [
+     "10.129.4",
+     "काम॒स्तदग्रे॒ सम॑वर्त॒ताधि॒ मन॑सो॒ रेतः॑ प्रथ॒मं यदासी॑त् ।\nस॒तो बन्धु॒मस॑ति॒ निर॑विन्दन्हृ॒दि प्र॒तीष्या॑ क॒वयो॑ मनी॒षा"
+    ],
+    [
+     "10.129.5",
+     "ति॒र॒श्चीनो॒ वित॑तो र॒श्मिरे॑षाम॒धः स्वि॑दा॒सी३दु॒परि॑ स्विदासी३त् ।\nरे॒तो॒धा आ॑सन्महि॒मान॑ आसन्स्व॒धा अ॒वस्ता॒त्प्रय॑तिः प॒रस्ता॑त्"
+    ],
+    [
+     "10.129.6",
+     "को अ॒द्धा वे॑द॒ क इ॒ह प्र वो॑च॒त्कुत॒ आजा॑ता॒ कुत॑ इ॒यं विसृ॑ष्टिः ।\nअ॒र्वाग्दे॒वा अ॒स्य वि॒सर्ज॑ने॒नाथा॒ को वे॑द॒ यत॑ आब॒भूव॑"
+    ],
+    [
+     "10.129.7",
+     "इ॒यं विसृ॑ष्टि॒र्यत॑ आब॒भूव॒ यदि॑ वा द॒धे यदि॑ वा॒ न ।\nयो अ॒स्याध्य॑क्षः पर॒मे व्यो॑म॒न्सो अ॒ङ्ग वे॑द॒ यदि॑ वा॒ न वेद॑"
+    ]
+   ]
+  },
+  {
+   "lang": "sa",
+   "script": "Latn (ISO 15919)",
+   "dir": "ltr",
+   "edition": "Rigveda, morphologically annotated text of the University of Zurich, in VedaWeb",
+   "translator": null,
+   "licence": "CC BY 4.0",
+   "source_url": "https://github.com/VedaWebProject/vedaweb-data/tree/d3eb8af7324338161520d2d35eae8f7e985a19a5/rigveda/TEI",
+   "lines": [
+    [
+     "10.129.1",
+     "nā́sad āsīn nó sád āsīt tadā́nīṃ\nnā́sīd rájo nó vyòmā paró yát\nkím ā́varīvaḥ kúha kásya śármann\námbhaḥ kím āsīd gáhanaṃ gabhīrám"
+    ],
+    [
+     "10.129.2",
+     "ná mr̥tyúr āsīd amŕ̥taṃ ná tárhi\nná rā́tryā áhna āsīt praketáḥ\nā́nīd avātáṃ svadháyā tád ékaṃ\ntásmād dhānyán ná paráḥ kíṃ canā́sa"
+    ],
+    [
+     "10.129.3",
+     "táma āsīt támasā gūḷhám ágre\n-apraketáṃ saliláṃ sárvam ā idám\ntuchyénābhv ápihitaṃ yád ā́sīt\ntápasas tán mahinā́jāyataíkam"
+    ],
+    [
+     "10.129.4",
+     "kā́mas tád ágre sám avartatā́dhi\nmánaso rétaḥ prathamáṃ yád ā́sīt\nsató bándhum ásati nír avindan\nhr̥dí pratī́ṣyā kaváyo manīṣā́"
+    ],
+    [
+     "10.129.5",
+     "tiraścī́no vítato raśmír eṣām\nadháḥ svid āsī́3d upári svid āsī3t\nretodhā́ āsan mahimā́na āsan\nsvadhā́ avástāt práyatiḥ parástāt"
+    ],
+    [
+     "10.129.6",
+     "kó addhā́ veda ká ihá prá vocad\nkúta ā́jātā kúta iyáṃ vísr̥ṣṭiḥ\narvā́g devā́ asyá visárjanena-\n-áthā kó veda yáta ābabhū́va"
+    ],
+    [
+     "10.129.7",
+     "iyáṃ vísr̥ṣṭir yáta ābabhū́va\nyádi vā dadhé yádi vā ná\nyó asyā́dhyakṣaḥ paramé vyòman\nsó aṅgá veda yádi vā ná véda"
+    ]
+   ]
+  },
+  {
+   "lang": "en",
+   "script": "Latn",
+   "dir": "ltr",
+   "edition": "The Hymns of the Rigveda, English Wikisource, revision 14396955",
+   "translator": "Ralph T. H. Griffith",
+   "licence": "Public domain (published 1889–1896)",
+   "source_url": "https://en.wikisource.org/w/index.php?oldid=14396955",
+   "lines": [
+    [
+     "10.129.1",
+     "THEN was not non-existent nor existent: there was no realm of air, no sky beyond it.\nWhat covered in, and where? and what gave shelter? Was water there, unfathomed depth of water?"
+    ],
+    [
+     "10.129.2",
+     "Death was not then, nor was there aught immortal: no sign was there, the day's and night's divider.\nThat One Thing, breathless, breathed by its own nature: apart from it was nothing whatsoever."
+    ],
+    [
+     "10.129.3",
+     "Darkness there was: at first concealed in darkness this All was indiscriminate chaos.\nAll that existed then was void and formless: by the great power of Warmth was born that Unit."
+    ],
+    [
+     "10.129.4",
+     "Thereafter rose Desire in the beginning, Desire, the primal seed and germ of Spirit.\nSages who searched with their heart's thought discovered the existent's kinship in the non-existent."
+    ],
+    [
+     "10.129.5",
+     "Transversely was their severing line extended: what was above it then, and what below it?\nThere were begetters, there were mighty forces, free action here and energy up yonder"
+    ],
+    [
+     "10.129.6",
+     "Who verily knows and who can here declare it, whence it was born and whence comes this creation?\nThe Gods are later than this world's production. Who knows then whence it first came into being?"
+    ],
+    [
+     "10.129.7",
+     "He, the first origin of this creation, whether he formed it all or did not form it,\nWhose eye controls this world in highest heaven, he verily knows it, or perhaps he knows not."
+    ]
+   ]
+  }
+ ]
+}

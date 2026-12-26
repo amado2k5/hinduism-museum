@@ -1,0 +1,469 @@
+{
+ "about": "For prototypes only. Labels come from Wikidata, where anyone can edit; sentences come from Wikipedia. Both are leads: the museum's own records rest on better sources.",
+ "wikidata_licence": "CC0",
+ "records": [
+  {
+   "kind": "community",
+   "wikidata": "Q4850935",
+   "wikidata_revision": 2578680881,
+   "name_en": "Balinese Hinduism",
+   "names_own": {
+    "ban": "Agama Hindu ring Bali",
+    "id": "Hinduisme Bali"
+   },
+   "names_missing": [],
+   "statement": {
+    "text": "Balinese Hinduism (Balinese: ᬳᬶᬦ᭄ᬤᬸᬩᬮᬶ; Indonesian: Hindu Bali or Agama Hindu Dharma) is a distinct form of Hinduism practised primarily on the island of Bali, Indonesia. It developed through a long process of religious syncretism, combining indigenous Balinese beliefs with Hinduism that spread through the Indonesian archipelago from the early centuries CE. Rather than representing a direct continuation of Indian Hinduism, Balinese Hinduism constitutes a locally evolved religious system shaped by ritual practice, communal organization, and sacred geography.",
+    "source": "English Wikipedia, Balinese Hinduism, revision 1392714297",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1392714297",
+    "licence": "CC BY-SA 4.0"
+   },
+   "countries": [
+    "Indonesia"
+   ]
+  },
+  {
+   "kind": "community",
+   "wikidata": "Q858640",
+   "wikidata_revision": 2546793813,
+   "name_en": "Lingayatism",
+   "names_own": {
+    "kn": "ಲಿಂಗಾಯತ ಧರ್ಮ"
+   },
+   "names_missing": [],
+   "statement": {
+    "text": "The Lingayats (IPA: [liŋɡaːjɐt̪ɐ]) are a monotheistic religious denomination of Hinduism. Lingayats are known for their unique practice of Ishtalinga worship, where adherents carry a personal linga symbolizing a constant, intimate relationship with Parashiva.",
+    "source": "English Wikipedia, Lingayats, revision 1391506678",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1391506678",
+    "licence": "CC BY-SA 4.0"
+   },
+   "countries": [],
+   "warning": "Disputed: many Lingayats call their tradition a religion of its own and not a part of Hinduism. The opening sentence takes one side: do not show it as a verdict."
+  },
+  {
+   "kind": "community",
+   "wikidata": "Q1144575",
+   "wikidata_revision": 2539155858,
+   "name_en": "Gaudiya Vaishnavism",
+   "names_own": {
+    "bn": "গৌড়ীয় বৈষ্ণববাদ"
+   },
+   "names_missing": [
+    "sa"
+   ],
+   "statement": {
+    "text": "Gaudiya Vaishnavism (IAST: Gauḍīya Vaiṣṇavasampradāyaḥ), also known as Chaitanya Vaishnavism, is a Vaishnava religious movement inspired by Chaitanya Mahaprabhu (1486–1534) in India. \"Gaudiya\" refers to the Gaura or Gauḍa region of Bengal (present-day Malda division of West Bengal and Rajshahi division of Bangladesh) or the ancient Gauda Kingdom (present-day West Bengal and Bangladesh), while Vaishnavism means \"the worship of Vishnu\".",
+    "source": "English Wikipedia, Gaudiya Vaishnavism, revision 1390173483",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1390173483",
+    "licence": "CC BY-SA 4.0"
+   },
+   "countries": [
+    "India"
+   ]
+  },
+  {
+   "kind": "community",
+   "wikidata": "Q2663333",
+   "wikidata_revision": 2565316285,
+   "name_en": "Warkari",
+   "names_own": {},
+   "names_missing": [],
+   "statement": {
+    "text": "Vārkari ( VAR-kə-ree; Marathi: वारकरी; Pronunciation: Marathi pronunciation: [ʋaːɾkəɾiː]) meaning: 'The one who performs the Vari') is a sampradaya (religious movement) within Hinduism, geographically associated with the Indian state of Maharashtra. Varkaris worship Krishna as Vitthala (also known as Vithoba), the presiding deity of Pandharpur, regarded as a form of Vishnu, and his consort Rukmini as Rakhumai (also known as Rahi), regarded as a form of Lakshmi.",
+    "source": "English Wikipedia, Varkari, revision 1387154511",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387154511",
+    "licence": "CC BY-SA 4.0"
+   },
+   "countries": [
+    "India"
+   ],
+   "warning": "The Marathi label on Wikidata names the pilgrimage (Ashadhi Wari), not the tradition, so it is left out; Wikipedia's sentence gives the name in Marathi."
+  },
+  {
+   "kind": "community",
+   "wikidata": "Q2760628",
+   "wikidata_revision": 2523149938,
+   "name_en": "Shaiva Siddhanta",
+   "names_own": {
+    "ta": "சைவ சித்தாந்தம்"
+   },
+   "names_missing": [
+    "sa"
+   ],
+   "statement": {
+    "text": "Shaiva Siddhanta (Sanskrit: शैवसिद्धान्त, IAST: Śaiva-siddhānta) (Tamil: சைவ சித்தாந்தம் \"Caiva cittāntam\") is a form of Shaivism from South India and Sri Lanka that propounds a dualistic philosophy where the ultimate and ideal goal of a being is to become an enlightened soul through Shiva's grace. It draws primarily on the Tamil devotional hymns written by Shaiva saints from the 5th to the 9th century, known in their collected form as Tirumurai.",
+    "source": "English Wikipedia, Shaiva Siddhanta, revision 1392805368",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1392805368",
+    "licence": "CC BY-SA 4.0"
+   },
+   "countries": [
+    "India"
+   ]
+  },
+  {
+   "kind": "community",
+   "wikidata": "Q20747503",
+   "wikidata_revision": 2379093451,
+   "name_en": "Hinduism in Trinidad and Tobago",
+   "names_own": {},
+   "names_missing": [
+    "hif",
+    "bho"
+   ],
+   "statement": {
+    "text": "Hinduism in Trinidad and Tobago is the second largest religion. Hindu culture arrived to Trinidad and Tobago in 1845, with the arrival of the first Indian indentured laborers, the overwhelming majority of which were Hindu.",
+    "source": "English Wikipedia, Hinduism in Trinidad and Tobago, revision 1387150550",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387150550",
+    "licence": "CC BY-SA 4.0"
+   },
+   "countries": [
+    "Trinidad and Tobago"
+   ]
+  },
+  {
+   "kind": "person",
+   "wikidata": "Q466330",
+   "wikidata_revision": 2585131655,
+   "name_en": "Meera",
+   "names_own": {
+    "hi": "मीरा बाई"
+   },
+   "names_missing": [],
+   "statement": {
+    "text": "Meera, better known as Meera bai, and venerated as Sant Meerabai, was a 16th-century Hindu mystic poet and devotee of Krishna. She is a celebrated Bhakti saint, particularly in the North Indian Hindu tradition.",
+    "source": "English Wikipedia, Mirabai, revision 1392628812",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1392628812",
+    "licence": "CC BY-SA 4.0"
+   },
+   "born": [
+    {
+     "value": {
+      "time": "+1498-00-00T00:00:00Z",
+      "precision": "year"
+     },
+     "stated_in": [
+      "Integrated Authority File",
+      "CERL Thesaurus",
+      "IdRef",
+      "OpenData BNP"
+     ]
+    },
+    {
+     "value": {
+      "time": "+1504-01-01T00:00:00Z",
+      "precision": "year"
+     },
+     "stated_in": []
+    }
+   ],
+   "died": [
+    {
+     "value": {
+      "time": "+1546-01-01T00:00:00Z",
+      "precision": "year"
+     },
+     "stated_in": [
+      "https://pantheon.world/profile/person/Meera",
+      "Le Dictionnaire universel des créatrices",
+      "IdRef",
+      "OpenData BNP"
+     ]
+    },
+    {
+     "value": {
+      "time": "+1547-01-01T00:00:00Z",
+      "precision": "year"
+     },
+     "stated_in": [
+      "Integrated Authority File",
+      "CERL Thesaurus"
+     ]
+    },
+    {
+     "value": {
+      "time": "+1552-01-01T00:00:00Z",
+      "precision": "year"
+     },
+     "stated_in": []
+    }
+   ],
+   "place_of_birth": [
+    {
+     "value": "Merta City",
+     "stated_in": []
+    },
+    {
+     "value": "Kudki",
+     "stated_in": [
+      "Great Norwegian Encyclopedia"
+     ]
+    }
+   ],
+   "place_of_death": [
+    {
+     "value": "Dwarka",
+     "stated_in": [
+      "Great Norwegian Encyclopedia"
+     ]
+    }
+   ],
+   "occupation": [
+    {
+     "value": "poet",
+     "stated_in": [
+      "IdRef",
+      "Czech National Authority Database"
+     ]
+    },
+    {
+     "value": "writer",
+     "stated_in": [
+      "feminization dictionary",
+      "Femme, j'écris ton nom..."
+     ]
+    },
+    {
+     "value": "mystic",
+     "stated_in": [
+      "Integrated Authority File"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "person",
+   "wikidata": "Q5104221",
+   "wikidata_revision": 2509116826,
+   "name_en": "Chokhamela",
+   "names_own": {
+    "mr": "चोखामेळा"
+   },
+   "names_missing": [],
+   "statement": {
+    "text": "Chokhamela was a saint from Maharashtra, India in the 13th–14th century. He belonged to the Mahar caste, which was considered that time one of the low castes in India.",
+    "source": "English Wikipedia, Chokhamela, revision 1375091608",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1375091608",
+    "licence": "CC BY-SA 4.0"
+   },
+   "place_of_birth": [
+    {
+     "value": "Deulgaon Raja",
+     "stated_in": [
+      "English Wikipedia"
+     ]
+    }
+   ],
+   "occupation": [
+    {
+     "value": "writer",
+     "stated_in": []
+    },
+    {
+     "value": "poet",
+     "stated_in": []
+    }
+   ],
+   "warning": "The sentence speaks of caste: show it with care, in the words of a source from his own community where we find one."
+  },
+  {
+   "kind": "person",
+   "wikidata": "Q2722727",
+   "wikidata_revision": 2585648231,
+   "name_en": "Ahilyabai Holkar",
+   "names_own": {
+    "mr": "अहिल्याबाई होळकर"
+   },
+   "names_missing": [],
+   "statement": {
+    "text": "Ahilyabai Holkar (Marathi pronunciation: [əɦɪljɑbaɪ]; 31 May 1725 – 13 August 1795), also spelled Ahalya Bai, Rajmata Ahilyabai Holkar was the Holkar Queen of the Malwa kingdom. She was later ruling queen of Indore within the Maratha Empire.",
+    "source": "English Wikipedia, Ahilyabai Holkar, revision 1388113030",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388113030",
+    "licence": "CC BY-SA 4.0"
+   },
+   "born": [
+    {
+     "value": {
+      "time": "+1725-05-31T00:00:00Z",
+      "precision": "day"
+     },
+     "stated_in": []
+    },
+    {
+     "value": {
+      "time": "+1735-01-01T00:00:00Z",
+      "precision": "year"
+     },
+     "stated_in": [
+      "CERL Thesaurus",
+      "Integrated Authority File"
+     ]
+    },
+    {
+     "value": {
+      "time": "+1725-00-00T00:00:00Z",
+      "precision": "year"
+     },
+     "stated_in": [
+      "IdRef"
+     ]
+    }
+   ],
+   "died": [
+    {
+     "value": {
+      "time": "+1795-08-13T00:00:00Z",
+      "precision": "day"
+     },
+     "stated_in": [
+      "Collective Biographies of Women",
+      "CERL Thesaurus"
+     ]
+    },
+    {
+     "value": {
+      "time": "+1795-00-00T00:00:00Z",
+      "precision": "year"
+     },
+     "stated_in": [
+      "IdRef",
+      "Integrated Authority File"
+     ]
+    }
+   ],
+   "place_of_birth": [
+    {
+     "value": "Jamkhed",
+     "stated_in": []
+    }
+   ],
+   "place_of_death": [
+    {
+     "value": "Indore",
+     "stated_in": []
+    }
+   ],
+   "occupation": [
+    {
+     "value": "politician",
+     "stated_in": []
+    },
+    {
+     "value": "sovereign",
+     "stated_in": []
+    }
+   ]
+  },
+  {
+   "kind": "person",
+   "wikidata": "Q16856138",
+   "wikidata_revision": 2586215971,
+   "name_en": "Rassundari Dasi",
+   "names_own": {
+    "bn": "রাসসুন্দরী দাসী"
+   },
+   "names_missing": [],
+   "statement": {
+    "text": "Rashsundari Devi (Bengali: রাসসুন্দরী দেবী) (c. 1809–1899) was a Bengali woman who is identified as the author of first full-fledged autobiography in modern Bengali literature.",
+    "source": "English Wikipedia, Rassundari Devi, revision 1371542636",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1371542636",
+    "licence": "CC BY-SA 4.0"
+   },
+   "born": [
+    {
+     "value": {
+      "time": "+1810-01-01T00:00:00Z",
+      "precision": "year"
+     },
+     "stated_in": [
+      "Le Dictionnaire universel des créatrices"
+     ]
+    }
+   ],
+   "died": [
+    {
+     "value": {
+      "time": "+1900-01-01T00:00:00Z",
+      "precision": "year"
+     },
+     "stated_in": [
+      "Integrated Authority File"
+     ]
+    }
+   ],
+   "place_of_birth": [
+    {
+     "value": "Pabna",
+     "stated_in": []
+    }
+   ],
+   "place_of_death": [
+    {
+     "value": "Kolkata",
+     "stated_in": []
+    }
+   ],
+   "occupation": [
+    {
+     "value": "writer",
+     "stated_in": []
+    },
+    {
+     "value": "autobiographer",
+     "stated_in": []
+    }
+   ]
+  },
+  {
+   "kind": "festival",
+   "wikidata": "Q29271",
+   "wikidata_revision": 2579346201,
+   "name_en": "Pongal",
+   "names_own": {
+    "ta": "பொங்கல்",
+    "te": "సంక్రాతి",
+    "kn": "ಪೊಂಗಲ್ (ಹಬ್ಬ)",
+    "ml": "പൊങ്കൽ",
+    "si": "තෛපොංගල්"
+   },
+   "names_missing": [],
+   "statement": {
+    "text": "Pongal is a multi-day Hindu harvest festival celebrated by Tamils. The festival is celebrated over three or four consecutive days, which are named Bhogi, Thai Pongal, Mattu Pongal and Kaanum Pongal, beginning on the last day of the Tamil calendar month of Margazhi.",
+    "source": "English Wikipedia, Pongal (festival), revision 1389356870",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1389356870",
+    "licence": "CC BY-SA 4.0"
+   },
+   "countries": [
+    "India",
+    "Sri Lanka",
+    "Singapore",
+    "Malaysia",
+    "Mauritius"
+   ],
+   "warning": "The Telugu label names Sankranti, the related festival, not Pongal itself."
+  },
+  {
+   "kind": "place",
+   "wikidata": "Q79980",
+   "wikidata_revision": 2568004691,
+   "name_en": "Varanasi",
+   "names_own": {
+    "hi": "वाराणसी",
+    "ur": "بنارس"
+   },
+   "names_missing": [],
+   "statement": {
+    "text": "Varanasi (Hindi pronunciation: [ʋaːˈɾaːɳəsi], also Benares, Banaras Hindustani pronunciation: [bəˈnaːɾəs]), or Kashi, is a city on the Ganges river in northern India that has a central place in the traditions of pilgrimage, death, and mourning in the Hindu world. The city also has a syncretic tradition of Islamic artisanship that underpins its religious tourism.",
+    "source": "English Wikipedia, Varanasi, revision 1393419621",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1393419621",
+    "licence": "CC BY-SA 4.0"
+   },
+   "coordinates": {
+    "lat": 25.318888888889,
+    "lon": 83.012777777778,
+    "precision": 0.00027777777777778,
+    "stated_in": [],
+    "licence": "CC0 (Wikidata)"
+   }
+  }
+ ]
+}
