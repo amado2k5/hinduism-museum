@@ -3,11 +3,11 @@ import { html, page, place, ph, told, src, t, figure } from '../chrome.mjs';
 import { arrive, finder, part, names, onRecord, wikidata, HOME, LEADS } from '../words.mjs';
 
 export default function (ctx) {
-  const pon = finder(ctx)('Pongal'), snd = ctx.content('sounds').find((s) => s.id === 'kerala-temple-music');
+  const pon = finder(ctx)('Pongal');
   const row = (label, cls) => html`<div class="${cls}"><p id="half-${cls}" class="sort">${label}</p><ol aria-labelledby="half-${cls}">${[...Array(15)].map((_, i) => html`<li>${i + 1}</li>`)}</ol></div>`;
   const cals = JSON.stringify({ gregorian: 'Gregorian calendar', indian: 'Indian national calendar' });
   return { pages: {
-    '/round/': () => page({ path: '/round/', title: 'The round of the year', desc: 'The frame of a lunar month, one day in two civil calendars, a festival, and a sound.', crumb: [HOME],
+    '/round/': () => page({ path: '/round/', title: 'The round of the year', desc: 'The frame of a lunar month, one day in two civil calendars, and a festival.', crumb: [HOME],
       body: place(html`${arrive({ sort: 'Season by season', name: 'The round of the year', lede: 'There are many regional calendars, and no single one for all Hindus.' })}
 ${part('Festivals', html`<ul class="list"><li><span class="own">${t(pon.names_own.ta, 'ta')}</span><h3><a href="/round/pongal/">Pongal</a></h3><p>A harvest festival of Tamils.</p></li>
 <li><h3>The rest of the round</h3><p>${ph('the festivals of each region, month by month, told by those who keep them', 'we have one festival so far')}</p></li></ul>`)}
@@ -17,9 +17,7 @@ ${part('Your day in two civil calendars', html`<div class="cals-frame" data-ui="
 <p>The Indian national calendar is the reformed civil calendar. Your browser holds its rules and computes the date. <b>It is not a festival calendar.</b> It does not say when a festival falls, and nobody has compared the result with a printed calendar.</p>
 <p>${ph('the calendars by which festivals are fixed: Tamil, Bengali, Malayalam, Nepali, Balinese and others', 'we have none of them, and compute no festival date here')}</p>`)}
 ${part('A light', figure(ctx.pictures.lamp))}
-${part('Sound', html`<figure class="sound" data-ui="sound"><audio controls preload="none" src="/pictures/${snd.file}"></audio><p data-sound-away hidden>The sound is away just now. What we know about it stands below.</p>
-<figcaption><b>${snd.title.replace(/\.ogg$/, '')}</b> · Recording: ${snd.by}, ${snd.licence} · ${snd.seconds} seconds · The title is the maker’s. Our file describes it as ${snd.about}.</figcaption></figure>
-<p><b>Nobody has listened to this recording for the museum yet.</b> The players are not named on its page. ${ph('the names of the players, the temple and the words of people who hear this music there', 'the recording’s page does not give them')}</p>${src({ title: 'Wikimedia Commons', by: snd.by, where: snd.source, licence: snd.licence, checked: false })}`)}`,
+${part('Sound', html`<p>The museum keeps no sound files. The <a href="/sounds/">sounds library</a> says where you can hear temple music and a song.</p>`)}`,
         [['By season', '/round/pongal/', 'Pongal'], ['By tradition', '/traditions/', 'Traditions'], ['By place', '/web/', 'The web of places'], ['By telling', '/tellings/', 'Tellings'], ['Walk the circuit', '/traditions/warkari/#circuit', 'The walk to Pandharpur']]) }),
 
     '/round/pongal/': () => page({ path: '/round/pongal/', title: 'Pongal', desc: 'A harvest festival of Tamils: its names in five languages, its four days by name, and a kolam.', crumb: [HOME, ['/round/', 'The round of the year']],
@@ -34,6 +32,6 @@ ${LEADS}`,
         [['By tradition', '/traditions/shaiva-siddhanta/', 'Shaiva Siddhanta, which draws on Tamil hymns'], ['By telling', '/tellings/tevaram-1-1/', 'A Tamil hymn: Tevaram 1.1'], ['By place', '/web/#madurai', 'Madurai on the web of places'], ['By season', '/round/', 'The round of the year'], ['Another telling', '', ph('Sankranti, the related festival', 'we have no source yet')]]) }),
   }, records: [
     { url: '/round/pongal/', title: 'Pongal', kind: 'Festival', desc: 'A harvest festival of Tamils', names: [pon.names_own.ta, pon.names_own.kn, pon.names_own.ml, pon.names_own.si, 'Bhogi', 'Thai Pongal', 'Mattu Pongal', 'Kaanum Pongal'], own: ['ta', 'ml', 'si', 'kn'].map((l) => [l, pon.names_own[l]]) },
-    { url: '/round/', title: 'The round of the year', kind: 'Season', desc: 'Months, calendars and a sound', names: [] },
+    { url: '/round/', title: 'The round of the year', kind: 'Season', desc: 'Months, calendars and a festival', names: [] },
   ] };
 }

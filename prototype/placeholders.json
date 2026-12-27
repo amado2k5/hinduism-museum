@@ -165,11 +165,6 @@
   "why": "we have none of them, and compute no festival date here"
  },
  {
-  "page": "/round/",
-  "what": "the names of the players, the temple and the words of people who hear this music there",
-  "why": "the recording’s page does not give them"
- },
- {
   "page": "/round/pongal/",
   "what": "what is done on each day, and why, in their own words",
   "why": "we have no source from inside yet"
@@ -233,6 +228,11 @@
   "page": "/shared/angkor/",
   "what": "the later life of Angkor, in the museum of Buddhism",
   "why": "the page does not exist yet"
+ },
+ {
+  "page": "/sounds/",
+  "what": "a Vedic recitation, and Tevaram hymns sung in their modes",
+  "why": "we have found no page to send you to yet"
  },
  {
   "page": "/tellings/",

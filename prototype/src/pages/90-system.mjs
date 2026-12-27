@@ -17,7 +17,7 @@ export default function (ctx) {
     ['Things in museums', 'Cleveland Museum of Art; Art Institute of Chicago; The Metropolitan Museum of Art', 'CC0 or public domain, as each record states'],
     ['Two hymns', 'The editions are named on each page', 'named on each page'],
     ['Two laws of India', 'English Wikisource', ctx.content('india-constitution-article-17').licence],
-    ['Pictures and sound', 'Wikimedia Commons; the maker stands beside each', 'named beside each'],
+    ['Pictures', 'Wikimedia Commons; the maker stands beside each', 'named beside each'],
     ['Land on the maps', 'Natural Earth', 'public domain'],
   ];
 
@@ -38,7 +38,7 @@ ${part(html`By name: ${ctx.records.length} records`, list(az()))}`,
     '/about/method/': () => page({ path: '/about/method/', title: 'How it was made, and what is not checked', desc: 'AI agents built this museum. Where every word comes from, and what no person has checked.', crumb: [HOME],
       body: place(html`${arrive({ sort: 'About this museum', name: 'How it was made, and what is not checked', lede: 'AI agents built this museum. No person has checked it.' })}
 ${part('Who built it', html`<p>AI agents designed these pages, chose the records and wrote every word that is not a quotation. A founder commissioned the work and decides what is published.</p>
-<p><b>No person has checked</b> the words, the names, the dates, the texts in their languages, the pictures or the sound. No member of any tradition shown here has read its page. Where a member of a tradition or a reader of a language finds a fault, the museum is wrong.</p>
+<p><b>No person has checked</b> the words, the names, the dates, the texts in their languages, or the pictures. No member of any tradition shown here has read its page. Where a member of a tradition or a reader of a language finds a fault, the museum is wrong.</p>
 <p>Nothing that you do here calls an AI model.</p>`)}
 ${part('Real or marked', html`<p>Every sentence, date, name, number and picture comes from a file with a named source, or it is missing. What is missing is marked like this: ${ph('a text in the words of those who recite it', 'this one is only an example')}. Nothing stands between the two.</p><p>This prototype shows a few records of each kind. A subject that is absent is not thought unimportant.</p>`)}
 ${part('Five kinds of sentence', html`<p>A word, a name and the shape of a line say what kind of sentence you are reading, and whose it is.</p>
@@ -52,6 +52,7 @@ ${part('Sacred texts', html`<p>No verse was typed, completed or corrected by an 
 ${part('Images of deities', html`<p>An image of a deity may stand on an inside page, whole and never cropped, with a note before it. It never stands on the first screen, on a list page or in a link preview, and it is never an ornament. In this prototype all things in museums are shown in words only. An AI agent looked at every picture before it was used.</p>`)}
 ${part('Calendars', html`<p>There are many regional calendars. We have none yet, and no festival date is computed. The Indian national calendar on the page of <a href="/round/">the round of the year</a> is the reformed civil calendar in your browser’s data.</p>`)}
 ${part('Names', html`<p>The names in other scripts come from Wikidata, Wikipedia and Pleiades. No person has checked them. Where no file gives a name, the page says so.</p>`)}
+${part('Write to us', html`<p><a href="mailto:hinduism@islam.museum">hinduism@islam.museum</a></p>`)}
 ${part('Sources', html`<div class="scroll" role="region" aria-label="Sources" tabindex="0"><table class="wide"><caption>What stands in this prototype, and where it comes from</caption><thead><tr><th scope="col">What</th><th scope="col">Source</th><th scope="col">Licence</th></tr></thead><tbody>${files.map(([a, b, c]) => html`<tr><th scope="row">${a}</th><td>${b}</td><td>${c}</td></tr>`)}</tbody></table></div>
 <p>Wikipedia and Wikidata can be edited by anyone. Their sentences and labels are a first step.</p>`)}`,
         [['By tradition', '/traditions/lingayats/', 'Lingayats: how a disputed question is shown'], ['Another telling', '/crossing/caste-and-untouchability/', 'Caste and untouchability: how a law is shown'], ['By place', '/things/', 'Things: how an image of a deity is shown'], ['By telling', '/tellings/rigveda-10-129/', 'Rigveda 10.129: how a text is shown']]) }),

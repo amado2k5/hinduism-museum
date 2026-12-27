@@ -1,17 +1,26 @@
 [
  {
-  "id": "kerala-temple-music",
-  "file": "temple-music-kerala.ogg",
-  "title": "Thakil & Nadaswaram during temple Deeparadhana.ogg",
-  "by": "Vis M",
-  "licence": "CC BY 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Thakil_%26_Nadaswaram_during_temple_Deeparadhana.ogg",
+  "id": "song-kumaon",
+  "title": "Om Navashivam, traditional Hindu song, Kumaon, Uttarakhand, India",
+  "seconds": 115,
+  "about": "a devotional song, not a recitation of scripture",
+  "care": "The singer is not named on its page.",
+  "by": "Yann",
+  "licence": "CC BY-SA 4.0",
+  "at": "Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Om_Navashivam,_traditional_hindu_song,_Kumaon,_Uttarakhand,_India.ogg",
+  "opened": "2026-12-27"
+ },
+ {
+  "id": "temple-music-kerala",
+  "title": "Thakil and Nadaswaram during temple Deeparadhana",
   "seconds": 615,
   "about": "drum and oboe during evening worship",
-  "care": [
-   "not listened to",
-   "players not named"
-  ],
-  "original": "/Volumes/LaCie/hinduism-museum-raw/audio/design/temple-music-kerala.ogg"
+  "care": "The players are not named on its page.",
+  "by": "Vis M",
+  "licence": "CC BY 4.0",
+  "at": "Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Thakil_%26_Nadaswaram_during_temple_Deeparadhana.ogg",
+  "opened": "2026-12-27"
  }
 ]
