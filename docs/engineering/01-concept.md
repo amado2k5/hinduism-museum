@@ -25,20 +25,15 @@ for whom the same place is holy.
 
 ## The first question, and the first screen
 
-"Where do you begin?" A festival, a hymn, a walk, a lake, a poet, an ocean crossed, a village. Each stands under its own name in its
+"Where do you begin?" A festival, a hymn, a walk, an island, a poet, an ocean crossed, a village. Each stands under its own name in its
 own script. A field takes a name or a place that the visitor already knows.
 
-## The line at the threshold
+## No drawing at the threshold
 
-The first screen carries one drawing: a lattice of dots with a single line around them. It follows the kolam that Tamil Hindu women
-draw at the threshold before dawn. That is a daily rite and not decoration: most women who were asked say they draw it to welcome
-deities, and its absence can tell of a death in the house. So the museum keeps to this:
-
-1. It stands at the threshold only, once, and never as a border, a bullet, a loader or a background.
-2. The line closes and every dot is enclosed, as the custom asks. The program that draws it checks both.
-3. It shows no deity, no sacred letter and no lotus.
-4. The page says what it is, who draws it, and that this one was drawn by a program and is not a kolam that anyone offered.
-5. **It goes at once if Tamil readers find it wrong.** The founder may also decide so at STOP 1.
+The first prototype drew a lattice of dots with one line around them, after the kolam that Tamil Hindu women draw at the threshold before dawn.
+That is a daily rite: most women who were asked say they draw it to welcome deities. A reader of the design saw ornament in the drawing, and the rule
+for that case was written before: it goes. The threshold is now a plain band of colour. A photograph of a real kolam, drawn for Pongal, stands with
+the festival it belongs to.
 
 ## What it is not
 

@@ -40,23 +40,24 @@ ${part(html`By name: ${ctx.records.length} records`, list(az()))}`,
 ${part('Who built it', html`<p>AI agents designed these pages, chose the records and wrote every word that is not a quotation. A founder commissioned the work and decides what is published.</p>
 <p><b>No person has checked</b> the words, the names, the dates, the texts in their languages, the pictures or the sound. No member of any tradition shown here has read its page. Where a member of a tradition or a reader of a language finds a fault, the museum is wrong.</p>
 <p>Nothing that you do here calls an AI model.</p>`)}
-${part('Real or marked', html`<p>Every sentence, date, name, number and picture comes from a file with a named source, or it is missing. What is missing is marked like this: ${ph('what is to come', 'why it is not here')}. Nothing stands between the two.</p><p>This prototype shows a few records of each kind. A subject that is absent is not thought unimportant.</p>`)}
+${part('Real or marked', html`<p>Every sentence, date, name, number and picture comes from a file with a named source, or it is missing. What is missing is marked like this: ${ph('a text in the words of those who recite it', 'this one is only an example')}. Nothing stands between the two.</p><p>This prototype shows a few records of each kind. A subject that is absent is not thought unimportant.</p>`)}
 ${part('Five kinds of sentence', html`<p>A word, a name and the shape of a line say what kind of sentence you are reading, and whose it is.</p>
 ${told('telling', 'a story, a song or a hymn', html`<p>What is told. It is given as its tellers tell it.</p>`)}
 ${told('held', 'a tradition, a teacher or a family', html`<p>What people of a tradition hold or teach, in their own words.</p>`)}
 ${told('finding', 'named scholars', html`<p>What research finds, with the names of those who found it.</p>`)}
 ${told('view', 'one side', html`<p>What one side says where sides differ. The other sides stand beside it.</p>`)}
+${told('witness', 'a person who was there', html`<p>What a person who lived through something says about it. It is never set down as one view among others.</p>`)}
 ${told('record', 'a law, a museum, a list or an encyclopaedia', html`<p>What a record states, in its own words.</p>`)}`)}
 ${part('Sacred texts', html`<p>No verse was typed, completed or corrected by an AI model. A program copied each from a file, and the page names the edition and the translator. No verse was converted from one script to another.</p>`)}
 ${part('Images of deities', html`<p>An image of a deity may stand on an inside page, whole and never cropped, with a note before it. It never stands on the first screen, on a list page or in a link preview, and it is never an ornament. In this prototype all things in museums are shown in words only. An AI agent looked at every picture before it was used.</p>`)}
-${part('Calendars', html`<p>There are many regional calendars. None is harvested yet, and no festival date is computed. The Indian national calendar on the page of <a href="/round/">the round of the year</a> is the reformed civil calendar in your browser’s data.</p>`)}
-${part('Names', html`<p>The names in other scripts come from Wikidata, Wikipedia and Pleiades. They are leads and not yet checked by a reader of each language. Where no file gives a name, the page says so.</p>`)}
+${part('Calendars', html`<p>There are many regional calendars. We have none yet, and no festival date is computed. The Indian national calendar on the page of <a href="/round/">the round of the year</a> is the reformed civil calendar in your browser’s data.</p>`)}
+${part('Names', html`<p>The names in other scripts come from Wikidata, Wikipedia and Pleiades. No reader of each language has checked them yet. Where no file gives a name, the page says so.</p>`)}
 ${part('Sources', html`<div class="scroll" role="region" aria-label="Sources" tabindex="0"><table class="wide"><caption>What stands in this prototype, and where it comes from</caption><thead><tr><th scope="col">What</th><th scope="col">Source</th><th scope="col">Licence</th></tr></thead><tbody>${files.map(([a, b, c]) => html`<tr><th scope="row">${a}</th><td>${b}</td><td>${c}</td></tr>`)}</tbody></table></div>
-<p>Wikipedia and Wikidata can be edited by anyone. Their sentences and labels are leads for a prototype.</p>`)}`,
+<p>Wikipedia and Wikidata can be edited by anyone. Their sentences and labels are a first step.</p>`)}`,
         [['By tradition', '/traditions/lingayats/', 'Lingayats: how a disputed question is shown'], ['Another telling', '/crossing/caste-and-untouchability/', 'Caste and untouchability: how a law is shown'], ['By place', '/things/', 'Things: how an image of a deity is shown'], ['By telling', '/tellings/rigveda-10-129/', 'Rigveda 10.129: how a text is shown']]) }),
 
-    '/404.html': () => page({ path: '/404.html', title: 'Not here', desc: 'This page is not in the museum.',
-      body: place(html`${arrive({ sort: 'No page at this address', name: 'This place is not here', lede: 'The address may be mistyped, or the page may not be built yet.' })}
+    '/404.html': () => page({ path: '/404.html', title: 'Not here', desc: 'No path leads to this address yet.',
+      body: place(html`${arrive({ sort: 'No page at this address', name: 'No path leads here yet', lede: 'Take one of the ways on, or write a name in the field above.' })}
 <p><a class="btn" href="/directory/">Every page by name</a></p>`,
         [['By place', '/web/', 'The web of places'], ['By season', '/round/pongal/', 'Pongal'], ['By person', '/lives/', 'Lives'], ['By telling', '/tellings/', 'Tellings']]) }),
   }, records: [{ url: '/about/method/', title: 'How it was made, and what is not checked', kind: 'About', desc: 'Built by AI agents', names: ['Method', 'Sources', 'About'] }] };

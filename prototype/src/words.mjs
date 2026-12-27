@@ -19,7 +19,7 @@ export function mark(text, { deva = 'sa', latin = {} } = {}) {
 
 export const wikipedia = (r) => src({ title: r.statement.source, where: r.statement.url, licence: r.statement.licence, checked: false });
 export const wikidata = (r, what = 'Names') => src({ title: `${what}: Wikidata ${r.wikidata}, revision ${r.wikidata_revision}`, licence: 'CC0', checked: false });
-export const LEADS = html`<p class="note">Sentences from Wikipedia and labels from Wikidata are leads for a prototype. The museum’s own records will rest on better sources.</p>`;
+export const LEADS = html`<p class="note">Sentences from Wikipedia and labels from Wikidata are a first step. The museum itself will rest on better sources.</p>`;
 /** Wikipedia's sentence, word for word, with article, revision, address and licence. */
 export const quote = (r, opts = {}) => html`<blockquote><p>${mark(r.statement.text, opts)}</p></blockquote>${wikipedia(r)}`;
 export const onRecord = (r, opts) => told('record', 'English Wikipedia, word for word', quote(r, opts));

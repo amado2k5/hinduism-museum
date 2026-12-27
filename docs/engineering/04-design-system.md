@@ -5,8 +5,8 @@ they agree.
 
 ## Idea
 
-Arriving. One name stands very large, in the script of its people. The ways on stand beside it, behind one upright line. Thin lines part
-the rest; records have no boxes.
+A threshold, and arriving. A broad band of rani pink stands at the head and at the foot of every page; it holds the name, the field and the parts.
+Below it one name stands very large, in the script of its people, with the ways on beside it. Titles are heavy and without serifs.
 
 ## Colour
 
@@ -17,7 +17,8 @@ the rest; records have no boxes.
 | Rani pink: links, marks on the map | `#B0146A` | `#FF7AC8` |
 | Visited | `#6B2C7A` | `#D9A8F2` |
 | Line, hairline | `#62755A`, `#B4CBA7` | `#7B9682`, `#2F5A41` |
-| Focus | `#0B4FB0` | `#FFE08A` |
+| Band, and words on it | `#A20F5E`, `#FFFFFF` | `#7D0B48`, `#FFFFFF` |
+| Focus | `#0B4FB0` | `#9ED8FF` |
 | A chosen verse or row | `#FFE9A8` | `#4C4A17` |
 
 Lowest text contrast: 5.31 (light) and 5.32 (dark), both pink on the second ground; WCAG AA asks for 4.5. Links are underlined, so pink is
@@ -27,7 +28,7 @@ never the only sign. In the dark theme the two halves of the month change their 
 
 | Script | Typeface |
 |---|---|
-| Latin | Castoro to read, Anek Latin for the interface |
+| Latin | Castoro to read, Anek Latin for titles and the interface |
 | Devanagari | Tiro Devanagari Sanskrit; Tiro Devanagari Hindi for Hindi and Marathi |
 | Tamil, Bangla, Telugu, Kannada, Gurmukhi | Tiro, one face for each |
 | Malayalam, Gujarati, Odia | Anek, one face for each |
@@ -43,14 +44,18 @@ steps.
 
 - Corners: 22 px on controls, 2 px on panels, 0 on pictures. No shadow, no gradient.
 - Pictures are whole, with no words over them. Wide tables move inside their own frame.
-- One lattice of dots with a closed line, on the first screen only. It follows the kolam, a daily rite of Tamil Hindu women, so it is no
-  ornament for use elsewhere: see the five rules in `01-concept.md`.
+- No drawn ornament. The first prototype had a drawn kolam at the threshold; it was taken out (decision 14).
+- The map draws the land as dots, without borders.
+- On a phone the parts wrap over lines, so none is hidden at the side.
 - Motion carries no meaning. With "reduce motion" there is no smooth scrolling.
 
 ## Kinds of sentence
 
 A word, the name of the speaker, and a line whose shape differs; never colour alone. **Told:** dotted. **Held:** double. **Found:** thin.
-**One view:** broken. **On record:** short and heavy. A dotted frame marks what is missing, and why.
+**One view:** broken. **On record:** short and heavy. **Witness:** the whole width.
+
+**A gap** is named in one short phrase, after the word "Not here yet:". The reasons stand once, at the end of the page. A person who lived through something has a kind of their
+own (**Witness**), so that nobody who was harmed stands under "One view".
 
 ## Signature interactions
 

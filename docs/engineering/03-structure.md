@@ -15,7 +15,7 @@ sources and their licences, and the words "no person has checked it".
 | Round of the year (list, one) | `/round/`, `/round/<slug>/` | A festival and who keeps it | names, days, calendar, region |
 | Lives (list, one) | `/lives/`, `/lives/<slug>/` | A person | every date with who states it, own words, tellings of the life |
 | Things (list, one) | `/things/`, `/things/<slug>/` | An object | holder, accession, date, material, earlier holders |
-| Hard crossings (list, one) | `/crossing/`, `/crossing/<slug>/` | Painful or disputed history | note, law and findings as fact, named voices |
+| Painful histories (list, one) | `/crossing/`, `/crossing/<slug>/` | Painful or disputed history | note, law and findings as fact, named voices |
 | Shared subjects (list, one) | `/shared/`, `/shared/<slug>/` | What a sister museum tells too | who tells which part |
 | Search; every page by name | `/search/`, `/directory/` | Any spelling or script on file | all names |
 | Method; not found | `/about/method/`, `/404.html` | Who built this; ways on | none |

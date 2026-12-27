@@ -17,3 +17,6 @@ One line each, with the reason. Decisions for all four museums are in `religions
 | 11 | 2026-12-26 | The page on the Lingayats asks a question and gives no verdict. | Decision 17 of the founder. |
 | 12 | 2026-12-26 | The words "door", "from here" and "outward" are not used for moving. "Round" is used only for the round of the year. | Morocco and Sudan have them. |
 | 13 | 2026-12-26 | A picture of people bathing at Varanasi is not used. | Private living people in an act of worship. |
+| 14 | 2026-12-26 | The drawn kolam at the first screen is taken out. | A reader of the design saw ornament in it. It is a daily rite, and a program had drawn it. |
+| 15 | 2026-12-26 | The threshold is a broad band of rani pink; titles are without serifs; the map is made of dots. | With thin lines and serif titles its inner pages looked like Christianity's. |
+| 16 | 2026-12-26 | "Ways on" leaves out what only repeats the head of the page. | A way on should lead somewhere particular. |

@@ -17,9 +17,9 @@ ${part('With a hymn', list(
 ${part('With a tradition', list(
     item(own('ban-Latn', by('Balinese Hinduism').names_own.ban), '/traditions/bali/', 'Bali'),
     item(own('bn', by('Gaudiya Vaishnavism').names_own.bn), '/traditions/gaudiya-vaishnavism/', 'Gaudiya Vaishnavism'),
-    item(own('kn', by('Lingayatism').names_own.kn), '/traditions/lingayats/', 'Lingayats', 'Is this tradition a part of Hinduism? Lingayats and others answer differently.'),
+    item(own('kn', by('Lingayatism').names_own.kn), '/traditions/lingayats/', 'Lingayats', 'Many Lingayats call theirs a religion of its own, and not a part of Hinduism.'),
     item(own('ta', by('Shaiva Siddhanta').names_own.ta), '/traditions/shaiva-siddhanta/', 'Shaiva Siddhanta'),
-    item('', '/traditions/trinidad-and-tobago/', 'Trinidad and Tobago', ph('its name in Bhojpuri', 'not found in a source')),
+    item('', '/traditions/trinidad-and-tobago/', 'Trinidad and Tobago', ph('its name in Bhojpuri', 'we found it in no source')),
     item(own('mr', 'वारकरी'), '/traditions/warkari/', 'Warkari')))}
 ${part('With a person', list(...people.map(([n, href, name, l]) => item(own(l, l === 'bn' ? 'রাসসুন্দরী দেবী' : by(n).names_own[l]), href, name))))}
 ${part('With a place', list(
@@ -32,12 +32,12 @@ ${part('With a thing', list(
     item('', '/things/', 'All the things in this prototype')))}
 ${part('With a hard question, or a neighbour', list(
     item('', '/crossing/caste-and-untouchability/', 'Caste and untouchability', 'A page that opens with a note.'),
-    item('', '/crossing/', 'Hard crossings'),
+    item('', '/crossing/', 'Painful histories'),
     item('', '/shared/', 'Shared with other museums')))}
 ${part('To come', list(
-    html`<li><h3>With a river</h3><p>${ph('a river, told by people who live, work and pray on its banks', 'no record of a river is harvested yet')}</p></li>`,
-    html`<li><h3>With a village goddess</h3><p>${ph('a village goddess, in the words of the people who keep her shrine', 'no such record is harvested yet')}</p></li>`,
-    html`<li><h3>With a word</h3><p>${ph('one word, with the languages it is used in and what it means to those who use it', 'no dictionary or source for a word is harvested yet')}</p></li>`))}
+    html`<li><h3>With a river</h3><p>${ph('a river, told by people who live, work and pray on its banks', 'we have no source yet')}</p></li>`,
+    html`<li><h3>With a village goddess</h3><p>${ph('a village goddess, in the words of the people who keep her shrine', 'we have no source yet')}</p></li>`,
+    html`<li><h3>With a word</h3><p>${ph('one word, with the languages it is used in and what it means to those who use it', 'we have no dictionary or source for a word yet')}</p></li>`))}
 ${LEADS}`,
       [['By place', '/web/', 'The web of places'], ['By telling', '/tellings/', 'Tellings'], ['By tradition', '/traditions/', 'Six traditions, by name'], ['By season', '/round/', 'The round of the year'], ['By person', '/lives/', 'Lives'], ['Walk the circuit', '/traditions/warkari/#circuit', 'The walk to Pandharpur']]),
   }) }, records: [{ url: '/beginnings/', title: 'Beginnings', kind: 'List', desc: 'Every place to begin, by kind', names: [] }] };
