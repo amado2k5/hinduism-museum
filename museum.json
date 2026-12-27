@@ -5,8 +5,8 @@
   "wikidata": "Q9089"
  },
  "engine": {
-  "ref": "ff996821baa09bb0b7ba7a53f4e99a170d8524f1",
-  "sha": "ff996821baa09bb0b7ba7a53f4e99a170d8524f1"
+  "ref": "42964d68d6820e4263cb4be6aa05507466659ffc",
+  "sha": "42964d68d6820e4263cb4be6aa05507466659ffc"
  },
  "lang": "en",
  "title": "Crossings",
@@ -52,5 +52,7 @@
  "budgets": {
   "scripts": 50000,
   "fonts": 260000
- }
+ },
+ "email": "hinduism@islam.museum",
+ "support": true
 }
