@@ -66,13 +66,23 @@
    "Odia": "Anek Odia",
    "Grantha": "Noto Sans Grantha",
    "Balinese": "Noto Sans Balinese"
-  }
+  },
+  "arabic": [
+   "Tiro Devanagari Sanskrit",
+   "Tiro Tamil"
+  ]
  },
  "type": {
   "base": 18.5,
   "scale": 1.333,
   "measure": 66,
-  "leading": 1.6
+  "leading": 1.6,
+  "steps": {
+   "1600": 18.5,
+   "1920": 18.5,
+   "2560": 18.5,
+   "3840": 18.5
+  }
  },
  "radius": {
   "control": 22,
@@ -86,7 +96,13 @@
  "texture": [
   "none; the map draws the land as dots"
  ],
- "motion": "none that carries meaning",
+ "motion": {
+  "none": {
+   "ms": 0,
+   "easing": "none",
+   "what": "nothing moves"
+  }
+ },
  "reducedMotion": "smooth scrolling is off",
  "themes": {
   "light": {
@@ -169,6 +185,22 @@
     "onAccent": "#FFFFFF",
     "focus": "#0B4FB0",
     "mark": "#FFE9A8"
+   },
+   "tokens": {
+    "ground": "#E9F5E1",
+    "ground2": "#D9EBCF",
+    "band": "#A20F5E",
+    "onBand": "#FFFFFF",
+    "ink": "#14200F",
+    "ink2": "#3E4D38",
+    "rule": "#62755A",
+    "link": "#B0146A",
+    "visited": "#6B2C7A",
+    "accent": "#B0146A",
+    "focus": "#0B4FB0",
+    "mark": "#FFE9A8",
+    "on_accent": "#FFFFFF",
+    "focus_on_accent": "#FFFFFF"
    }
   },
   "dark": {
@@ -251,6 +283,22 @@
     "onAccent": "#0C2A1A",
     "focus": "#9ED8FF",
     "mark": "#4C4A17"
+   },
+   "tokens": {
+    "ground": "#0C2A1A",
+    "ground2": "#153A28",
+    "band": "#7D0B48",
+    "onBand": "#FFFFFF",
+    "ink": "#EEF5E8",
+    "ink2": "#B5C7B4",
+    "rule": "#7B9682",
+    "link": "#FF7AC8",
+    "visited": "#D9A8F2",
+    "accent": "#FF7AC8",
+    "focus": "#9ED8FF",
+    "mark": "#4C4A17",
+    "on_accent": "#0C2A1A",
+    "focus_on_accent": "#0C2A1A"
    }
   }
  },
@@ -258,5 +306,7 @@
   "projection": "plate carrée",
   "lon0": 80,
   "land": "a pattern of dots"
- }
+ },
+ "motionNote": "none that carries meaning",
+ "formNote": "Added for the check of the engine: \"faces.arabic\" holds the faces of other scripts than Latin that the pages use today (\"faces.scripts\" has the whole plan); \"type.steps\" is the one size at every width; \"tokens\" repeats \"colours\" under the names of the engine, without the hairline, a line without meaning that carries no contrast."
 }

@@ -1,0 +1,47 @@
+{
+ "v": 1,
+ "id": "sanskrit-latin-letters",
+ "lang": "sa-Latn",
+ "dir": "ltr",
+ "edition": "Rigveda, morphologically annotated text of the University of Zurich, in VedaWeb",
+ "translator": null,
+ "lic": "cc-by",
+ "terms": "CC BY 4.0",
+ "source": "source/rigveda-vedaweb",
+ "url": "https://github.com/VedaWebProject/vedaweb-data/tree/d3eb8af7324338161520d2d35eae8f7e985a19a5/rigveda/TEI",
+ "from": {
+  "file": "rigveda-10-129.json",
+  "version": 2
+ },
+ "hash": "ede9f91fb76a62ed9586b5e99829d79cedafe1231ff81ab39a575b7efee61801",
+ "lines": [
+  [
+   "10.129.1",
+   "nā́sad āsīn nó sád āsīt tadā́nīṃ\nnā́sīd rájo nó vyòmā paró yát\nkím ā́varīvaḥ kúha kásya śármann\námbhaḥ kím āsīd gáhanaṃ gabhīrám"
+  ],
+  [
+   "10.129.2",
+   "ná mr̥tyúr āsīd amŕ̥taṃ ná tárhi\nná rā́tryā áhna āsīt praketáḥ\nā́nīd avātáṃ svadháyā tád ékaṃ\ntásmād dhānyán ná paráḥ kíṃ canā́sa"
+  ],
+  [
+   "10.129.3",
+   "táma āsīt támasā gūḷhám ágre\n-apraketáṃ saliláṃ sárvam ā idám\ntuchyénābhv ápihitaṃ yád ā́sīt\ntápasas tán mahinā́jāyataíkam"
+  ],
+  [
+   "10.129.4",
+   "kā́mas tád ágre sám avartatā́dhi\nmánaso rétaḥ prathamáṃ yád ā́sīt\nsató bándhum ásati nír avindan\nhr̥dí pratī́ṣyā kaváyo manīṣā́"
+  ],
+  [
+   "10.129.5",
+   "tiraścī́no vítato raśmír eṣām\nadháḥ svid āsī́3d upári svid āsī3t\nretodhā́ āsan mahimā́na āsan\nsvadhā́ avástāt práyatiḥ parástāt"
+  ],
+  [
+   "10.129.6",
+   "kó addhā́ veda ká ihá prá vocad\nkúta ā́jātā kúta iyáṃ vísr̥ṣṭiḥ\narvā́g devā́ asyá visárjanena-\n-áthā kó veda yáta ābabhū́va"
+  ],
+  [
+   "10.129.7",
+   "iyáṃ vísr̥ṣṭir yáta ābabhū́va\nyádi vā dadhé yádi vā ná\nyó asyā́dhyakṣaḥ paramé vyòman\nsó aṅgá veda yádi vā ná véda"
+  ]
+ ]
+}
