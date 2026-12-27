@@ -1,0 +1,166 @@
+{
+ "about": "Copied unchanged from _work/scout-jhb/places.json: only the five places used on /web/. \"sought\" is the name the harvest looked for; the title is the title of the Pleiades record.",
+ "source": {
+  "places_file": "/Volumes/LaCie/religion-museums/datasets/places/pleiades-places.csv.gz",
+  "names_file": "/Volumes/LaCie/religion-museums/datasets/places/pleiades-names.csv.gz",
+  "manifest": "/Volumes/LaCie/religion-museums/manifests/harvest_manifest-copies.jsonl (source 'pleiades')",
+  "license": "CC BY 3.0 (Pleiades)",
+  "license_class": "cc-by",
+  "source_url": "https://pleiades.stoa.org/downloads"
+ },
+ "coordinate_order": "latitude, longitude (columns reprLat, reprLong of the places file: Pleiades' representative point)",
+ "places": [
+  {
+   "sought": "Taxila",
+   "museums": "hinduism/buddhism",
+   "pleiades_id": "60083",
+   "title": "Taxila",
+   "uri": "https://pleiades.stoa.org/places/60083",
+   "latitude": 33.745685,
+   "longitude": 72.815207,
+   "locationPrecision": "precise",
+   "featureTypes": "settlement",
+   "description": "An ancient city with the ruins of the Gandhāran city of Takṣaśilā, an important Hindu and Buddhist center. (cited: BAtlas 6 C3 Taxila)",
+   "fields": "title, reprLat, reprLong, locationPrecision, featureTypes, description (places file); nameAttested, nameLanguage, nameTransliterated, timePeriods, title (names file, rows whose path starts /places/<id>/)",
+   "names": [
+    {
+     "nameAttested": "Τάξιλα",
+     "nameLanguage": "grc",
+     "nameTransliterated": "Taxila",
+     "timePeriods": "HRL",
+     "title": "Taxila"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "la",
+     "nameTransliterated": "Taxilae",
+     "timePeriods": "RL",
+     "title": "Taxilae"
+    }
+   ]
+  },
+  {
+   "sought": "Mathura",
+   "museums": "hinduism/buddhism",
+   "pleiades_id": "59931",
+   "title": "Methora",
+   "uri": "https://pleiades.stoa.org/places/59931",
+   "latitude": 27.483527,
+   "longitude": 77.678846,
+   "locationPrecision": "precise",
+   "featureTypes": "settlement",
+   "description": "An ancient place, cited: BAtlas 6 D4 Methora",
+   "fields": "title, reprLat, reprLong, locationPrecision, featureTypes, description (places file); nameAttested, nameLanguage, nameTransliterated, timePeriods, title (names file, rows whose path starts /places/<id>/)",
+   "names": [
+    {
+     "nameAttested": "Methora",
+     "nameLanguage": "la",
+     "nameTransliterated": "Methora",
+     "timePeriods": "HR",
+     "title": "Methora"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "",
+     "nameTransliterated": "Modoura",
+     "timePeriods": "R",
+     "title": "Modoura"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "",
+     "nameTransliterated": "Methorgum",
+     "timePeriods": "R",
+     "title": "Methorgum"
+    },
+    {
+     "nameAttested": "Methorcum",
+     "nameLanguage": "la",
+     "nameTransliterated": "Methorcum",
+     "timePeriods": "R",
+     "title": "Methorcum"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "hi",
+     "nameTransliterated": "Mathurā, Mathura",
+     "timePeriods": "M",
+     "title": "Mathurā"
+    }
+   ]
+  },
+  {
+   "sought": "Kanchipuram",
+   "museums": "hinduism/buddhism",
+   "pleiades_id": "839190400",
+   "title": "Kanchipuram",
+   "uri": "https://pleiades.stoa.org/places/839190400",
+   "latitude": 12.836393,
+   "longitude": 79.7053304,
+   "locationPrecision": "precise",
+   "featureTypes": "settlement, settlement-modern",
+   "description": "An ancient city of India, founded in the 4th century BCE and frequently mentioned in literature thereafter, is still a center of religious life and architecture, as well as the textile industry.",
+   "fields": "title, reprLat, reprLong, locationPrecision, featureTypes, description (places file); nameAttested, nameLanguage, nameTransliterated, timePeriods, title (names file, rows whose path starts /places/<id>/)",
+   "names": [
+    {
+     "nameAttested": "காஞ்சிபுரம்",
+     "nameLanguage": "ta",
+     "nameTransliterated": "Kanchipuram, Kāñcipuram",
+     "timePeriods": "T",
+     "title": "Kanchipuram"
+    }
+   ]
+  },
+  {
+   "sought": "Madurai",
+   "museums": "hinduism/buddhism",
+   "pleiades_id": "50138",
+   "title": "Modoura",
+   "uri": "https://pleiades.stoa.org/places/50138",
+   "latitude": 9.90839,
+   "longitude": 78.122503,
+   "locationPrecision": "precise",
+   "featureTypes": "settlement",
+   "description": "An ancient place, cited: BAtlas 5 D5 Modoura",
+   "fields": "title, reprLat, reprLong, locationPrecision, featureTypes, description (places file); nameAttested, nameLanguage, nameTransliterated, timePeriods, title (names file, rows whose path starts /places/<id>/)",
+   "names": [
+    {
+     "nameAttested": "",
+     "nameLanguage": "",
+     "nameTransliterated": "Modoura",
+     "timePeriods": "R",
+     "title": "Modoura"
+    }
+   ]
+  },
+  {
+   "sought": "Ujjain",
+   "museums": "hinduism/buddhism",
+   "pleiades_id": "59972",
+   "title": "Ozene",
+   "uri": "https://pleiades.stoa.org/places/59972",
+   "latitude": 23.177194,
+   "longitude": 75.782933,
+   "locationPrecision": "precise",
+   "featureTypes": "settlement",
+   "description": "An ancient place, cited: BAtlas 6 D5 Ozene",
+   "fields": "title, reprLat, reprLong, locationPrecision, featureTypes, description (places file); nameAttested, nameLanguage, nameTransliterated, timePeriods, title (names file, rows whose path starts /places/<id>/)",
+   "names": [
+    {
+     "nameAttested": "",
+     "nameLanguage": "",
+     "nameTransliterated": "Ozene",
+     "timePeriods": "R",
+     "title": "Ozene"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "",
+     "nameTransliterated": "Ozoamis",
+     "timePeriods": "R",
+     "title": "Ozoamis"
+    }
+   ]
+  }
+ ]
+}

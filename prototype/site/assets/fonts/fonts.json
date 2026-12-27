@@ -1,0 +1,371 @@
+{
+ "budget": {
+  "english_only_bytes": 78088,
+  "all_bytes": 1084412,
+  "files": 19
+ },
+ "fonts": [
+  {
+   "file": "castoro-latin.woff2",
+   "family": "Castoro",
+   "source": "castoro/Castoro[wght].ttf",
+   "style": "normal",
+   "weight": "400 700",
+   "unicode_ranges": [
+    "U+0020-007E",
+    "U+00A0-00FF",
+    "U+0131",
+    "U+0152-0153",
+    "U+02C6",
+    "U+02DA",
+    "U+02DC",
+    "U+2010-2015",
+    "U+2018-201E",
+    "U+2020-2022",
+    "U+2026",
+    "U+2030",
+    "U+2032-2033",
+    "U+2039-203A",
+    "U+2044",
+    "U+20AC",
+    "U+2122",
+    "U+2212",
+    "U+2215"
+   ],
+   "bytes": 39020,
+   "licence_file": "OFL-castoro.txt"
+  },
+  {
+   "file": "castoro-latin-ext.woff2",
+   "family": "Castoro",
+   "source": "castoro/Castoro[wght].ttf",
+   "style": "normal",
+   "weight": "400 700",
+   "unicode_ranges": [
+    "U+0100-024F",
+    "U+02B9-02BF",
+    "U+0300-036F",
+    "U+1E00-1EFF"
+   ],
+   "bytes": 26280,
+   "licence_file": "OFL-castoro.txt"
+  },
+  {
+   "file": "castoro-italic-latin.woff2",
+   "family": "Castoro",
+   "source": "castoro/Castoro-Italic[wght].ttf",
+   "style": "italic",
+   "weight": "400 700",
+   "unicode_ranges": [
+    "U+0020-007E",
+    "U+00A0-00FF",
+    "U+0131",
+    "U+0152-0153",
+    "U+02C6",
+    "U+02DA",
+    "U+02DC",
+    "U+2010-2015",
+    "U+2018-201E",
+    "U+2020-2022",
+    "U+2026",
+    "U+2030",
+    "U+2032-2033",
+    "U+2039-203A",
+    "U+2044",
+    "U+20AC",
+    "U+2122",
+    "U+2212",
+    "U+2215"
+   ],
+   "bytes": 39912,
+   "licence_file": "OFL-castoro.txt"
+  },
+  {
+   "file": "castoro-italic-latin-ext.woff2",
+   "family": "Castoro",
+   "source": "castoro/Castoro-Italic[wght].ttf",
+   "style": "italic",
+   "weight": "400 700",
+   "unicode_ranges": [
+    "U+0100-024F",
+    "U+02B9-02BF",
+    "U+0300-036F",
+    "U+1E00-1EFF"
+   ],
+   "bytes": 27068,
+   "licence_file": "OFL-castoro.txt"
+  },
+  {
+   "file": "aneklatin-latin.woff2",
+   "family": "Anek Latin",
+   "source": "aneklatin/AnekLatin[wdth,wght].ttf",
+   "style": "normal",
+   "weight": "400 700",
+   "unicode_ranges": [
+    "U+0020-007E",
+    "U+00A0-00FF",
+    "U+0131",
+    "U+0152-0153",
+    "U+02BB-02BC",
+    "U+02C6",
+    "U+02DA",
+    "U+02DC",
+    "U+2010-2015",
+    "U+2018-201E",
+    "U+2020-2022",
+    "U+2026",
+    "U+2030",
+    "U+2032-2033",
+    "U+2039-203A",
+    "U+2044",
+    "U+20AC",
+    "U+2122",
+    "U+2212",
+    "U+2215"
+   ],
+   "bytes": 39068,
+   "licence_file": "OFL-aneklatin.txt"
+  },
+  {
+   "file": "aneklatin-latin-ext.woff2",
+   "family": "Anek Latin",
+   "source": "aneklatin/AnekLatin[wdth,wght].ttf",
+   "style": "normal",
+   "weight": "400 700",
+   "unicode_ranges": [
+    "U+0100-024F",
+    "U+0259",
+    "U+02B9-02BF",
+    "U+0300-036F",
+    "U+1E00-1EFF"
+   ],
+   "bytes": 34748,
+   "licence_file": "OFL-aneklatin.txt"
+  },
+  {
+   "file": "tirodevanagarisanskrit.woff2",
+   "family": "Tiro Devanagari Sanskrit",
+   "source": "tirodevanagarisanskrit/TiroDevanagariSanskrit-Regular.ttf",
+   "style": "normal",
+   "weight": "400",
+   "unicode_ranges": [
+    "U+0020",
+    "U+00A0",
+    "U+0900-097F",
+    "U+1CD0-1CFF",
+    "U+200C-200D",
+    "U+20B9",
+    "U+25CC",
+    "U+A8E0-A8FF"
+   ],
+   "bytes": 109100,
+   "licence_file": "OFL-tirodevanagarisanskrit.txt"
+  },
+  {
+   "file": "tirodevanagarisanskrit-italic.woff2",
+   "family": "Tiro Devanagari Sanskrit",
+   "source": "tirodevanagarisanskrit/TiroDevanagariSanskrit-Italic.ttf",
+   "style": "italic",
+   "weight": "400",
+   "unicode_ranges": [
+    "U+0020",
+    "U+00A0",
+    "U+0900-097F",
+    "U+1CD0-1CFF",
+    "U+200C-200D",
+    "U+20B9",
+    "U+25CC",
+    "U+A8E0-A8FF"
+   ],
+   "bytes": 116248,
+   "licence_file": "OFL-tirodevanagarisanskrit.txt"
+  },
+  {
+   "file": "tirodevanagarihindi.woff2",
+   "family": "Tiro Devanagari Hindi",
+   "source": "tirodevanagarihindi/TiroDevanagariHindi-Regular.ttf",
+   "style": "normal",
+   "weight": "400",
+   "unicode_ranges": [
+    "U+0020",
+    "U+00A0",
+    "U+0900-097F",
+    "U+200C-200D",
+    "U+20B9",
+    "U+25CC",
+    "U+A8E0-A8FF"
+   ],
+   "bytes": 62960,
+   "licence_file": "OFL-tirodevanagarihindi.txt"
+  },
+  {
+   "file": "tirotamil.woff2",
+   "family": "Tiro Tamil",
+   "source": "tirotamil/TiroTamil-Regular.ttf",
+   "style": "normal",
+   "weight": "400",
+   "unicode_ranges": [
+    "U+0020",
+    "U+00A0",
+    "U+0964-0965",
+    "U+0B80-0BFF",
+    "U+200C-200D",
+    "U+25CC"
+   ],
+   "bytes": 17168,
+   "licence_file": "OFL-tirotamil.txt"
+  },
+  {
+   "file": "tirobangla.woff2",
+   "family": "Tiro Bangla",
+   "source": "tirobangla/TiroBangla-Regular.ttf",
+   "style": "normal",
+   "weight": "400",
+   "unicode_ranges": [
+    "U+0020",
+    "U+00A0",
+    "U+0964-0965",
+    "U+0980-09FF",
+    "U+200C-200D",
+    "U+25CC"
+   ],
+   "bytes": 50848,
+   "licence_file": "OFL-tirobangla.txt"
+  },
+  {
+   "file": "tirotelugu.woff2",
+   "family": "Tiro Telugu",
+   "source": "tirotelugu/TiroTelugu-Regular.ttf",
+   "style": "normal",
+   "weight": "400",
+   "unicode_ranges": [
+    "U+0020",
+    "U+00A0",
+    "U+0964-0965",
+    "U+0C00-0C7F",
+    "U+200C-200D",
+    "U+25CC"
+   ],
+   "bytes": 56748,
+   "licence_file": "OFL-tirotelugu.txt"
+  },
+  {
+   "file": "tirokannada.woff2",
+   "family": "Tiro Kannada",
+   "source": "tirokannada/TiroKannada-Regular.ttf",
+   "style": "normal",
+   "weight": "400",
+   "unicode_ranges": [
+    "U+0020",
+    "U+00A0",
+    "U+0964-0965",
+    "U+0C80-0CFF",
+    "U+200C-200D",
+    "U+25CC"
+   ],
+   "bytes": 44924,
+   "licence_file": "OFL-tirokannada.txt"
+  },
+  {
+   "file": "tirogurmukhi.woff2",
+   "family": "Tiro Gurmukhi",
+   "source": "tirogurmukhi/TiroGurmukhi-Regular.ttf",
+   "style": "normal",
+   "weight": "400",
+   "unicode_ranges": [
+    "U+0020",
+    "U+00A0",
+    "U+0964-0965",
+    "U+0A00-0A7F",
+    "U+200C-200D",
+    "U+25CC"
+   ],
+   "bytes": 13396,
+   "licence_file": "OFL-tirogurmukhi.txt"
+  },
+  {
+   "file": "anekmalayalam.woff2",
+   "family": "Anek Malayalam",
+   "source": "anekmalayalam/AnekMalayalam[wdth,wght].ttf",
+   "style": "normal",
+   "weight": "400 700",
+   "unicode_ranges": [
+    "U+0020",
+    "U+00A0",
+    "U+0D00-0D7F",
+    "U+200C-200D",
+    "U+25CC"
+   ],
+   "bytes": 60856,
+   "licence_file": "OFL-anekmalayalam.txt"
+  },
+  {
+   "file": "anekgujarati.woff2",
+   "family": "Anek Gujarati",
+   "source": "anekgujarati/AnekGujarati[wdth,wght].ttf",
+   "style": "normal",
+   "weight": "400 700",
+   "unicode_ranges": [
+    "U+0020",
+    "U+00A0",
+    "U+0964-0965",
+    "U+0A80-0AFF",
+    "U+200C-200D",
+    "U+25CC"
+   ],
+   "bytes": 140548,
+   "licence_file": "OFL-anekgujarati.txt"
+  },
+  {
+   "file": "anekodia.woff2",
+   "family": "Anek Odia",
+   "source": "anekodia/AnekOdia[wdth,wght].ttf",
+   "style": "normal",
+   "weight": "400 700",
+   "unicode_ranges": [
+    "U+0020",
+    "U+00A0",
+    "U+0964-0965",
+    "U+0B00-0B7F",
+    "U+200C-200D",
+    "U+25CC"
+   ],
+   "bytes": 79112,
+   "licence_file": "OFL-anekodia.txt"
+  },
+  {
+   "file": "notosansgrantha.woff2",
+   "family": "Noto Sans Grantha",
+   "source": "notosansgrantha/NotoSansGrantha-Regular.ttf",
+   "style": "normal",
+   "weight": "400",
+   "unicode_ranges": [
+    "U+0020",
+    "U+00A0",
+    "U+0964-0965",
+    "U+1CD0-1CFF",
+    "U+200C-200D",
+    "U+25CC",
+    "U+11300-1137F"
+   ],
+   "bytes": 70848,
+   "licence_file": "OFL-notosansgrantha.txt"
+  },
+  {
+   "file": "notosansbalinese.woff2",
+   "family": "Noto Sans Balinese",
+   "source": "notosansbalinese/NotoSansBalinese[wght].ttf",
+   "style": "normal",
+   "weight": "400 700",
+   "unicode_ranges": [
+    "U+0020",
+    "U+00A0",
+    "U+1B00-1B7F",
+    "U+200C-200D",
+    "U+25CC"
+   ],
+   "bytes": 55560,
+   "licence_file": "OFL-notosansbalinese.txt"
+  }
+ ]
+}

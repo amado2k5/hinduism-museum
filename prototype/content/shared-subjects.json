@@ -1,0 +1,65 @@
+{
+ "about": "Rows copied from /Volumes/LaCie/religion-museums/shared-subjects.md, first version, 26 December 2026. It says who tells what. It is not a source of facts.",
+ "rows": [
+  {
+   "subject": "The Jews and the Christians of Kerala",
+   "home": "each its own",
+   "also": "judaism, christianity, hinduism (as the land's setting)",
+   "note": ""
+  },
+  {
+   "subject": "Gandhara",
+   "home": "buddhism",
+   "also": "hinduism",
+   "note": "the land is Pakistan's museum"
+  },
+  {
+   "subject": "Ashoka",
+   "home": "buddhism",
+   "also": "hinduism",
+   "note": ""
+  },
+  {
+   "subject": "Buddha as an avatar of Vishnu",
+   "home": "hinduism",
+   "also": "buddhism",
+   "note": "each faith's own words; Buddhists do not accept it as their teaching"
+  },
+  {
+   "subject": "Angkor",
+   "home": "hinduism for the founding, buddhism for its later life",
+   "also": "both",
+   "note": ""
+  },
+  {
+   "subject": "Borobudur, Prambanan",
+   "home": "buddhism; hinduism",
+   "also": "each other",
+   "note": "the land is Indonesia's museum"
+  },
+  {
+   "subject": "Bodh Gaya",
+   "home": "buddhism",
+   "also": "hinduism",
+   "note": "shared and disputed management: both sides labelled"
+  },
+  {
+   "subject": "Nalanda, Ellora, Kathmandu valley",
+   "home": "buddhism; none; none",
+   "also": "both",
+   "note": ""
+  },
+  {
+   "subject": "Ayodhya",
+   "home": "hinduism",
+   "also": "",
+   "note": "labelled perspectives, islam.museum linked"
+  },
+  {
+   "subject": "Jainism, Sikhism, Zoroastrianism",
+   "home": "none",
+   "also": "named as neighbours",
+   "note": "religions of their own, never filed under another"
+  }
+ ]
+}
