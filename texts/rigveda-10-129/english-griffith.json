@@ -10,7 +10,7 @@
  "source": "source/griffith-rigveda",
  "url": "https://en.wikisource.org/w/index.php?oldid=14396955",
  "from": {
-  "file": "rigveda-10-129.json",
+  "file": "texts/samples/rigveda-10-129.json",
   "version": 3
  },
  "hash": "d4fe282dcf539dd9f9622f4ea407544232a17fe63eb7c0428a34d54465cb6e4a",

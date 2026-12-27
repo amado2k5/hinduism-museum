@@ -6,6 +6,7 @@
  "records": [
   {
    "id": "tradition/hinduism",
+   "unfiled": "The museum's own subject; its number is in the engine's register of museums.",
    "kind": "family",
    "label": "Hinduism",
    "src": [
@@ -18,6 +19,7 @@
   },
   {
    "id": "tradition/balinese-hinduism",
+   "file": "texts/samples/prototype-records.json",
    "kind": "school",
    "label": "Balinese Hinduism",
    "names": [
@@ -40,6 +42,7 @@
   },
   {
    "id": "tradition/shaiva-siddhanta",
+   "file": "texts/samples/prototype-records.json",
    "kind": "school",
    "label": "Shaiva Siddhanta",
    "names": [
@@ -58,6 +61,7 @@
   },
   {
    "id": "work/rigveda",
+   "file": "texts/samples/rigveda-10-129.json",
    "kind": "text",
    "label": "Rigveda",
    "src": [
@@ -70,6 +74,7 @@
   },
   {
    "id": "passage/rigveda-10-129",
+   "file": "texts/samples/rigveda-10-129.json",
    "kind": "hymn",
    "label": "Rigveda 10.129",
    "rel": [
@@ -87,6 +92,7 @@
   },
   {
    "id": "feast/pongal",
+   "file": "texts/samples/prototype-records.json",
    "kind": "feast",
    "label": "Pongal",
    "names": [
@@ -105,6 +111,7 @@
   },
   {
    "id": "place/madurai",
+   "file": "datasets/places/pleiades-places.csv.gz",
    "kind": "ancient-city",
    "label": "Madurai",
    "geo": [
@@ -121,6 +128,7 @@
   },
   {
    "id": "place/kanchipuram",
+   "file": "datasets/places/pleiades-places.csv.gz",
    "kind": "ancient-city",
    "label": "Kanchipuram",
    "geo": [
@@ -137,6 +145,7 @@
   },
   {
    "id": "place/ujjain",
+   "file": "datasets/places/pleiades-places.csv.gz",
    "kind": "ancient-city",
    "label": "Ujjain",
    "geo": [
@@ -153,6 +162,7 @@
   },
   {
    "id": "object/prasnapradipa-page-cleveland-1933-503",
+   "file": "datasets/museums/cleveland-data.json",
    "kind": "manuscript",
    "label": "Page from the Prasnapradipa",
    "start": {
@@ -194,6 +204,7 @@
   },
   {
    "id": "holder/cleveland-museum-of-art",
+   "file": "datasets/museums/cleveland-data.json",
    "kind": "museum",
    "label": "The Cleveland Museum of Art",
    "src": [
