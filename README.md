@@ -32,6 +32,7 @@ Open <http://localhost:4103/>. Pictures and sound live outside git: see `picture
 | Colours, typefaces, shapes | [04-design-system.md](docs/engineering/04-design-system.md), [site/design.json](site/design.json) |
 | Hard subjects | [05-editorial-frames.md](docs/engineering/05-editorial-frames.md) |
 | Names and care | [06-names-and-care.md](docs/engineering/06-names-and-care.md) |
+| Sources | [08-sources.md](docs/engineering/08-sources.md) |
 | Decisions | [decisions.md](docs/engineering/decisions.md) |
 
 Every placeholder of the prototype, page by page: [07-placeholders.md](docs/engineering/07-placeholders.md).
