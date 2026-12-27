@@ -667,7 +667,7 @@
      "related_to",
      "place/vrindavan",
      {
-      "s": 3
+      "s": 4
      }
     ],
     [
@@ -697,6 +697,11 @@
     {
      "id": "source/eliot-hinduism-buddhism-2",
      "loc": "line 10964 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 10998 of the text file",
      "url": "https://www.gutenberg.org/ebooks/16546"
     }
    ],
@@ -882,14 +887,14 @@
      "related_to",
      "place/dehu",
      {
-      "s": 0
+      "s": 3
      }
     ],
     [
      "related_to",
      "place/alandi",
      {
-      "s": 0
+      "s": 4
      }
     ]
    ],
@@ -903,6 +908,16 @@
      "id": "source/eliot-hinduism-buddhism-2",
      "loc": "line 11066 of the text file",
      "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/article-tukaram",
+     "loc": "PDF p. 2",
+     "url": "https://doi.org/10.3390/rel10020110"
+    },
+    {
+     "id": "source/article-tukaram",
+     "loc": "PDF p. 6",
+     "url": "https://doi.org/10.3390/rel10020110"
     },
     {
      "id": "source/article-tukaram",
@@ -942,7 +957,7 @@
     },
     {
      "k": "record",
-     "t": "A law of India on untouchability counts the Swaminarayan tradition among the Hindus.",
+     "t": "For its own purposes, a law of India against untouchability counts the Swaminarayan tradition as Hindus. It counts Buddhists, Sikhs and Jains so too.",
      "s": 3
     }
    ],
@@ -965,7 +980,7 @@
    "src": [
     {
      "id": "source/eliot-hinduism-buddhism-2",
-     "loc": "line 10881 of the text file",
+     "loc": "lines 10872 to 10881 of the text file",
      "url": "https://www.gutenberg.org/ebooks/16546"
     },
     {
@@ -1116,7 +1131,7 @@
      "related_to",
      "tradition/sahajiya",
      {
-      "s": 1
+      "s": 3
      }
     ]
    ],
@@ -1135,6 +1150,11 @@
      "id": "source/article-bauls",
      "loc": "PDF p. 7",
      "url": "https://doi.org/10.3390/rel10050335"
+    },
+    {
+     "id": "source/article-baul-songs",
+     "loc": "PDF p. 2",
+     "url": "https://doi.org/10.13135/1825-263X/2262"
     }
    ],
    "x": {
@@ -1262,7 +1282,7 @@
      "related_to",
      "tradition/kalamukhas",
      {
-      "s": 0
+      "s": 5
      }
     ]
    ],
@@ -1290,6 +1310,11 @@
     {
      "id": "source/eliot-hinduism-buddhism-2",
      "loc": "line 8491 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 8521 of the text file",
      "url": "https://www.gutenberg.org/ebooks/16546"
     }
    ],
@@ -1458,7 +1483,7 @@
     },
     {
      "id": "source/russell-tribes-castes-2",
-     "loc": "line 719 of the text file",
+     "loc": "lines 719 to 729 of the text file",
      "url": "https://www.gutenberg.org/ebooks/22010"
     }
    ],
@@ -1473,8 +1498,13 @@
    "file": "texts/gutenberg/gutenberg-books.zip",
    "kind": "movement",
    "label": "Lingayats",
-   "desc": "A community of the Kannada country that follows Basava. Each member wears a small linga. Whether Lingayats are Hindus or have a religion of their own is disputed.",
+   "desc": "A community of the Kannada country that follows Basava. Each member wears a small linga.",
    "said": [
+    {
+     "k": "record",
+     "t": "Lingayats claim a religion of their own, and the law takes them for a Hindu denomination. So wrote a commission of Karnataka, which the Supreme Court of India quoted in 2022.",
+     "s": 6
+    },
     {
      "k": "view",
      "by": "tradition/lingayats",
@@ -1489,7 +1519,7 @@
     },
     {
      "k": "record",
-     "t": "A law of India on untouchability counts Virashaivas and Lingayats among the Hindus.",
+     "t": "For its own purposes, a law of India against untouchability counts Virashaivas and Lingayats as Hindus. It counts Buddhists, Sikhs and Jains so too.",
      "s": 3
     }
    ],
@@ -1513,13 +1543,6 @@
      "place/kedarnath",
      {
       "s": 5
-     }
-    ],
-    [
-     "related_to",
-     "tradition/shaiva-siddhanta",
-     {
-      "s": 0
      }
     ]
    ],
@@ -1553,6 +1576,11 @@
      "id": "source/eliot-hinduism-buddhism-2",
      "loc": "line 9908 of the text file",
      "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/judgment-chandrakanth-2022",
+     "loc": "PDF p. 11",
+     "url": "https://api.sci.gov.in/supremecourt/2021/12141/12141_2021_6_1502_36919_Judgement_29-Jul-2022.pdf"
     }
    ],
    "x": {
@@ -1739,7 +1767,7 @@
     },
     {
      "k": "record",
-     "t": "Shib Chunder Bose writes in 1881 that the preparations begin twenty-one days before the feast.",
+     "t": "Shib Chunder Bose writes in 1881 that a rite of washing, to make body and soul pure, comes twenty-one days before the feast.",
      "s": 2
     }
    ],
@@ -1792,8 +1820,14 @@
     {
      "k": "taught",
      "by": "tradition/srividya",
-     "t": "A guru of the temple of Lalitambika in Coimbatore teaches meditation on the sun, for health and for a life that does not end.",
+     "t": "At the temple of Lalitambika in Coimbatore people meditate on the sun, for health and for spiritual immortality.",
      "s": 1
+    },
+    {
+     "k": "taught",
+     "by": "tradition/srividya",
+     "t": "They mean by immortality a state that outer things do not disturb, and not a life without end.",
+     "s": 3
     },
     {
      "k": "found",
@@ -1832,6 +1866,11 @@
      "id": "source/doaj",
      "loc": "abstract of “The Young Goddess Who Dances through the Ordinariness of Life—A Study on the Tantric Traditions of Kerala”, 2022",
      "url": "https://doaj.org/article/6d8c3633634f4dc6a35e6dc766f63fa5"
+    },
+    {
+     "id": "source/article-samaya-sun",
+     "loc": "PDF p. 12",
+     "url": "https://doi.org/10.3390/rel15080900"
     }
    ],
    "x": {
@@ -1845,7 +1884,7 @@
    "file": "articles/doaj/hindu-goddess.jsonl",
    "kind": "family",
    "label": "Village goddesses of South India",
-   "desc": "Villages of the south have their own goddesses, such as Mariyamman. She is close to those who fall ill with a pox, and to the fields.",
+   "desc": "Villages of the south have their own goddesses, such as Mariyamman. People link her with the poxes.",
    "said": [
     {
      "k": "told",
@@ -2028,13 +2067,6 @@
      {
       "s": 0
      }
-    ],
-    [
-     "related_to",
-     "place/srirangam",
-     {
-      "s": 2
-     }
     ]
    ],
    "src": [
@@ -2079,21 +2111,7 @@
      "related_to",
      "tradition/shaiva-siddhanta",
      {
-      "s": 0
-     }
-    ],
-    [
-     "related_to",
-     "place/sirkazhi",
-     {
-      "s": 0
-     }
-    ],
-    [
-     "related_to",
-     "place/chidambaram",
-     {
-      "s": 0
+      "s": 2
      }
     ]
    ],
@@ -2106,6 +2124,11 @@
     {
      "id": "source/eliot-hinduism-buddhism-2",
      "loc": "line 9274 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 9291 of the text file",
      "url": "https://www.gutenberg.org/ebooks/16546"
     }
    ],
@@ -2131,7 +2154,7 @@
    "said": [
     {
      "k": "found",
-     "t": "A study of 2022 says that Vaishnavas did not accept her hymns at first, because they speak of love for the Lord.",
+     "t": "A study of 2022 says that Vaishnavas did not accept her hymns at first, because they tell of her inner feelings and speak of desire for Vishnu.",
      "s": 1
     }
    ],
@@ -2287,7 +2310,7 @@
    "file": "texts/gutenberg/gutenberg-books.zip",
    "kind": "person",
    "label": "Tulsidas",
-   "desc": "A poet who told the life of Rama in Hindi. Almost all Hindus of northern India honour his book.",
+   "desc": "A poet who told the life of Rama in Hindi. It is honoured almost everywhere in northern India, Charles Eliot writes in 1921.",
    "said": [
     {
      "k": "taught",
@@ -2531,7 +2554,7 @@
      "tradition/ramanandis",
      {
       "basis": "told",
-      "s": 0
+      "s": 3
      }
     ]
    ],
@@ -2549,6 +2572,11 @@
     {
      "id": "source/eliot-hinduism-buddhism-2",
      "loc": "line 11580 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 9177 of the text file",
      "url": "https://www.gutenberg.org/ebooks/16546"
     }
    ],
@@ -2621,7 +2649,7 @@
    "said": [
     {
      "k": "found",
-     "t": "The poems of Lalla and of the Muslim teacher Nur al-Din Rishi share words and thoughts. Both ask for a simple life, kindness to animals and patience with others.",
+     "t": "The poems of Lalla and of the Muslim teacher Nur al-Din Rishi share words and thoughts. Hard self-denial, no harm to animals and tolerance of others are among them, as they are among other mystics.",
      "s": 0
     }
    ],
@@ -2648,7 +2676,7 @@
    "unfiled": "The article is read and cited, not copied: its line in the harvest names no version of the licence.",
    "kind": "movement",
    "label": "Ravidassias",
-   "desc": "A Dalit community from Punjab that follows Ravidas. In 2010 the leaders of Dera Ballan declared it a religion apart from Sikhism. In Italy it has many temples; that of Vicenza opened in 2004.",
+   "desc": "A Dalit community from Punjab that follows Ravidas. In 2010 the leaders of Dera Ballan declared it a religion apart from Sikhism.",
    "said": [
     {
      "k": "view",
@@ -2666,6 +2694,16 @@
      "k": "found",
      "t": "The movement has its roots in a long experience of exclusion.",
      "s": 3
+    },
+    {
+     "k": "found",
+     "t": "The temple of Vicenza in Italy opened in 2004.",
+     "s": 2
+    },
+    {
+     "k": "found",
+     "t": "A study of 2025 counts eighteen Ravidassia temples in Italy.",
+     "s": 4
     }
    ],
    "rel": [
@@ -2703,6 +2741,11 @@
     {
      "id": "source/article-ravidassia-italy",
      "loc": "PDF p. 4",
+     "url": "https://doi.org/10.3390/rel16070922"
+    },
+    {
+     "id": "source/article-ravidassia-italy",
+     "loc": "PDF p. 10",
      "url": "https://doi.org/10.3390/rel16070922"
     }
    ],
@@ -2797,13 +2840,13 @@
     {
      "k": "view",
      "by": "tradition/matua",
-     "t": "Many Matuas today count themselves among the Hindus.",
+     "t": "One of the Matri Sena, a group of Matua women, says that Matuas have to stay within the Hindu order and change it from inside, for women and lower castes.",
      "s": 3
     },
     {
      "k": "view",
      "by": "tradition/matua",
-     "t": "A part of the community is against this, because caste Hindus oppressed them.",
+     "t": "A part of the community is against coming closer to Hinduism, because caste Hindus oppressed them.",
      "s": 4
     }
    ],
@@ -2848,7 +2891,7 @@
     },
     {
      "id": "source/article-matua",
-     "loc": "PDF p. 6",
+     "loc": "PDF p. 17",
      "url": "https://doi.org/10.3390/rel14060787"
     },
     {
@@ -2961,7 +3004,7 @@
     },
     {
      "k": "record",
-     "t": "The society that carries his name, the SNDP Yogam, was open to people of every caste and religion.",
+     "t": "He formed an organisation in 1903, the SNDP Yogam. It was open to people of every caste and religion, and to women and men.",
      "s": 2
     }
    ],
@@ -3059,7 +3102,7 @@
    "unfiled": "The document is read and cited, not copied: it has no open licence.",
    "kind": "history",
    "label": "Ambedkar and the way out of Hinduism",
-   "desc": "B. R. Ambedkar wrote that most untouchables who had thought about it saw one way out: to leave Hinduism for another religion. A conference of Mahars in Bombay decided so on 31 May 1936. The museum of Buddhism tells what followed.",
+   "desc": "B. R. Ambedkar wrote that most untouchables who had thought about it saw one way out: to leave Hinduism for another religion. A conference of Mahars in Bombay decided so on 31 May 1936.",
    "tie": "The movement away from Hinduism is part of the history of caste among Hindus.",
    "said": [
     {
@@ -3113,7 +3156,7 @@
    "said": [
     {
      "k": "record",
-     "t": "Threats and curses met those who stood behind the decision of 1936, he writes.",
+     "t": "In 1936 a conference of Mahars resolved to leave Hinduism. Threats and curses met the untouchables who stood behind this, he writes.",
      "s": 2
     }
    ],
@@ -3156,7 +3199,7 @@
    "file": "articles/doaj/adivasi-religion.jsonl",
    "kind": "subject",
    "label": "Adivasi religions beside Hinduism",
-   "desc": "The Adivasi peoples of India have religions of their own. Many Adivasis say that they are not Hindus, while the law and some Hindu groups count them as such.",
+   "desc": "The Adivasi peoples of India have religions of their own. Many Adivasis say that they are not Hindus, while a law against untouchability and some Hindu groups count them as such.",
    "tie": "The museum does not tell these religions as parts of Hinduism. This page names the question.",
    "said": [
     {
@@ -3166,7 +3209,7 @@
     },
     {
      "k": "record",
-     "t": "A law of India on untouchability counts Adivasis among the Hindus.",
+     "t": "For its own purposes, a law of India against untouchability counts Adivasis as Hindus. It counts Buddhists, Sikhs and Jains so too.",
      "s": 1
     }
    ],
@@ -3475,7 +3518,7 @@
     },
     {
      "k": "found",
-     "t": "Auroville was planned for 50,000 people. In 2012 it had 1,700, and some critics called it a colonial enterprise.",
+     "t": "Auroville was planned for 50,000 people. In 2012 it had 1,700, and some called it a neo-colonial enterprise.",
      "s": 2
     }
    ],
@@ -3599,7 +3642,7 @@
    "file": "articles/doaj/sathya-sai-baba.jsonl",
    "kind": "person",
    "label": "Sai Baba of Shirdi",
-   "desc": "A teacher at Shirdi whom both Hindus and Muslims took for one of their own. He never said which he was. Pilgrims visit his grave and the mosque where he lived.",
+   "desc": "A teacher at Shirdi whom both Hindus and Muslims took for one of their own. He never said which he was. His followers visit his grave and the mosque where he lived.",
    "said": [
     {
      "k": "told",
@@ -3642,7 +3685,7 @@
    "file": "articles/doaj/sathya-sai-baba.jsonl",
    "kind": "movement",
    "label": "Followers of Sathya Sai Baba",
-   "desc": "A movement with its centre at Prasanthi Nilayam in India and with groups in other countries, among them Indonesia. It runs hospitals that ask for no payment.",
+   "desc": "A movement with its centre at Prasanthi Nilayam in India and with groups in other countries, among them Indonesia. It gives medical care there without payment.",
    "said": [
     {
      "k": "taught",
@@ -4178,7 +4221,7 @@
    "said": [
     {
      "k": "found",
-     "t": "Among the indentured workers of the colonies the Ramayana was of great importance, writes the historian Brij V. Lal.",
+     "t": "The historian Brij V. Lal, writing on the religious life of the workers in all the colonies, weighs the importance of the Ramayana.",
      "s": 2
     }
    ],
@@ -4282,7 +4325,7 @@
     },
     {
      "k": "found",
-     "t": "The Ramayana was of great importance to the workers, writes the historian Brij V. Lal.",
+     "t": "The historian Brij V. Lal, writing on the religious life of the workers in all the colonies, weighs the importance of the Ramayana.",
      "s": 2
     }
    ],

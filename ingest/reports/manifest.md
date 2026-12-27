@@ -4,10 +4,10 @@ Written by every `museum ingest`. A line that cannot be read stops nothing; a li
 
 ## The manifests
 
-- 15 files, 710 lines, 699 different paths
+- 17 files, 746 lines, 735 different paths
 - 0 paths are withdrawn; 0 of them have a live line that lost
 - 0 paths wait: their file is not finished
-- 699 paths are left to import
+- 735 paths are left to import
 - 0 lines cannot be read
 
 ## Not copied, by the class of the ground work
@@ -27,6 +27,22 @@ Written by every `museum ingest`. A line that cannot be read stops nothing; a li
 - a detail is missing: 122, such as `articles/chrome/A-socio-economic-study-of-ritual-functionaries-SEVAKS-of-world-famous-shri-Jagannath-temple-Puri-India.pdf`, `articles/chrome/ER-Beltz-von-Reumont-13-7-2023.pdf`, `articles/chrome/Hashtag-activism-and-feminisms-a-study-on-the-Sabarimala-temple-entry-in-India.pdf`, `articles/chrome/IJCDS-7-2-Haimanti.pdf`, `articles/chrome/JH-33-2-2025-Adhikary.pdf`, `articles/chrome/JIL-4-2-Holt.pdf`, `articles/chrome/JIL-6-1-Ramesh.pdf`, `articles/chrome/Lifelong-commitment-to-ascetic-life-and-orders-Hindu-women-renunciants-in-India.pdf`, `articles/chrome/Onomastic-rhetoric-a-linguistic-rhetorical-analysis-of-Krishna-s-naming-practices-in-the-Bhagavad-Gita.pdf`, `articles/chrome/WALAGARA-the-hybrid-ritual-of-Tengger-mountains-ethnic-wedding.pdf`
 - the class and the statement disagree: 21, such as `official/ambedkar-writings-and-speeches-1.pdf`, `official/ambedkar-writings-and-speeches-10.pdf`, `official/ambedkar-writings-and-speeches-12.pdf`, `official/ambedkar-writings-and-speeches-13.pdf`, `official/ambedkar-writings-and-speeches-14-part-i.pdf`, `official/ambedkar-writings-and-speeches-14-part-ii.pdf`, `official/ambedkar-writings-and-speeches-15.pdf`, `official/ambedkar-writings-and-speeches-16.pdf`, `official/ambedkar-writings-and-speeches-17-part-i.pdf`, `official/ambedkar-writings-and-speeches-17-part-ii.pdf`
 - a class that the engine does not know: 16, such as `datasets/git/VedaWebProject__vedaweb-data.README.md`, `datasets/git/VedaWebProject__vedaweb-data.files.tsv`, `datasets/git/VedaWebProject__vedaweb-data.tar.gz`, `datasets/git/jyotisham__adyatithi.LICENSE`, `datasets/git/jyotisham__adyatithi.files.tsv`, `datasets/git/jyotisham__adyatithi.tar.gz`, `datasets/git/jyotisham__jyotisha.LICENSE.txt`, `datasets/git/jyotisham__jyotisha.README.md`, `datasets/git/jyotisham__jyotisha.files.tsv`, `datasets/git/jyotisham__jyotisha.tar.gz`
+
+## The manifests (own-manifest.jsonl)
+
+- 1 files, 13 lines, 13 different paths
+- 0 paths are withdrawn; 0 of them have a live line that lost
+- 0 paths wait: their file is not finished
+- 13 paths are left to import
+- 0 lines cannot be read
+
+## Not copied, by the class of the ground work (own-manifest.jsonl)
+
+- mixed: 13, such as `texts/passages/bhagavad-gita-12-13.json`, `texts/passages/daiva-dasakam.json`, `texts/passages/hymn-to-durga.json`, `texts/passages/isha-upanishad.json`, `texts/passages/kabir-songs-1-2.json`, `texts/passages/mahadevi-without-fear.json`, `texts/passages/mirabai-dwell-in-my-eyes.json`, `texts/passages/ravidas-what-shall-i-offer.json`, `texts/passages/tevaram-1-1.json`, `texts/passages/three-vachanas-of-basava.json`
+
+## For a person to decide (own-manifest.jsonl)
+
+- a class that the engine does not know: 13, such as `texts/passages/bhagavad-gita-12-13.json`, `texts/passages/daiva-dasakam.json`, `texts/passages/hymn-to-durga.json`, `texts/passages/isha-upanishad.json`, `texts/passages/kabir-songs-1-2.json`, `texts/passages/mahadevi-without-fear.json`, `texts/passages/mirabai-dwell-in-my-eyes.json`, `texts/passages/ravidas-what-shall-i-offer.json`, `texts/passages/tevaram-1-1.json`, `texts/passages/three-vachanas-of-basava.json`
 
 ## The manifests (shared)
 

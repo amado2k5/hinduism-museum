@@ -1,7 +1,7 @@
 {
  "about": "Written by \"museum graph:plan\": what of the records goes into the graph database, in the order of schema/graph.json, and what is left out (docs/engineering/05-graph.md).",
  "museum": "hinduism",
- "rev": "abc12973ec4d5bb5",
+ "rev": "2ae3e83712725d09",
  "limits": {
   "nodes": 200000,
   "relationships": 400000,
@@ -11,24 +11,24 @@
   "nodes": 170000,
   "relationships": 340000
  },
- "records": 263,
- "nodes": 197,
- "relationships": 270,
+ "records": 312,
+ "nodes": 229,
+ "relationships": 318,
  "used_percent": {
-  "nodes": 0.1,
-  "relationships": 0.07
+  "nodes": 0.11,
+  "relationships": 0.08
  },
  "labels": {
   "Event": 1,
   "Feast": 1,
   "Object": 1,
-  "Passage": 1,
+  "Passage": 14,
   "Person": 36,
   "Place": 90,
   "Practice": 1,
-  "Topic": 3,
+  "Topic": 4,
   "Tradition": 62,
-  "Work": 1
+  "Work": 19
  },
  "types": {
   "BORN_IN": 1,
@@ -42,26 +42,27 @@
   "MEMBER_OF": 5,
   "OCCURRED_AT": 1,
   "PARTED_FROM": 2,
-  "PART_OF": 6,
-  "PASSAGE_OF": 1,
-  "RELATED_TO": 78,
+  "PART_OF": 8,
+  "PASSAGE_OF": 12,
+  "RELATED_TO": 109,
   "SEAT_AT": 15,
   "STUDENT_OF": 2,
   "TEACHER_OF": 1,
   "TRAVELLED_TO": 4,
-  "WORKED_IN": 2
+  "WORKED_IN": 2,
+  "WRITTEN_BY": 4
  },
  "steps": [
   {
    "name": "traditions, texts and feasts",
-   "records": 66,
-   "loaded": 66,
+   "records": 97,
+   "loaded": 97,
    "left_out": 0
   },
   {
    "name": "people and events",
-   "records": 40,
-   "loaded": 40,
+   "records": 41,
+   "loaded": 41,
    "left_out": 0
   },
   {
@@ -79,7 +80,7 @@
  ],
  "left_out": {
   "never": {
-   "source": 65
+   "source": 82
   },
   "no_step": 1,
   "cut": 0,

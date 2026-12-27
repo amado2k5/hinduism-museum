@@ -713,7 +713,10 @@
   {
    "id": "axis/time/the-upanishads-and-the-renouncers",
    "under": "Time",
-   "name": "the Upanishads and the renouncers"
+   "name": "the Upanishads and the renouncers",
+   "has": [
+    "work/upanishads"
+   ]
   },
   {
    "id": "axis/time/epics-and-early-temples",
@@ -723,7 +726,11 @@
   {
    "id": "axis/time/the-gupta-age-and-the-puranas",
    "under": "Time",
-   "name": "the Gupta age and the Puranas"
+   "name": "the Gupta age and the Puranas",
+   "has": [
+    "work/mahabharata",
+    "work/puranas"
+   ]
   },
   {
    "id": "axis/time/alvars-and-nayanars",
@@ -973,52 +980,94 @@
   {
    "id": "axis/texts/the-four-vedas-brahmanas-aranyakas-upanishads-with",
    "under": "Texts",
-   "name": "the four Vedas, Brahmanas, Aranyakas, Upanishads, with their schools and accents"
+   "name": "the four Vedas, Brahmanas, Aranyakas, Upanishads, with their schools and accents",
+   "has": [
+    "work/isha-upanishad",
+    "work/rigveda",
+    "work/upanishads"
+   ]
   },
   {
    "id": "axis/texts/mahabharata-with-the-bhagavad-gita-ramayana-and",
    "under": "Texts",
-   "name": "Mahabharata with the Bhagavad Gita; Ramayana and its many tellings (Valmiki, Kamban, Tulsidas, Krittibas, Southeast Asian, folk)"
+   "name": "Mahabharata with the Bhagavad Gita; Ramayana and its many tellings (Valmiki, Kamban, Tulsidas, Krittibas, Southeast Asian, folk)",
+   "has": [
+    "work/bhagavad-gita",
+    "work/mahabharata",
+    "work/ramayana"
+   ]
   },
   {
    "id": "axis/texts/the-puranas-and-devi-mahatmya",
    "under": "Texts",
-   "name": "the Puranas and Devi Mahatmya"
+   "name": "the Puranas and Devi Mahatmya",
+   "has": [
+    "work/devi-mahatmya",
+    "work/puranas"
+   ]
   },
   {
    "id": "axis/texts/agamas-and-tantras",
    "under": "Texts",
-   "name": "Agamas and Tantras"
+   "name": "Agamas and Tantras",
+   "has": [
+    "work/agamas"
+   ]
   },
   {
    "id": "axis/texts/dharmashastra-with-its-critics",
    "under": "Texts",
-   "name": "Dharmashastra, with its critics"
+   "name": "Dharmashastra, with its critics",
+   "has": [
+    "work/laws-of-manu"
+   ]
   },
   {
    "id": "axis/texts/the-six-darshanas-shankara-ramanuja-madhva-abhinavagupta",
    "under": "Texts",
-   "name": "the six darshanas; Shankara, Ramanuja, Madhva, Abhinavagupta"
+   "name": "the six darshanas; Shankara, Ramanuja, Madhva, Abhinavagupta",
+   "has": [
+    "work/vedanta-sutras",
+    "work/yoga-sutra"
+   ]
   },
   {
    "id": "axis/texts/tamil-tevaram-tiruvacakam-divya-prabandham",
    "under": "Texts",
-   "name": "Tamil: Tevaram, Tiruvacakam, Divya Prabandham"
+   "name": "Tamil: Tevaram, Tiruvacakam, Divya Prabandham",
+   "has": [
+    "work/nalayira-prabandham",
+    "work/tevaram",
+    "work/tiruppavai"
+   ]
   },
   {
    "id": "axis/texts/bhakti-poetry-in-all-the-languages",
    "under": "Texts",
-   "name": "bhakti poetry in all the languages"
+   "name": "bhakti poetry in all the languages",
+   "has": [
+    "work/daiva-dasakam",
+    "work/gatha-of-tukaram",
+    "work/songs-of-kabir",
+    "work/tiruppavai",
+    "work/vachanas"
+   ]
   },
   {
    "id": "axis/texts/yoga-sutra",
    "under": "Texts",
-   "name": "Yoga Sutra"
+   "name": "Yoga Sutra",
+   "has": [
+    "work/yoga-sutra"
+   ]
   },
   {
    "id": "axis/texts/modern-writers-women-and-dalit-writers-among",
    "under": "Texts",
-   "name": "modern writers, women and Dalit writers among them"
+   "name": "modern writers, women and Dalit writers among them",
+   "has": [
+    "topic/dalit-autobiographies"
+   ]
   },
   {
    "id": "axis/practice/puja-at-home-and-in-the-temple",
@@ -1048,7 +1097,10 @@
   {
    "id": "axis/practice/vows-and-fasting",
    "under": "Practice",
-   "name": "vows and fasting"
+   "name": "vows and fasting",
+   "has": [
+    "work/tiruppavai"
+   ]
   },
   {
    "id": "axis/practice/renunciation-women-ascetics",
@@ -1063,7 +1115,10 @@
   {
    "id": "axis/practice/yoga-and-meditation",
    "under": "Practice",
-   "name": "yoga and meditation"
+   "name": "yoga and meditation",
+   "has": [
+    "work/yoga-sutra"
+   ]
   },
   {
    "id": "axis/practice/kolam-and-rangoli",

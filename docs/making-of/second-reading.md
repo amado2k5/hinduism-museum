@@ -1,0 +1,41 @@
+# Second reading of the pages of the communities (R-04)
+
+Read by Gemini on 2026-12-27. No person has checked these pages.
+
+The three reports stand beside this file: `religions-build-gemini-hinduism-r04-a-20261227-151500.md`, `religions-build-gemini-hinduism-r04-b-20261227-151800.md` and `religions-build-gemini-hinduism-r04-c-20261227-152000.md`.
+
+Gemini saw the packets, which did not print every line that carries a sentence. Each remark was then compared with the source file itself. "Kept" means that the source carries the sentence at the place named. "Corrected" means that the sentence, its place or its source was changed. Lines are lines of the text file of Project Gutenberg; Eliot is Charles Eliot, Hinduism and Buddhism, volume 2.
+
+| Remark | Page | Result |
+|---|---|---|
+| a1 | ambedkar | Corrected: the sentence now says what was resolved in 1936 (Writings and Speeches 5, page 418 of the pdf). |
+| a2 | andal | Corrected: "inner feelings" and "desire for Vishnu", as the abstract of 2022 says. |
+| a3, HIGH | lalla | Corrected. The abstract does name not harming animals and tolerance, in a part that the packet did not print. It does not name a simple life: it says extreme austerities, and that other mystics share these thoughts. The sentence now says so. |
+| a4 | narayana-guru | Corrected: the sentence says what the SNDP Yogam is, from page 3 of the pdf. The source does not write the name out, so the page does not either. |
+| a5 | shirdi-sai-baba | Corrected: "his followers", not "pilgrims". |
+| a6 | tulsidas | Corrected: Eliot (line 8146) speaks of northern India, not of all Hindus there, and is now named with his year. |
+| a7 | adivasi-religions-and-hinduism | Corrected: the law counts so for its own purposes, and counts Buddhists, Sikhs and Jains so too (judgment on Sabarimala, page 284 of the pdf). The same sentence was corrected on the pages lingayats and swaminarayan-tradition. |
+| a8 | ambedkars-leaving | Corrected: the sentence on the museum of Buddhism is gone. |
+| b1 | aghoris | Kept: Russell, volume 2, quotes Mr. Barrow that they prefer to dwell in burning-ghats, a few lines after the main places. The place now names all these lines. |
+| b2 | alvars | Corrected: the relation to Srirangam is gone. |
+| b3 | bauls | Corrected: the relation to the Sahajiya now rests on the study of Baul songs, which names their part in the ideas of old Bengal. |
+| b4, HIGH | cham-hindus | Kept: the abstract of "The Cham Bani of Vietnam" gives 131,282 Cham for 1989 in its first sentence, and one half for the Hindus in Phan Rang and Phan Ri. |
+| b5 | gaudiya-vaishnavism | Corrected: the relation to Vrindavan now rests on Eliot, line 10998. |
+| b6 | hindus-of-bangladesh | Kept: Shelley Feldman is the author that the record of the article names. |
+| b7, b8 | hindus-of-fiji, hindus-of-trinidad | The name is kept: Brij V. Lal is the author that the record of the article names. Corrected: the abstract says that he weighs the importance of the Ramayana, not that it was great. |
+| b9 | integral-yoga | Corrected: "neo-colonial". |
+| b10 | kabir-panth | Corrected: the relation to the Ramanandis now rests on Eliot, line 9177, who calls their teacher the ancestor of the Kabirpanthis. |
+| c1 | lingayats | Corrected: the sentence on the dispute had no source. It is replaced by the words of a commission of Karnataka, which the Supreme Court of India quoted on 29 July 2022 (paragraph 30): a religion of their own by their claim, a Hindu denomination by law. |
+| c2 | lingayats | Corrected: the relation to Shaiva Siddhanta is gone. |
+| c3 | matua | Corrected: the page the sentence rested on speaks of politics. The view now belongs to one member of the Matri Sena, who says it on page 17 of the pdf. |
+| c4 | matua | Corrected: the sentence says what a part of the community is against. |
+| c5 | nayanars | Corrected: the relation to Shaiva Siddhanta now rests on Eliot, who gives the school this name a few lines further on. |
+| c6, c7 | nayanars | Corrected: the relations to Sirkazhi and Chidambaram are gone. |
+| c8 | pashupatas | Corrected: the relation to the Kalamukhas now rests on Eliot, line 8521. |
+| c9, HIGH | ravidassias | The year 2004 is kept: it stands in table 1, page 7 of the pdf. Corrected: "many" is now the count of the study, eighteen (page 10 of the pdf). |
+| c10 | sathya-sai-movement | Corrected: "medical care", not "hospitals". |
+| c11 | shaktas-of-bengal | Corrected: a rite of washing, not "the preparations" (Bose, line 3407). |
+| c12 | srividya | Coimbatore is kept: page 1 of the pdf. Corrected: "spiritual immortality", and what the people there mean by it (page 12 of the pdf). |
+| c13 | swaminarayan-tradition | Kept: Eliot has the birth, Ahmedabad and Wartal in the lines just before. The place now names all these lines. |
+| c14, c15 | varkari | Corrected: Dehu and Alandi now rest on the article on Tukaram, pages 6 and 2 of the pdf. |
+| c16 | village-goddesses | Corrected: the abstract speaks of the body as a field, not of the goddess and the fields. That part is gone. |

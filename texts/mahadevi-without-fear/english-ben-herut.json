@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "id": "english-ben-herut",
+ "lang": "en",
+ "dir": "ltr",
+ "edition": "Mahadeviyakkana Ragale 6, as printed by Gil Ben-Herut, Early Traces of Vacanas in Kannada Literature, New Explorations in South Asia Research 1, 2024, pages 99 and 100",
+ "translator": "Gil Ben-Herut",
+ "lic": "cc-by",
+ "terms": "CC BY 4.0",
+ "source": "source/ben-herut-early-vacanas",
+ "url": "https://nesarjournal.org/articles/ben-herut-early-traces/ben-herut-early-traces.pdf",
+ "from": {
+  "file": "texts/passages/mahadevi-without-fear.json",
+  "version": 1
+ },
+ "hash": "0efa816fdcb038d9981c36b533f72897eee470dae291671564f9893ee96a13ae",
+ "lines": [
+  [
+   "saying",
+   "I have overcome hunger and thirst,\nthe fire of craving and the delusion of sexual desire,\nas well as the three defiling and unreal torments.\nWhat is there left for me to desire?\nO beautiful Mallikārjuna,\nbecause of you I have no fear,\nno fear at all."
+  ]
+ ]
+}

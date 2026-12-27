@@ -1,0 +1,35 @@
+{
+ "v": 1,
+ "id": "marathi",
+ "lang": "mr",
+ "dir": "ltr",
+ "edition": "Gatha of Tukaram, abhanga 2, Marathi Wikisource, revision 156752",
+ "translator": null,
+ "lic": "cc-by-sa",
+ "terms": "CC BY-SA 4.0 (Wikisource); the work itself is in the public domain",
+ "source": "source/tukaram-gatha-wikisource",
+ "url": "https://mr.wikisource.org/w/index.php?oldid=156752",
+ "from": {
+  "file": "texts/passages/tukaram-2.json",
+  "version": 0
+ },
+ "hash": "2b00c29d3cf6b98725ce02bb41cd92995ca7a10f59e1a5ba953f332cc62385ab",
+ "lines": [
+  [
+   "2.1",
+   "सुंदर तें ध्यान उभे विटेवरी । कर कटावरी ठेवूनियां"
+  ],
+  [
+   "2, refrain",
+   "तुळसीचे हार गळां कासे पीतांबर । आवडे निरंतर तें चि रूप"
+  ],
+  [
+   "2.2",
+   "मकरकुंडलें तळपती श्रवणीं । कंठीं कौस्तुभमणि विराजित"
+  ],
+  [
+   "2.3",
+   "तुका म्हणे माझें हें चि सर्व सुख । पाहीन श्रीमुख आवडीनें"
+  ]
+ ]
+}

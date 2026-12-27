@@ -1,0 +1,27 @@
+{
+ "v": 1,
+ "id": "english-tagore",
+ "lang": "en",
+ "dir": "ltr",
+ "edition": "Songs of Kabir; Project Gutenberg 6519",
+ "translator": "Rabindranath Tagore",
+ "lic": "pd",
+ "terms": "Public domain in the USA (statement of Project Gutenberg)",
+ "source": "source/songs-of-kabir",
+ "url": "https://www.gutenberg.org/ebooks/6519",
+ "from": {
+  "file": "texts/passages/kabir-songs-1-2.json",
+  "version": 0
+ },
+ "hash": "bd58c58da77422e3c77b62f3a47d9a2427855a94eea44c3edf8cb8d64bbe7673",
+ "lines": [
+  [
+   "I",
+   "O servant, where dost thou seek Me?\nLo!  I am beside thee.\nI am neither in temple nor in mosque: I am neither in Kaaba nor in Kailash:\nNeither am I in rites and ceremonies, nor in Yoga and renunciation.\nIf thou art a true seeker, thou shalt at once see Me: thou shalt meet Me in a moment of time.\nKabîr says, \"O Sadhu!  God is the breath of all breath.\""
+  ],
+  [
+   "II",
+   "It is needless to ask of a saint the caste to which he belongs;\nFor the priest, the warrior.  the tradesman, and all the thirty-six castes, alike are seeking for God.\nIt is but folly to ask what the caste of a saint may be;\nThe barber has sought God, the washerwoman, and the carpenter--\nEven Raidas was a seeker after God.\nThe Rishi Swapacha was a tanner by caste.\nHindus and Moslems alike have achieved that End, where remains no mark of distinction."
+  ]
+ ]
+}

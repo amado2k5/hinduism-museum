@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "id": "hindi",
+ "lang": "hi",
+ "dir": "ltr",
+ "edition": "Kavita Kaumudi, part 1, page read against the print, Hindi Wikisource, revision 632632",
+ "translator": null,
+ "lic": "cc-by-sa",
+ "terms": "CC BY-SA 4.0 (Wikisource); the work itself is in the public domain",
+ "source": "source/kavita-kaumudi-ravidas",
+ "url": "https://hi.wikisource.org/w/index.php?oldid=632632",
+ "from": {
+  "file": "texts/passages/ravidas-what-shall-i-offer.json",
+  "version": 0
+ },
+ "hash": "5c0138718285cced19147dd165bc6eafc0c4ae4ef395e2ff6c32027ff68e5bec",
+ "lines": [
+  [
+   "5",
+   "राम मैं पूजा कहा चढ़ाऊँ। फल अरु मूल अनूप न पाऊँ॥\nधनहर दूध जो बछरू जुठारी। पुहुप भँवर जल मीन बिगारी॥\nमलयागिर बेधियो भुअंगा। विष अमृत दोउ एकै संगा॥\nमन ही पूजा मन ही धूप। मन ही सेऊँ सहज सरूप॥\nपूजा अरचा न जानूँ तेरी। कह रैदास कवन गति मेरी॥"
+  ]
+ ]
+}

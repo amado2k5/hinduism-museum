@@ -1,0 +1,24 @@
+{
+ "v": 1,
+ "passage": "passage/yoga-sutra-1-1",
+ "title": "Yoga Sutra 1.1 to 1.7",
+ "system": "book.sutra",
+ "versions": [
+  "sanskrit",
+  "english-johnston"
+ ],
+ "aligned": [
+  {
+   "versions": [
+    "sanskrit",
+    "english-johnston"
+   ],
+   "why": "Both editions number the same fifty-one sentences in the first book.",
+   "source": "source/yoga-sutra-wikisource"
+  }
+ ],
+ "notes": [
+  "The page of Wikisource was not compared with a printed book.",
+  "Johnston translates very freely."
+ ]
+}

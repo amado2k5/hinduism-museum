@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "id": "kannada-latin-letters",
+ "lang": "kn-Latn",
+ "dir": "ltr",
+ "edition": "Mahadeviyakkana Ragale 6, as printed by Gil Ben-Herut, Early Traces of Vacanas in Kannada Literature, New Explorations in South Asia Research 1, 2024, pages 99 and 100",
+ "translator": null,
+ "lic": "cc-by",
+ "terms": "CC BY 4.0",
+ "source": "source/ben-herut-early-vacanas",
+ "url": "https://nesarjournal.org/articles/ben-herut-early-traces/ben-herut-early-traces.pdf",
+ "from": {
+  "file": "texts/passages/mahadevi-without-fear.json",
+  "version": 0
+ },
+ "hash": "ebec65ddd2eecb4bd7015c5e289e0e7092ee71ffbf016384b86aa2de410a1ee2",
+ "lines": [
+  [
+   "saying",
+   "aśanad’ āseyaṁ tr̥ṣeya tr̥ṣṇeyaṁ besanada bēgeyaṁ viṣayada vihvaḷateyaṁ\ntāpatrayada kalpanegaḷaṁ geliden inn’ ēn inn’ icchey ādudu\ncannamallikārjunā ninag’ añjen añjen"
+  ]
+ ]
+}
