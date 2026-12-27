@@ -1,5 +1,748 @@
 {
- "about": "The subjects that the museum must hold: the list is still to be written.",
+ "about": "The subjects that the museum must hold. \"wanted\" is the must-have list of the ground work, word for word: subjects to look for, and no claim of the museum. A row gets the ids of its records in \"has\", or a reason in \"left\".",
  "subjects": [],
- "left": []
+ "left": [],
+ "wanted": [
+  {
+   "id": "family/vedic-and-smarta-traditions",
+   "under": "Families",
+   "name": "Vedic and Smarta traditions"
+  },
+  {
+   "id": "family/vedic-and-smarta-traditions/vedic-schools-shakha-and-their-living-recitation",
+   "under": "Vedic and Smarta traditions",
+   "name": "Vedic schools (shakha) and their living recitation, Nambudiri and others"
+  },
+  {
+   "id": "family/vedic-and-smarta-traditions/shrauta-ritual",
+   "under": "Vedic and Smarta traditions",
+   "name": "Shrauta ritual"
+  },
+  {
+   "id": "family/vedic-and-smarta-traditions/smarta-worship-of-five-deities",
+   "under": "Vedic and Smarta traditions",
+   "name": "Smarta worship of five deities"
+  },
+  {
+   "id": "family/vedic-and-smarta-traditions/the-monasteries-linked-to-shankara-sringeri-dwarka",
+   "under": "Vedic and Smarta traditions",
+   "name": "the monasteries linked to Shankara (Sringeri, Dwarka, Puri, Joshimath, and Kanchi with the dispute about its standing)"
+  },
+  {
+   "id": "family/vaishnava",
+   "under": "Families",
+   "name": "Vaishnava"
+  },
+  {
+   "id": "family/vaishnava/sri-vaishnavas-vadakalai-and-tenkalai",
+   "under": "Vaishnava",
+   "name": "Sri Vaishnavas, Vadakalai and Tenkalai"
+  },
+  {
+   "id": "family/vaishnava/madhvas-tradition-and-udupi",
+   "under": "Vaishnava",
+   "name": "Madhva's tradition and Udupi"
+  },
+  {
+   "id": "family/vaishnava/nimbarka",
+   "under": "Vaishnava",
+   "name": "Nimbarka"
+  },
+  {
+   "id": "family/vaishnava/vallabha-and-pushtimarg",
+   "under": "Vaishnava",
+   "name": "Vallabha and Pushtimarg"
+  },
+  {
+   "id": "family/vaishnava/gaudiya-vaishnavas-and-iskcon",
+   "under": "Vaishnava",
+   "name": "Gaudiya Vaishnavas and ISKCON"
+  },
+  {
+   "id": "family/vaishnava/ramanandis",
+   "under": "Vaishnava",
+   "name": "Ramanandis"
+  },
+  {
+   "id": "family/vaishnava/varkari-of-maharashtra",
+   "under": "Vaishnava",
+   "name": "Varkari of Maharashtra"
+  },
+  {
+   "id": "family/vaishnava/swaminarayan-branches",
+   "under": "Vaishnava",
+   "name": "Swaminarayan branches"
+  },
+  {
+   "id": "family/vaishnava/ekasarana-of-assam-and-its-sattras",
+   "under": "Vaishnava",
+   "name": "Ekasarana of Assam and its sattras"
+  },
+  {
+   "id": "family/vaishnava/sahajiya-and-baul-circles",
+   "under": "Vaishnava",
+   "name": "Sahajiya and Baul circles"
+  },
+  {
+   "id": "family/shaiva",
+   "under": "Families",
+   "name": "Shaiva"
+  },
+  {
+   "id": "family/shaiva/shaiva-siddhanta-and-its-mathas",
+   "under": "Shaiva",
+   "name": "Shaiva Siddhanta and its mathas",
+   "has": [
+    "tradition/shaiva-siddhanta"
+   ]
+  },
+  {
+   "id": "family/shaiva/kashmir-shaivism",
+   "under": "Shaiva",
+   "name": "Kashmir Shaivism"
+  },
+  {
+   "id": "family/shaiva/pashupatas-and-kalamukhas",
+   "under": "Shaiva",
+   "name": "Pashupatas and Kalamukhas"
+  },
+  {
+   "id": "family/shaiva/natha-yogis",
+   "under": "Shaiva",
+   "name": "Natha yogis"
+  },
+  {
+   "id": "family/shaiva/aghori",
+   "under": "Shaiva",
+   "name": "Aghori"
+  },
+  {
+   "id": "family/shaiva/lingayats-membership-disputed-many-say-a-religion",
+   "under": "Shaiva",
+   "name": "Lingayats (membership disputed: many say a religion of their own)"
+  },
+  {
+   "id": "family/shaiva/kaumara-the-worship-of-murugan",
+   "under": "Shaiva",
+   "name": "Kaumara: the worship of Murugan"
+  },
+  {
+   "id": "family/shakta-and-tantra",
+   "under": "Families",
+   "name": "Shakta and Tantra"
+  },
+  {
+   "id": "family/shakta-and-tantra/kamakhya-and-the-shakta-pithas",
+   "under": "Shakta and Tantra",
+   "name": "Kamakhya and the Shakta pithas"
+  },
+  {
+   "id": "family/shakta-and-tantra/durga-and-kali-in-bengal",
+   "under": "Shakta and Tantra",
+   "name": "Durga and Kali in Bengal"
+  },
+  {
+   "id": "family/shakta-and-tantra/srividya",
+   "under": "Shakta and Tantra",
+   "name": "Srividya"
+  },
+  {
+   "id": "family/shakta-and-tantra/village-goddesses-gramadevata",
+   "under": "Shakta and Tantra",
+   "name": "village goddesses (gramadevata)"
+  },
+  {
+   "id": "family/ganapatya-and-saura",
+   "under": "Families",
+   "name": "Ganapatya and Saura"
+  },
+  {
+   "id": "family/ganapatya-and-saura/ganesha-in-maharashtra",
+   "under": "Ganapatya and Saura",
+   "name": "Ganesha in Maharashtra"
+  },
+  {
+   "id": "family/ganapatya-and-saura/surya-konark-modhera",
+   "under": "Ganapatya and Saura",
+   "name": "Surya: Konark, Modhera"
+  },
+  {
+   "id": "family/bhakti-and-sant-poets",
+   "under": "Families",
+   "name": "Bhakti and Sant poets"
+  },
+  {
+   "id": "family/bhakti-and-sant-poets/alvars-and-nayanars-andal-and-karaikkal-ammaiyar",
+   "under": "Bhakti and Sant poets",
+   "name": "Alvars and Nayanars, Andal and Karaikkal Ammaiyar"
+  },
+  {
+   "id": "family/bhakti-and-sant-poets/mirabai-tukaram-tulsidas-surdas-chaitanya",
+   "under": "Bhakti and Sant poets",
+   "name": "Mirabai, Tukaram, Tulsidas, Surdas, Chaitanya"
+  },
+  {
+   "id": "family/bhakti-and-sant-poets/kabir-and-ravidas-claimed-by-several-communities",
+   "under": "Bhakti and Sant poets",
+   "name": "Kabir and Ravidas (claimed by several communities)"
+  },
+  {
+   "id": "family/bhakti-and-sant-poets/lalla-of-kashmir",
+   "under": "Bhakti and Sant poets",
+   "name": "Lalla of Kashmir"
+  },
+  {
+   "id": "family/dalit-and-lower-caste-religious-movements",
+   "under": "Families",
+   "name": "Dalit and lower-caste religious movements"
+  },
+  {
+   "id": "family/dalit-and-lower-caste-religious-movements/ravidassias-membership-disputed",
+   "under": "Dalit and lower-caste religious movements",
+   "name": "Ravidassias (membership disputed)"
+  },
+  {
+   "id": "family/dalit-and-lower-caste-religious-movements/satnamis",
+   "under": "Dalit and lower-caste religious movements",
+   "name": "Satnamis"
+  },
+  {
+   "id": "family/dalit-and-lower-caste-religious-movements/matua",
+   "under": "Dalit and lower-caste religious movements",
+   "name": "Matua"
+  },
+  {
+   "id": "family/dalit-and-lower-caste-religious-movements/narayana-guru-in-kerala",
+   "under": "Dalit and lower-caste religious movements",
+   "name": "Narayana Guru in Kerala"
+  },
+  {
+   "id": "family/dalit-and-lower-caste-religious-movements/temple-entry",
+   "under": "Dalit and lower-caste religious movements",
+   "name": "temple entry"
+  },
+  {
+   "id": "family/dalit-and-lower-caste-religious-movements/ambedkars-leaving-told-with-buddhism",
+   "under": "Dalit and lower-caste religious movements",
+   "name": "Ambedkar's leaving, told with Buddhism"
+  },
+  {
+   "id": "family/adivasi-religions-beside-and-within",
+   "under": "Families",
+   "name": "Adivasi religions beside and within"
+  },
+  {
+   "id": "family/adivasi-religions-beside-and-within/each-people-in-its-own-words-many",
+   "under": "Adivasi religions beside and within",
+   "name": "each people in its own words; many do not call themselves Hindu"
+  },
+  {
+   "id": "family/reform-and-modern-movements",
+   "under": "Families",
+   "name": "Reform and modern movements"
+  },
+  {
+   "id": "family/reform-and-modern-movements/brahmo-samaj",
+   "under": "Reform and modern movements",
+   "name": "Brahmo Samaj"
+  },
+  {
+   "id": "family/reform-and-modern-movements/arya-samaj",
+   "under": "Reform and modern movements",
+   "name": "Arya Samaj"
+  },
+  {
+   "id": "family/reform-and-modern-movements/ramakrishna-mission-and-vedanta-societies",
+   "under": "Reform and modern movements",
+   "name": "Ramakrishna Mission and Vedanta societies"
+  },
+  {
+   "id": "family/reform-and-modern-movements/theosophists-as-neighbours",
+   "under": "Reform and modern movements",
+   "name": "Theosophists as neighbours"
+  },
+  {
+   "id": "family/reform-and-modern-movements/aurobindo-and-the-mother",
+   "under": "Reform and modern movements",
+   "name": "Aurobindo and the Mother"
+  },
+  {
+   "id": "family/reform-and-modern-movements/ramana-maharshi",
+   "under": "Reform and modern movements",
+   "name": "Ramana Maharshi"
+  },
+  {
+   "id": "family/reform-and-modern-movements/sathya-sai-baba-and-other-modern-gurus",
+   "under": "Reform and modern movements",
+   "name": "Sathya Sai Baba and other modern gurus, critics included"
+  },
+  {
+   "id": "family/reform-and-modern-movements/modern-yoga",
+   "under": "Reform and modern movements",
+   "name": "modern yoga"
+  },
+  {
+   "id": "family/nepal-and-the-himalaya",
+   "under": "Families",
+   "name": "Nepal and the Himalaya"
+  },
+  {
+   "id": "family/nepal-and-the-himalaya/newar-hinduism-beside-newar-buddhism",
+   "under": "Nepal and the Himalaya",
+   "name": "Newar Hinduism beside Newar Buddhism"
+  },
+  {
+   "id": "family/nepal-and-the-himalaya/pashupatinath",
+   "under": "Nepal and the Himalaya",
+   "name": "Pashupatinath"
+  },
+  {
+   "id": "family/nepal-and-the-himalaya/janakpur",
+   "under": "Nepal and the Himalaya",
+   "name": "Janakpur"
+  },
+  {
+   "id": "family/southeast-asia",
+   "under": "Families",
+   "name": "Southeast Asia"
+  },
+  {
+   "id": "family/southeast-asia/bali",
+   "under": "Southeast Asia",
+   "name": "Bali",
+   "has": [
+    "tradition/balinese-hinduism"
+   ]
+  },
+  {
+   "id": "family/southeast-asia/the-tengger-of-java",
+   "under": "Southeast Asia",
+   "name": "the Tengger of Java"
+  },
+  {
+   "id": "family/southeast-asia/the-cham-of-vietnam",
+   "under": "Southeast Asia",
+   "name": "the Cham of Vietnam"
+  },
+  {
+   "id": "family/southeast-asia/court-brahmins-of-thailand-and-cambodia",
+   "under": "Southeast Asia",
+   "name": "court brahmins of Thailand and Cambodia"
+  },
+  {
+   "id": "family/southeast-asia/khmer-and-javanese-temples-of-the-past",
+   "under": "Southeast Asia",
+   "name": "Khmer and Javanese temples of the past"
+  },
+  {
+   "id": "family/sri-lanka",
+   "under": "Families",
+   "name": "Sri Lanka"
+  },
+  {
+   "id": "family/sri-lanka/tamil-shaivas-nallur-kataragama-shared-with-buddhists",
+   "under": "Sri Lanka",
+   "name": "Tamil Shaivas, Nallur, Kataragama shared with Buddhists and Muslims"
+  },
+  {
+   "id": "family/the-indentured-diaspora",
+   "under": "Families",
+   "name": "The indentured diaspora"
+  },
+  {
+   "id": "family/the-indentured-diaspora/trinidad-guyana-suriname",
+   "under": "The indentured diaspora",
+   "name": "Trinidad, Guyana, Suriname"
+  },
+  {
+   "id": "family/the-indentured-diaspora/mauritius-reunion",
+   "under": "The indentured diaspora",
+   "name": "Mauritius, Réunion"
+  },
+  {
+   "id": "family/the-indentured-diaspora/fiji",
+   "under": "The indentured diaspora",
+   "name": "Fiji"
+  },
+  {
+   "id": "family/the-indentured-diaspora/south-africa",
+   "under": "The indentured diaspora",
+   "name": "South Africa"
+  },
+  {
+   "id": "family/the-newer-diaspora",
+   "under": "Families",
+   "name": "The newer diaspora"
+  },
+  {
+   "id": "family/the-newer-diaspora/east-africa",
+   "under": "The newer diaspora",
+   "name": "East Africa"
+  },
+  {
+   "id": "family/the-newer-diaspora/britain-north-america-the-gulf-australia",
+   "under": "The newer diaspora",
+   "name": "Britain, North America, the Gulf, Australia"
+  },
+  {
+   "id": "family/the-newer-diaspora/temples-built-by-communities",
+   "under": "The newer diaspora",
+   "name": "temples built by communities"
+  },
+  {
+   "id": "family/pakistan-bangladesh-and-afghanistan",
+   "under": "Families",
+   "name": "Pakistan, Bangladesh and Afghanistan"
+  },
+  {
+   "id": "family/pakistan-bangladesh-and-afghanistan/sindh-and-hinglaj",
+   "under": "Pakistan, Bangladesh and Afghanistan",
+   "name": "Sindh and Hinglaj"
+  },
+  {
+   "id": "family/pakistan-bangladesh-and-afghanistan/bengals-hindus",
+   "under": "Pakistan, Bangladesh and Afghanistan",
+   "name": "Bengal's Hindus"
+  },
+  {
+   "id": "family/pakistan-bangladesh-and-afghanistan/the-last-hindus-of-kabul",
+   "under": "Pakistan, Bangladesh and Afghanistan",
+   "name": "the last Hindus of Kabul"
+  },
+  {
+   "id": "axis/time/the-indus-cities-what-is-known-and",
+   "under": "Time",
+   "name": "the Indus cities (what is known and what is only guessed)"
+  },
+  {
+   "id": "axis/time/the-vedic-age-with-the-debates-about",
+   "under": "Time",
+   "name": "the Vedic age, with the debates about origins labelled"
+  },
+  {
+   "id": "axis/time/the-upanishads-and-the-renouncers",
+   "under": "Time",
+   "name": "the Upanishads and the renouncers"
+  },
+  {
+   "id": "axis/time/epics-and-early-temples",
+   "under": "Time",
+   "name": "epics and early temples"
+  },
+  {
+   "id": "axis/time/the-gupta-age-and-the-puranas",
+   "under": "Time",
+   "name": "the Gupta age and the Puranas"
+  },
+  {
+   "id": "axis/time/alvars-and-nayanars",
+   "under": "Time",
+   "name": "Alvars and Nayanars"
+  },
+  {
+   "id": "axis/time/the-great-temple-age",
+   "under": "Time",
+   "name": "the great temple age"
+  },
+  {
+   "id": "axis/time/under-sultans-and-mughals-destruction-patronage-and",
+   "under": "Time",
+   "name": "under sultans and Mughals: destruction, patronage and shared culture, each with evidence"
+  },
+  {
+   "id": "axis/time/the-marathas-and-vijayanagara",
+   "under": "Time",
+   "name": "the Marathas and Vijayanagara"
+  },
+  {
+   "id": "axis/time/colonial-rule-census-and-law",
+   "under": "Time",
+   "name": "colonial rule, census and law"
+  },
+  {
+   "id": "axis/time/reform",
+   "under": "Time",
+   "name": "reform"
+  },
+  {
+   "id": "axis/time/indenture",
+   "under": "Time",
+   "name": "indenture"
+  },
+  {
+   "id": "axis/time/partition",
+   "under": "Time",
+   "name": "Partition"
+  },
+  {
+   "id": "axis/time/the-republic",
+   "under": "Time",
+   "name": "the Republic"
+  },
+  {
+   "id": "axis/time/today",
+   "under": "Time",
+   "name": "today"
+  },
+  {
+   "id": "axis/regions/tamil-country",
+   "under": "Regions",
+   "name": "Tamil country"
+  },
+  {
+   "id": "axis/regions/kerala",
+   "under": "Regions",
+   "name": "Kerala"
+  },
+  {
+   "id": "axis/regions/karnataka-andhra-telangana",
+   "under": "Regions",
+   "name": "Karnataka, Andhra, Telangana"
+  },
+  {
+   "id": "axis/regions/maharashtra",
+   "under": "Regions",
+   "name": "Maharashtra"
+  },
+  {
+   "id": "axis/regions/gujarat-and-rajasthan",
+   "under": "Regions",
+   "name": "Gujarat and Rajasthan"
+  },
+  {
+   "id": "axis/regions/punjab-kashmir-himalaya",
+   "under": "Regions",
+   "name": "Punjab, Kashmir, Himalaya"
+  },
+  {
+   "id": "axis/regions/the-ganges-plain",
+   "under": "Regions",
+   "name": "the Ganges plain"
+  },
+  {
+   "id": "axis/regions/bengal-assam-odisha",
+   "under": "Regions",
+   "name": "Bengal, Assam, Odisha"
+  },
+  {
+   "id": "axis/regions/central-india",
+   "under": "Regions",
+   "name": "central India"
+  },
+  {
+   "id": "axis/regions/nepal",
+   "under": "Regions",
+   "name": "Nepal"
+  },
+  {
+   "id": "axis/regions/sri-lanka",
+   "under": "Regions",
+   "name": "Sri Lanka"
+  },
+  {
+   "id": "axis/regions/bali-java-cambodia-vietnam-thailand",
+   "under": "Regions",
+   "name": "Bali, Java, Cambodia, Vietnam, Thailand"
+  },
+  {
+   "id": "axis/regions/pakistan-and-bangladesh",
+   "under": "Regions",
+   "name": "Pakistan and Bangladesh"
+  },
+  {
+   "id": "axis/regions/the-caribbean-indian-ocean-pacific-africa",
+   "under": "Regions",
+   "name": "the Caribbean, Indian Ocean, Pacific, Africa"
+  },
+  {
+   "id": "axis/regions/europe-and-north-america",
+   "under": "Regions",
+   "name": "Europe and North America"
+  },
+  {
+   "id": "axis/texts/the-four-vedas-brahmanas-aranyakas-upanishads-with",
+   "under": "Texts",
+   "name": "the four Vedas, Brahmanas, Aranyakas, Upanishads, with their schools and accents"
+  },
+  {
+   "id": "axis/texts/mahabharata-with-the-bhagavad-gita-ramayana-and",
+   "under": "Texts",
+   "name": "Mahabharata with the Bhagavad Gita; Ramayana and its many tellings (Valmiki, Kamban, Tulsidas, Krittibas, Southeast Asian, folk)"
+  },
+  {
+   "id": "axis/texts/the-puranas-and-devi-mahatmya",
+   "under": "Texts",
+   "name": "the Puranas and Devi Mahatmya"
+  },
+  {
+   "id": "axis/texts/agamas-and-tantras",
+   "under": "Texts",
+   "name": "Agamas and Tantras"
+  },
+  {
+   "id": "axis/texts/dharmashastra-with-its-critics",
+   "under": "Texts",
+   "name": "Dharmashastra, with its critics"
+  },
+  {
+   "id": "axis/texts/the-six-darshanas-shankara-ramanuja-madhva-abhinavagupta",
+   "under": "Texts",
+   "name": "the six darshanas; Shankara, Ramanuja, Madhva, Abhinavagupta"
+  },
+  {
+   "id": "axis/texts/tamil-tevaram-tiruvacakam-divya-prabandham",
+   "under": "Texts",
+   "name": "Tamil: Tevaram, Tiruvacakam, Divya Prabandham"
+  },
+  {
+   "id": "axis/texts/bhakti-poetry-in-all-the-languages",
+   "under": "Texts",
+   "name": "bhakti poetry in all the languages"
+  },
+  {
+   "id": "axis/texts/yoga-sutra",
+   "under": "Texts",
+   "name": "Yoga Sutra"
+  },
+  {
+   "id": "axis/texts/modern-writers-women-and-dalit-writers-among",
+   "under": "Texts",
+   "name": "modern writers, women and Dalit writers among them"
+  },
+  {
+   "id": "axis/practice/puja-at-home-and-in-the-temple",
+   "under": "Practice",
+   "name": "puja at home and in the temple, darshan, prasada, arati"
+  },
+  {
+   "id": "axis/practice/life-rites-samskara-from-birth-to-cremation",
+   "under": "Practice",
+   "name": "life rites (samskara) from birth to cremation and after"
+  },
+  {
+   "id": "axis/practice/festivals-diwali-holi-navaratri-and-durga-puja",
+   "under": "Practice",
+   "name": "festivals: Diwali, Holi, Navaratri and Durga Puja, Ganesh Chaturthi, Pongal, Onam, Shivaratri, Janmashtami, Nyepi"
+  },
+  {
+   "id": "axis/practice/the-calendars-panchanga-and-their-computation",
+   "under": "Practice",
+   "name": "the calendars (panchanga) and their computation"
+  },
+  {
+   "id": "axis/practice/pilgrimage-varanasi-the-kumbh-mela-char-dham",
+   "under": "Practice",
+   "name": "pilgrimage: Varanasi, the Kumbh Mela, Char Dham, Tirupati, Sabarimala, Pandharpur, Vaishno Devi"
+  },
+  {
+   "id": "axis/practice/vows-and-fasting",
+   "under": "Practice",
+   "name": "vows and fasting"
+  },
+  {
+   "id": "axis/practice/renunciation-women-ascetics",
+   "under": "Practice",
+   "name": "renunciation, women ascetics"
+  },
+  {
+   "id": "axis/practice/food-vegetarian-and-not",
+   "under": "Practice",
+   "name": "food, vegetarian and not"
+  },
+  {
+   "id": "axis/practice/yoga-and-meditation",
+   "under": "Practice",
+   "name": "yoga and meditation"
+  },
+  {
+   "id": "axis/practice/kolam-and-rangoli",
+   "under": "Practice",
+   "name": "kolam and rangoli"
+  },
+  {
+   "id": "axis/arts/temples-nagara-dravida-vesara-kerala-himalayan-balinese",
+   "under": "Arts",
+   "name": "temples: Nagara, Dravida, Vesara, Kerala, Himalayan, Balinese, Khmer and modern"
+  },
+  {
+   "id": "axis/arts/stone-and-bronze-images-from-chola-bronzes",
+   "under": "Arts",
+   "name": "stone and bronze images, from Chola bronzes to clay images made for one festival"
+  },
+  {
+   "id": "axis/arts/painting-pahari-tanjore-pattachitra-madhubani-kalighat-calendar",
+   "under": "Arts",
+   "name": "painting: Pahari, Tanjore, Pattachitra, Madhubani, Kalighat, calendar prints"
+  },
+  {
+   "id": "axis/arts/carnatic-and-hindustani-music-kirtan-bhajan",
+   "under": "Arts",
+   "name": "Carnatic and Hindustani music, kirtan, bhajan"
+  },
+  {
+   "id": "axis/arts/bharatanatyam-odissi-kathakali-kutiyattam-yakshagana-ram-lila",
+   "under": "Arts",
+   "name": "Bharatanatyam, Odissi, Kathakali, Kutiyattam, Yakshagana, Ram Lila"
+  },
+  {
+   "id": "axis/arts/film-and-television-epics",
+   "under": "Arts",
+   "name": "film and television epics"
+  },
+  {
+   "id": "axis/life/women-and-children-caste-and-its-opponents",
+   "under": "Life",
+   "name": "women and children, caste and its opponents, priests and potters, work, widows, hijra communities, migration, Hindus who do not believe"
+  },
+  {
+   "id": "axis/hard-subjects/caste-untouchability-and-the-law",
+   "under": "Hard subjects",
+   "name": "caste, untouchability and the law"
+  },
+  {
+   "id": "axis/hard-subjects/sati-child-marriage-widowhood",
+   "under": "Hard subjects",
+   "name": "sati, child marriage, widowhood"
+  },
+  {
+   "id": "axis/hard-subjects/devadasis",
+   "under": "Hard subjects",
+   "name": "devadasis"
+  },
+  {
+   "id": "axis/hard-subjects/partition",
+   "under": "Hard subjects",
+   "name": "Partition"
+  },
+  {
+   "id": "axis/hard-subjects/ayodhya-and-other-disputed-places-labelled-perspectives",
+   "under": "Hard subjects",
+   "name": "Ayodhya and other disputed places: labelled perspectives, islam.museum linked"
+  },
+  {
+   "id": "axis/hard-subjects/hindu-nationalism-and-its-critics",
+   "under": "Hard subjects",
+   "name": "Hindu nationalism and its critics"
+  },
+  {
+   "id": "axis/hard-subjects/violence-against-minorities-and-against-hindus",
+   "under": "Hard subjects",
+   "name": "violence against minorities and against Hindus"
+  },
+  {
+   "id": "axis/hard-subjects/temple-entry-and-women-at-sabarimala",
+   "under": "Hard subjects",
+   "name": "temple entry and women at Sabarimala"
+  },
+  {
+   "id": "axis/hard-subjects/stolen-temple-images",
+   "under": "Hard subjects",
+   "name": "stolen temple images"
+  },
+  {
+   "id": "axis/hard-subjects/colonial-description-of-hinduism-and-who-may",
+   "under": "Hard subjects",
+   "name": "colonial description of Hinduism, and who may define it"
+  }
+ ]
 }

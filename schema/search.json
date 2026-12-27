@@ -1,7 +1,82 @@
 {
- "about": "The spellings that the names of this museum share: still to be written.",
- "folds": [],
+ "about": "The spellings that the names of this museum share. Ways to write Sanskrit, Tamil and Hindi names in Latin letters, with and without the signs of the scholars (the engine leaves the signs out). Devanagari and Tamil stay as they are: a sign there is a vowel.",
+ "folds": [
+  [
+   "sh",
+   "s"
+  ],
+  [
+   "ch",
+   "c"
+  ],
+  [
+   "ee",
+   "i"
+  ],
+  [
+   "oo",
+   "u"
+  ],
+  [
+   "aa",
+   "a"
+  ],
+  [
+   "v",
+   "w"
+  ],
+  [
+   "th",
+   "t"
+  ],
+  [
+   "dh",
+   "d"
+  ],
+  [
+   "bh",
+   "b"
+  ],
+  [
+   "ph",
+   "p",
+   "f"
+  ],
+  [
+   "kh",
+   "k"
+  ],
+  [
+   "gh",
+   "g"
+  ],
+  [
+   "jh",
+   "j"
+  ],
+  [
+   "zh",
+   "l"
+  ],
+  [
+   "ri",
+   "r"
+  ],
+  [
+   "ksh",
+   "x"
+  ],
+  [
+   "am$",
+   "a$",
+   ""
+  ]
+ ],
  "words": [
   "en"
- ]
+ ],
+ "own": {
+  "titles": "sri shri swami svami guru acharya sant sadguru maharishi bhagavan pandit",
+  "kinds": "mandir kovil matha mutt ashram tirtha ghat gopuram"
+ }
 }
