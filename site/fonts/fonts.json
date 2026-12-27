@@ -4,9 +4,9 @@
   "weight": "400 700",
   "style": "normal",
   "subset": "latin",
-  "file": "text/castoro-var-latin-6d86dba73c.woff2",
-  "bytes": 27904,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00E1, U+00E9, U+00ED, U+00F2-00F3, U+00FA, U+0325, U+2013, U+201C-201D",
+  "file": "text/castoro-var-latin-500f6b85ee.woff2",
+  "bytes": 27984,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00E1, U+00E9, U+00ED, U+00F2-00F3, U+00FA, U+0325, U+2013, U+201C-201D, U+2212",
   "scripts": [
    "latn"
   ],
@@ -34,9 +34,9 @@
   "weight": "400 700",
   "style": "italic",
   "subset": "latin",
-  "file": "text/castoro-var-italic-latin-44dc444bb1.woff2",
-  "bytes": 28544,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00E1, U+00E9, U+00ED, U+00F2-00F3, U+00FA, U+0325, U+2013, U+201C-201D",
+  "file": "text/castoro-var-italic-latin-6dc8365aeb.woff2",
+  "bytes": 28644,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00E1, U+00E9, U+00ED, U+00F2-00F3, U+00FA, U+0325, U+2013, U+201C-201D, U+2212",
   "scripts": [
    "latn"
   ],
@@ -64,9 +64,9 @@
   "weight": "400 700",
   "style": "normal",
   "subset": "latin",
-  "file": "text/anek-latin-var-latin-6062af65fb.woff2",
-  "bytes": 26712,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00E1, U+00E9, U+00ED, U+00F2-00F3, U+00FA, U+2013, U+201C-201D",
+  "file": "text/anek-latin-var-latin-33a576c189.woff2",
+  "bytes": 26752,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00E1, U+00E9, U+00ED, U+00F2-00F3, U+00FA, U+2013, U+201C-201D, U+2212",
   "scripts": [
    "latn"
   ],
@@ -111,9 +111,9 @@
   "weight": "400",
   "style": "normal",
   "subset": "taml",
-  "file": "text/tiro-tamil-regular-taml-028d6739aa.woff2",
-  "bytes": 6640,
-  "range": "U+0020, U+0B95, U+0B99-0B9A, U+0BA4, U+0BA8, U+0BAA, U+0BAE, U+0BB2, U+0BB5, U+0BBE-0BBF, U+0BC8, U+0BCA, U+0BCD, U+200C-200D",
+  "file": "text/tiro-tamil-regular-taml-ba51d0cf16.woff2",
+  "bytes": 6684,
+  "range": "U+0020, U+0B95, U+0B99-0B9A, U+0BA4, U+0BA8, U+0BAA, U+0BAE, U+0BB2, U+0BB5, U+0BBE-0BBF, U+0BC6, U+0BC8, U+0BCA, U+0BCD, U+200C-200D",
   "script": "taml",
   "scripts": [
    "arab",

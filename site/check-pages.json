@@ -1,22 +1,26 @@
 {
- "about": "One address of every page family of the first piece, and the parts that a script fills.",
+ "about": "One address of every page family, and the parts that a script fills.",
  "families": {
   "home": "/",
-  "record": "/passage/rigveda-10-129/",
-  "timeline": "/time/",
-  "index": "/all/place/",
-  "letter": "/all/place/k/",
-  "kind": "/all/source/kind/gazetteer/",
-  "stories": "/stories/",
+  "place": "/web/kanchipuram/",
+  "tradition": "/traditions/balinese-hinduism/",
+  "passage": "/tellings/rigveda-10-129/",
+  "feast": "/round/pongal/",
+  "object": "/things/prasnapradipa-page-cleveland-1933-503/",
+  "record": "/work/rigveda/",
+  "list-place": "/web/",
+  "list-tradition": "/traditions/",
+  "list-passage": "/tellings/",
+  "list-feast": "/round/",
+  "list-object": "/things/",
+  "names": "/directory/",
+  "letter": "/directory/b/",
+  "sounds": "/sounds/",
   "about": "/about/",
   "method": "/about/method/",
   "search": "/search/"
  },
  "also": [
-  "/tradition/hinduism/",
-  "/tradition/balinese-hinduism/",
-  "/tradition/shaiva-siddhanta/",
-  "/feast/pongal/",
   "/about/support/"
  ],
  "scripted": [
