@@ -1,0 +1,5406 @@
+{
+ "v": 1,
+ "about": "The communities, schools and movements of the museum, and the teachers and poets that they name. Each rests on the sources that its record names; the quotations are cut out by tools/ingest/own-words.py.",
+ "by": "The session religions-build, an AI. No person has checked it.",
+ "model": "claude-opus-5-6",
+ "records": [
+  {
+   "id": "tradition/nambudiri-vedic-tradition",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "lineage",
+   "label": "Nambudiri Vedic tradition",
+   "desc": "Nambudiri Brahmans of Kerala study and teach the Vedas and keep the old fire rites. Edgar Thurston names two schools in 1909, at Trichur and at Tirunavai.",
+   "said": [
+    {
+     "k": "record",
+     "t": "The Cochin census report of 1901 gives each group its own work: the Orthikans teach the Vedas and serve as family priests, and the Vadhyans teach the Vedas and watch over the conduct of their pupils.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "located_in",
+     "place/india",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "keeps",
+     "practice/shrauta-ritual",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/thurston-castes-5",
+     "loc": "line 4862 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/42995"
+    },
+    {
+     "id": "source/thurston-castes-5",
+     "loc": "line 4775 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/42995"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 9007 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   }
+  },
+  {
+   "id": "practice/shrauta-ritual",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "rite",
+   "label": "Shrauta ritual",
+   "desc": "The public rites of the Veda, with offerings into fire. Priests say or sing Vedic verses while cakes and melted butter, and in some rites soma, are offered.",
+   "said": [
+    {
+     "k": "record",
+     "t": "Among the Nambudiri Brahmans the rite a man has performed gives him his title: Aditiri for adhana, Somayaji for a soma rite, Agnihotri for agni, as Edgar Thurston writes in 1909.",
+     "s": 1
+    },
+    {
+     "k": "record",
+     "t": "Only married men may perform these rites, Thurston writes.",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "work/rigveda",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-1",
+     "loc": "line 5844 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/15255"
+    },
+    {
+     "id": "source/thurston-castes-5",
+     "loc": "line 4775 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/42995"
+    },
+    {
+     "id": "source/thurston-castes-5",
+     "loc": "line 4778 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/42995"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   }
+  },
+  {
+   "id": "tradition/smarta-tradition",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "school",
+   "label": "Smarta tradition",
+   "desc": "Smartas take their name from Smriti, the body of remembered tradition. They worship five deities: Shiva, Vishnu, the Sun, Ganesha and the Goddess.",
+   "said": [
+    {
+     "k": "taught",
+     "by": "person/shankara",
+     "t": "Shankara grounds his teaching in the words of the Chandogya Upanishad: “Being only, my dear, this was in the beginning, one only, without a second”.",
+     "s": 2
+    },
+    {
+     "k": "told",
+     "by": "tradition/smarta-tradition",
+     "t": "Smartas say that Shankara founded their tradition.",
+     "s": 3
+    },
+    {
+     "k": "view",
+     "by": "person/charles-eliot",
+     "t": "The head of the monastery of Sringeri is head of the Smarta Brahmans, and his word settles disputes of caste.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "seat_at",
+     "place/sringeri",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "founded_by",
+     "person/shankara",
+     {
+      "s": 3
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/russell-tribes-castes-1",
+     "loc": "line 13112 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/20583"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 9088 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/shankara-commentary",
+     "loc": "line 5657 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16295"
+    },
+    {
+     "id": "source/russell-tribes-castes-1",
+     "loc": "line 13117 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/20583"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 9024 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   }
+  },
+  {
+   "id": "tradition/dashanami-monasteries",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "order",
+   "label": "Monasteries linked to Shankara",
+   "desc": "Four monasteries trace themselves to the teacher Shankara: Sringeri, Puri, Dwarka and one at Badrinath in the Himalaya.",
+   "said": [
+    {
+     "k": "told",
+     "by": "tradition/dashanami-monasteries",
+     "t": "At Sringeri the abbot is called Jagadguru. When Charles Eliot wrote in 1921, he was said to be the thirty-third in succession from Shankara.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "seat_at",
+     "place/sringeri",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "seat_at",
+     "place/puri",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "seat_at",
+     "place/dwarka",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "seat_at",
+     "place/badrinath",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "founded_by",
+     "person/shankara",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "part_of",
+     "tradition/smarta-tradition",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 9024 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 9094 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   }
+  },
+  {
+   "id": "tradition/sri-vaishnavism",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "school",
+   "label": "Sri Vaishnavism",
+   "desc": "Sri Vaishnavas worship Vishnu together with the goddess Lakshmi. Ramanuja is their great teacher. They have two branches, the Vadakalai (northern) and the Tenkalai (southern).",
+   "said": [
+    {
+     "k": "taught",
+     "by": "person/ramanuja",
+     "t": "Ramanuja opens his great commentary with a prayer: “MAY my mind be filled with devotion towards the highest Brahman, the abode of Lakshmi who is luminously revealed in the Upanishads; who in sport produces, sustains, and reabsorbs the entire Universe; whose only aim is to foster the manifold classes of beings that humbly worship him”.",
+     "s": 1
+    },
+    {
+     "k": "taught",
+     "by": "tradition/vadakalai",
+     "t": "The soul holds on to the Lord, as a young monkey holds on to its mother.",
+     "s": 2
+    },
+    {
+     "k": "taught",
+     "by": "tradition/tenkalai",
+     "t": "The Lord picks up the helpless soul, as a cat picks up a kitten.",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "founded_by",
+     "person/ramanuja",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 10174 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/ramanuja-sribhashya",
+     "loc": "line 223 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/7297"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 10187 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 10195 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 10179 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   }
+  },
+  {
+   "id": "tradition/vadakalai",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "school",
+   "label": "Vadakalai",
+   "desc": "The northern branch of the Sri Vaishnavas. It accepts the Tamil hymns of the Alvars and insists on the authority of the Vedas.",
+   "said": [
+    {
+     "k": "taught",
+     "by": "tradition/vadakalai",
+     "t": "The soul holds on to the Lord, as a young monkey holds on to its mother.",
+     "s": 1
+    },
+    {
+     "k": "taught",
+     "by": "tradition/vadakalai",
+     "t": "Lakshmi, like Vishnu, was never created, and she too gives grace.",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "part_of",
+     "tradition/sri-vaishnavism",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "parted_from",
+     "tradition/tenkalai",
+     {
+      "basis": "evidence",
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 10179 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 10187 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 10191 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   }
+  },
+  {
+   "id": "tradition/tenkalai",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "school",
+   "label": "Tenkalai",
+   "desc": "The southern branch of the Sri Vaishnavas. It holds that the Tamil hymns of the Alvars, the Nalayiram, are scripture enough.",
+   "said": [
+    {
+     "k": "taught",
+     "by": "tradition/tenkalai",
+     "t": "The Lord picks up the helpless soul, as a cat picks up a kitten.",
+     "s": 1
+    },
+    {
+     "k": "taught",
+     "by": "tradition/tenkalai",
+     "t": "Lakshmi was created, and she brings the grace of the Lord to the soul.",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "part_of",
+     "tradition/sri-vaishnavism",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "parted_from",
+     "tradition/vadakalai",
+     {
+      "basis": "evidence",
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 10179 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 10187 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 10193 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   }
+  },
+  {
+   "id": "tradition/madhva-tradition",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "school",
+   "label": "Madhva’s tradition",
+   "desc": "The followers of Madhva have their centre at Udupi, where eight monasteries look after a temple of Krishna. The head of each serves the temple in turn, for two years.",
+   "said": [
+    {
+     "k": "taught",
+     "by": "person/purnananda-chakravartin",
+     "t": "A poem of this school, by Purnananda Chakravartin of Bengal, says to the soul: “There is as vast a difference between Brahman and thee as between mount Meru and a mustard-seed!”",
+     "s": 1
+    },
+    {
+     "k": "taught",
+     "by": "tradition/madhva-tradition",
+     "t": "God and the world are wholly distinct, and so are God and the souls.",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "seat_at",
+     "place/udupi",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "founded_by",
+     "person/madhva",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 10317 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/tattva-muktavali",
+     "loc": "line 228 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/7175"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 10302 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   }
+  },
+  {
+   "id": "tradition/nimbarka-tradition",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "school",
+   "label": "Nimbarka’s tradition",
+   "desc": "The followers of Nimbarka worship Krishna and Radha. In 1921 Charles Eliot found them near Mathura and in Bengal.",
+   "said": [
+    {
+     "k": "taught",
+     "by": "person/nimbarka",
+     "t": "Souls and matter are distinct from God, and yet as close to him as waves are to water.",
+     "s": 1
+    },
+    {
+     "k": "taught",
+     "by": "tradition/nimbarka-tradition",
+     "t": "The highest reality is Krishna himself, with Radha at his left side.",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "founded_by",
+     "person/nimbarka",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "place/mathura",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 10003 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 9998 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “THE CONCEPT OF BRAHMAN IN THE PHILOSOPHY OF NIMBĀRKA-VEDĀNTA”, 2021",
+     "url": "https://doaj.org/article/96263f79ffee452e974f1d72f9399527"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   }
+  },
+  {
+   "id": "tradition/pushtimarg",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "school",
+   "label": "Pushtimarg",
+   "desc": "The path of Vallabha. Its members serve Krishna in his images. The head of the temple of Nathdwara is esteemed the first among their teachers, as Charles Eliot writes in 1921.",
+   "said": [
+    {
+     "k": "taught",
+     "by": "person/vallabha",
+     "t": "Pushti is the special grace of God. The highest joy is to serve Krishna without end.",
+     "s": 1
+    },
+    {
+     "k": "told",
+     "by": "tradition/pushtimarg",
+     "t": "The members call their path the way of pushti, which means well-being.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "founded_by",
+     "person/vallabha",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "seat_at",
+     "place/nathdwara",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 10865 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 10800 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/article-cowdung",
+     "loc": "PDF p. 14",
+     "url": "https://doi.org/10.3390/rel10020071"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   }
+  },
+  {
+   "id": "tradition/gaudiya-vaishnavism",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "school",
+   "label": "Gaudiya Vaishnavism",
+   "desc": "The followers of Chaitanya, who was born in Nabadwip in Bengal. Singing the name of Krishna together is the heart of their worship.",
+   "said": [
+    {
+     "k": "told",
+     "by": "tradition/gaudiya-vaishnavism",
+     "t": "In the life of Chaitanya by Krishnadasa Kaviraja, Chaitanya asks his friends “that you may ever in your homes sing Krishna's sankirtan, Krishna's name, Krishna's deeds, Krishna's worship”.",
+     "s": 1
+    },
+    {
+     "k": "taught",
+     "by": "person/chaitanya",
+     "t": "The mercy of God looks at neither tribe nor family.",
+     "s": 2
+    },
+    {
+     "k": "told",
+     "by": "tradition/gaudiya-vaishnavism",
+     "t": "Chaitanya is said to have received many Muslims, and to have held all who worship Krishna to be equal.",
+     "s": 3
+    }
+   ],
+   "rel": [
+    [
+     "founded_by",
+     "person/chaitanya",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "place/nabadwip",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "place/vrindavan",
+     {
+      "s": 3
+     }
+    ],
+    [
+     "related_to",
+     "place/puri",
+     {
+      "s": 3
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/chaitanya-charitamrita",
+     "loc": "line 301 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/38016"
+    },
+    {
+     "id": "source/chaitanya-charitamrita",
+     "loc": "line 761 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/38016"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 10969 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 10964 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   }
+  },
+  {
+   "id": "tradition/iskcon",
+   "unfiled": "The article is read and cited, not copied: its line in the harvest names no version of the licence.",
+   "kind": "movement",
+   "label": "International Society for Krishna Consciousness",
+   "desc": "A society that A. C. Bhaktivedanta Prabhupada founded in 1966. It grew from the Gaudiya Vaishnavas of Bengal and is often called the Hare Krishna movement.",
+   "said": [
+    {
+     "k": "taught",
+     "by": "tradition/iskcon",
+     "t": "Krishna is the Supreme Personality of Godhead.",
+     "s": 1
+    },
+    {
+     "k": "found",
+     "t": "In Indonesia several Hindu groups have rejected the movement, and the council of the Hindus there took part in the dispute.",
+     "s": 3
+    }
+   ],
+   "rel": [
+    [
+     "grew_from",
+     "tradition/gaudiya-vaishnavism",
+     {
+      "basis": "evidence",
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "place/new-york",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "related_to",
+     "tradition/balinese-hinduism",
+     {
+      "s": 3
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/article-krishna-valley",
+     "loc": "PDF p. 2",
+     "url": "https://doi.org/10.3390/rel17040477"
+    },
+    {
+     "id": "source/article-iskcon-darwin",
+     "loc": "PDF p. 25",
+     "url": "https://doi.org/10.1111/zygo.12395"
+    },
+    {
+     "id": "source/article-kirtan",
+     "loc": "PDF p. 5",
+     "url": "https://doi.org/10.3390/rel12080600"
+    },
+    {
+     "id": "source/article-fortress-bali",
+     "loc": "PDF p. 1",
+     "url": "https://doi.org/10.24071/ijhs.v8i2.8164"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   }
+  },
+  {
+   "id": "tradition/ramanandis",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "order",
+   "label": "Ramanandis",
+   "desc": "Followers of Ramananda, who worship Rama. He settled in Varanasi and taught there.",
+   "said": [
+    {
+     "k": "taught",
+     "by": "person/ramananda",
+     "t": "All who worship the true God may be received as equals.",
+     "s": 1
+    },
+    {
+     "k": "found",
+     "t": "In the 20th century the teacher Bhagavadacharya worked to make the Ramanandis independent of the school of Ramanuja, whose leaders called them third-class members.",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "founded_by",
+     "person/ramananda",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "grew_from",
+     "tradition/sri-vaishnavism",
+     {
+      "basis": "evidence",
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "place/varanasi",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "place/ayodhya",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 10574 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 10580 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “Sri Bhagavadacharya’s Approach to Commenting on and Propagating of Vishishtadvaita-Vedanta within the XXth century’s Ramanandi Tradition”, 2022",
+     "url": "https://doaj.org/article/5747588f31f8438fa6ce79f7d7a355fa"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   }
+  },
+  {
+   "id": "tradition/varkari",
+   "unfiled": "The article is read and cited, not copied: its line in the harvest names no version of the licence.",
+   "kind": "movement",
+   "label": "Varkari",
+   "desc": "The most popular bhakti movement of Maharashtra. Twice a year its members walk to Pandharpur, to the temple of Vitthal, and sing the poems of their saints.",
+   "said": [
+    {
+     "k": "taught",
+     "by": "person/namdev",
+     "t": "The poet Namdev sings: “Vows, fasts and austerities are not needful, nor need you go on pilgrimage. Be watchful in your heart and always sing the name of Hari”.",
+     "s": 1
+    },
+    {
+     "k": "told",
+     "by": "tradition/varkari",
+     "t": "Vitthal is a form of Krishna.",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "seat_at",
+     "place/pandharpur",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "related_to",
+     "place/dehu",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "place/alandi",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/article-tukaram",
+     "loc": "PDF p. 1",
+     "url": "https://doi.org/10.3390/rel10020110"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 11066 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/article-tukaram",
+     "loc": "PDF p. 2",
+     "url": "https://doi.org/10.3390/rel10020110"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   }
+  },
+  {
+   "id": "tradition/swaminarayan-tradition",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "movement",
+   "label": "Swaminarayan tradition",
+   "desc": "Followers of Sahajananda, who is called Swaminarayan. He was born about 1780, settled in Ahmedabad and built a temple at Wartal. His rules stand in the Shikshapatri, a book of 212 precepts.",
+   "said": [
+    {
+     "k": "taught",
+     "by": "person/sahajananda-swami",
+     "t": "The Shikshapatri says: “Nârâyana and Siva should be equally recognized as parts of one and the same supreme spirit, since both have been declared in the Vedas to be forms of Brahma”.",
+     "s": 1
+    },
+    {
+     "k": "view",
+     "by": "tradition/swaminarayan-tradition",
+     "t": "Members of this tradition told the Supreme Court of India that they are not Hindus, and that its temples do not fall under the law that opens Hindu temples to Dalits.",
+     "s": 2
+    },
+    {
+     "k": "record",
+     "t": "The court rejected this claim.",
+     "s": 4
+    },
+    {
+     "k": "record",
+     "t": "A law of India on untouchability counts the Swaminarayan tradition among the Hindus.",
+     "s": 3
+    }
+   ],
+   "rel": [
+    [
+     "founded_by",
+     "person/sahajananda-swami",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "located_in",
+     "place/india",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 10881 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 10889 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/judgment-sabarimala-2018",
+     "loc": "PDF p. 230",
+     "url": "https://api.sci.gov.in/supremecourt/2006/18956/18956_2006_Judgement_28-Sep-2018.pdf"
+    },
+    {
+     "id": "source/judgment-sabarimala-2018",
+     "loc": "PDF p. 284",
+     "url": "https://api.sci.gov.in/supremecourt/2006/18956/18956_2006_Judgement_28-Sep-2018.pdf"
+    },
+    {
+     "id": "source/judgment-sabarimala-2018",
+     "loc": "PDF p. 230",
+     "url": "https://api.sci.gov.in/supremecourt/2006/18956/18956_2006_Judgement_28-Sep-2018.pdf"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   }
+  },
+  {
+   "id": "tradition/ekasarana",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "movement",
+   "label": "Ekasarana of Assam",
+   "desc": "The Vaishnavas of Assam who follow Shankaradeva. They read the Namghosha of his pupil Madhavadeva, and their monasteries are called sattras.",
+   "said": [
+    {
+     "k": "taught",
+     "by": "person/shankaradeva",
+     "t": "Vishnu alone is worshipped, without Radha and without images.",
+     "s": 1
+    },
+    {
+     "k": "view",
+     "by": "person/charles-eliot",
+     "t": "In 1921 he counts three Vaishnava groups in Assam. The Mahapurushias, who follow Shankaradeva most closely, accept Shudras as teachers and abbots.",
+     "s": 4
+    }
+   ],
+   "rel": [
+    [
+     "founded_by",
+     "person/shankaradeva",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "seat_at",
+     "place/barpeta",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "related_to",
+     "place/majuli",
+     {
+      "s": 3
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 11128 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 11148 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 11163 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 11176 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 11156 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   }
+  },
+  {
+   "id": "tradition/bauls",
+   "unfiled": "The article is read and cited, not copied: its line in the harvest names no version of the licence.",
+   "kind": "movement",
+   "label": "Bauls",
+   "desc": "Singers of rural Bengal, in India and in Bangladesh. They belong to no organised religion and accept no caste.",
+   "said": [
+    {
+     "k": "taught",
+     "by": "tradition/bauls",
+     "t": "God is in the human body, and is not seen, like lightning hidden in a cloud.",
+     "s": 1
+    },
+    {
+     "k": "view",
+     "by": "tradition/bauls",
+     "t": "They place themselves outside every organised religion and outside the castes.",
+     "s": 0
+    },
+    {
+     "k": "witness",
+     "by": "tradition/bauls",
+     "t": "A woman who sings as a Baul says that they are made to sing the whole night, and that nobody asks whether they are hungry.",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "located_in",
+     "place/india",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "located_in",
+     "place/bangladesh",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "tradition/sahajiya",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/article-bauls",
+     "loc": "PDF p. 1",
+     "url": "https://doi.org/10.3390/rel10050335"
+    },
+    {
+     "id": "source/article-baul-songs",
+     "loc": "PDF p. 17",
+     "url": "https://doi.org/10.13135/1825-263X/2262"
+    },
+    {
+     "id": "source/article-bauls",
+     "loc": "PDF p. 7",
+     "url": "https://doi.org/10.3390/rel10050335"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   }
+  },
+  {
+   "id": "tradition/sahajiya",
+   "unfiled": "The article is read and cited, not copied: its line in the harvest names no version of the licence.",
+   "kind": "movement",
+   "label": "Sahajiya",
+   "desc": "Circles in Bengal that sought God through sahaja, what is innate. Other Vaishnavas of Bengal kept away from them because of their rites of the body.",
+   "said": [
+    {
+     "k": "taught",
+     "by": "tradition/sahajiya",
+     "t": "What is innate in a person, sahaja, is the way to know God.",
+     "s": 0
+    },
+    {
+     "k": "found",
+     "t": "In the 19th century the theologian Bhaktivinoda distanced himself from the Sahajiyas, and he used their word for his own teaching of innate knowledge.",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/gaudiya-vaishnavism",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/article-brahmo-sahaja",
+     "loc": "PDF p. 1",
+     "url": "https://doi.org/10.3390/rel10060384"
+    }
+   ]
+  },
+  {
+   "id": "tradition/kashmir-shaivism",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "school",
+   "label": "Kashmir Shaivism",
+   "desc": "Teachers of Shiva in Kashmir, among them Somananda, Utpala, Abhinavagupta and Kshemaraja, wrote from about 850 to the 11th century. The school is also called Trika.",
+   "said": [
+    {
+     "k": "taught",
+     "by": "tradition/kashmir-shaivism",
+     "t": "Three things are the last ground of all: Shiva, Shakti and the single soul.",
+     "s": 1
+    },
+    {
+     "k": "taught",
+     "by": "tradition/kashmir-shaivism",
+     "t": "The Mahanayaprakasha teaches that the place of pilgrimage lies within the human body.",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "located_in",
+     "place/india",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 9857 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 9864 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/article-mahanaya",
+     "loc": "PDF p. 1",
+     "url": "https://doi.org/10.3390/rel14040456"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   }
+  },
+  {
+   "id": "tradition/pashupatas",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "order",
+   "label": "Pashupatas",
+   "desc": "Early ascetics of Shiva. The Mahabharata names their teaching. They looked back to Lakulin, who is named in inscriptions of the 10th to the 13th century.",
+   "said": [
+    {
+     "k": "told",
+     "by": "tradition/pashupatas",
+     "t": "Shiva himself entered a body and came as Lakulin.",
+     "s": 4
+    },
+    {
+     "k": "taught",
+     "by": "tradition/pashupatas",
+     "t": "A book on the systems of India says of theirs: “In this system the first aphorism is: Now then we shall expound the Pásupata union and rites of Pasupati”.",
+     "s": 3
+    },
+    {
+     "k": "told",
+     "by": "tradition/pashupatas",
+     "t": "Pashupati is the Lord of cattle. The cattle are the souls of people.",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/kalamukhas",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 8496 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 8864 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 8497 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/sarva-darsana-samgraha",
+     "loc": "line 4288 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/34125"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 8491 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   }
+  },
+  {
+   "id": "tradition/kalamukhas",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "order",
+   "label": "Kalamukhas",
+   "desc": "Ascetics of Shiva, of whom only the reports of others are on file. Charles Eliot names them together with the Kapalikas and says that they carried skulls.",
+   "said": [
+    {
+     "k": "told",
+     "by": "tradition/smarta-tradition",
+     "t": "The lives of Shankara tell that he disputed with them.",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/smarta-tradition",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 8520 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    }
+   ]
+  },
+  {
+   "id": "tradition/natha-yogis",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "order",
+   "label": "Natha yogis",
+   "desc": "Yogis who name Gorakhnath as their founder and worship Shiva. They keep Shivaratri awake through the night. Some have both ears pierced and wear large rings, and others call these Kanphata.",
+   "said": [
+    {
+     "k": "witness",
+     "by": "tradition/natha-yogis",
+     "t": "They do not use the word Kanphata among themselves. They call themselves Darshani, those who wear the ring.",
+     "s": 2
+    },
+    {
+     "k": "record",
+     "t": "About 15,000 Jogis were counted in the Central Provinces of India in 1911.",
+     "s": 4
+    }
+   ],
+   "rel": [
+    [
+     "founded_by",
+     "person/gorakhnath",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "place/jwalamukhi",
+     {
+      "s": 3
+     }
+    ],
+    [
+     "located_in",
+     "place/india",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/russell-tribes-castes-3",
+     "loc": "line 10101 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/41424"
+    },
+    {
+     "id": "source/russell-tribes-castes-3",
+     "loc": "line 10019 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/41424"
+    },
+    {
+     "id": "source/crooke-tribes-castes-nwp-1",
+     "loc": "line 5725 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/74620"
+    },
+    {
+     "id": "source/article-jvalamukhi",
+     "loc": "PDF p. 9",
+     "url": "https://doi.org/10.3390/rel16081002"
+    },
+    {
+     "id": "source/russell-tribes-castes-3",
+     "loc": "line 10015 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/41424"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   }
+  },
+  {
+   "id": "tradition/aghoris",
+   "unfiled": "The article is read and cited, not copied: its line in the harvest names no version of the licence.",
+   "kind": "order",
+   "label": "Aghoris",
+   "desc": "Ascetics of Shiva. Their main places are Varanasi and Girnar, and many stay by the grounds of cremation.",
+   "said": [
+    {
+     "k": "taught",
+     "by": "tradition/aghoris",
+     "t": "The whole universe is full of Brahma, and so one thing is as pure as another.",
+     "s": 1
+    },
+    {
+     "k": "told",
+     "by": "tradition/aghoris",
+     "t": "A song of the Holi feast in Varanasi tells how Shiva plays with the ashes of the pyres, and the Aghoris are with him.",
+     "s": 0
+    },
+    {
+     "k": "view",
+     "by": "person/robert-vane-russell",
+     "t": "In 1916 he writes of them with contempt and repeats reports that they ate the dead.",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "place/varanasi",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/article-horis",
+     "loc": "PDF p. 1",
+     "url": "https://doi.org/10.13135/1825-263X/7001"
+    },
+    {
+     "id": "source/russell-tribes-castes-2",
+     "loc": "line 712 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/22010"
+    },
+    {
+     "id": "source/russell-tribes-castes-2",
+     "loc": "line 702 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/22010"
+    },
+    {
+     "id": "source/russell-tribes-castes-2",
+     "loc": "line 719 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/22010"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 3
+    }
+   }
+  },
+  {
+   "id": "tradition/lingayats",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "movement",
+   "label": "Lingayats",
+   "desc": "A community of the Kannada country that follows Basava. Each member wears a small linga. Whether Lingayats are Hindus or have a religion of their own is disputed.",
+   "said": [
+    {
+     "k": "view",
+     "by": "tradition/lingayats",
+     "t": "The Veerashaiva Samaja of North America writes of the Lingayat faith as a religion, and says that this religion does not believe in a heaven or a hell apart from this world.",
+     "s": 1
+    },
+    {
+     "k": "taught",
+     "by": "person/basava",
+     "t": "All members of the community, women and men, are equal.",
+     "s": 2
+    },
+    {
+     "k": "record",
+     "t": "A law of India on untouchability counts Virashaivas and Lingayats among the Hindus.",
+     "s": 3
+    }
+   ],
+   "rel": [
+    [
+     "founded_by",
+     "person/basava",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "seat_at",
+     "place/srisailam",
+     {
+      "s": 4
+     }
+    ],
+    [
+     "seat_at",
+     "place/kedarnath",
+     {
+      "s": 5
+     }
+    ],
+    [
+     "related_to",
+     "tradition/shaiva-siddhanta",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 9660 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/vsna-lingayat-dharma",
+     "loc": "PDF p. 25",
+     "url": "https://vsna-public.s3.amazonaws.com/publications/Publication_Lingayat_Dharma.pdf"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 9674 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/judgment-sabarimala-2018",
+     "loc": "PDF p. 284",
+     "url": "https://api.sci.gov.in/supremecourt/2006/18956/18956_2006_Judgement_28-Sep-2018.pdf"
+    },
+    {
+     "id": "source/thurston-castes-4",
+     "loc": "line 7676 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/42994"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 9908 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   }
+  },
+  {
+   "id": "tradition/kaumara",
+   "file": "articles/doaj/hindu-pilgrimage.jsonl",
+   "kind": "school",
+   "label": "Worship of Murugan",
+   "desc": "Hindus of the Tamil country and Sri Lanka worship Murugan, who is also called Skanda and Karttikeya. Their main pilgrimage in the Tamil country leads to Palani.",
+   "said": [
+    {
+     "k": "told",
+     "by": "tradition/kaumara",
+     "t": "Murugan is a son of Shiva.",
+     "s": 1
+    },
+    {
+     "k": "found",
+     "t": "In the 20th century the worship of Murugan gave arguments to those who asked for a Tamil land.",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "seat_at",
+     "place/palani",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "place/kataragama",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “Pour une géographie sociale des faits religieux”, 2013",
+     "url": "https://doaj.org/article/69c36da65f49405bb7ab3ade46cd0c6d"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 6142 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “Collective ritual as a way of transcending ethno-religious divide: the case of Kataragama Pāda Yātrā in Sri Lanka”, 2017",
+     "url": "https://doaj.org/article/605751cd82c549d7b59cc7e8e78e81b4"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   }
+  },
+  {
+   "id": "tradition/shakta-traditions",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "family",
+   "label": "Shakta traditions",
+   "desc": "Hindus who worship the Goddess, Shakti, above all others. Her places are called pithas. Two of the most important are Kamakhya near Guwahati and Kalighat in Kolkata.",
+   "said": [
+    {
+     "k": "told",
+     "by": "tradition/shakta-traditions",
+     "t": "When the goddess Sati died, Shiva carried her body over the earth. Vishnu cut it, and it fell in fifty-one places. Each of them is a seat of the Goddess.",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "place/guwahati",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "place/kolkata",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 12329 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 12323 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 12324 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   }
+  },
+  {
+   "id": "tradition/kamakhya-tradition",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "lineage",
+   "label": "Worship of Kamakhya",
+   "desc": "The temple of the goddess Kamakhya stands on a hill above the Brahmaputra near Guwahati. In the 18th century an Ahom king gave it into the care of a Brahman from Nadia in Bengal and his descendants.",
+   "said": [
+    {
+     "k": "found",
+     "t": "Young women meet for rites around the feasts of the temple. Older women teach them tales and songs, and so they learn how to answer back in a marriage.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "seat_at",
+     "place/guwahati",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "part_of",
+     "tradition/shakta-traditions",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 12390 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/article-kamakhya-tales",
+     "loc": "PDF p. 1",
+     "url": "https://doi.org/10.3390/rel10080455"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 12329 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   }
+  },
+  {
+   "id": "tradition/shaktas-of-bengal",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "family",
+   "label": "Worship of Durga and Kali in Bengal",
+   "desc": "Durga and Kali are the most loved forms of the Goddess in Bengal. Durga Puja is the greatest feast of the year there.",
+   "said": [
+    {
+     "k": "taught",
+     "by": "person/ramprasad-sen",
+     "t": "Ramprasad Sen (1718–1775) sings to Kali: “True, I cannot see thee, yet I am not a lost child. I still cry mother, mother”.",
+     "s": 1
+    },
+    {
+     "k": "record",
+     "t": "Shib Chunder Bose writes in 1881 that the preparations begin twenty-one days before the feast.",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "part_of",
+     "tradition/shakta-traditions",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "place/kolkata",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 12342 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 12367 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/bose-hindoos-as-they-are",
+     "loc": "line 3407 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/37722"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   }
+  },
+  {
+   "id": "tradition/srividya",
+   "unfiled": "The article is read and cited, not copied: its line in the harvest names no version of the licence.",
+   "kind": "school",
+   "label": "Srividya",
+   "desc": "A Tantric tradition of the goddess Tripurasundari. Her diagram, the Shrichakra, stands for the powers of the universe.",
+   "said": [
+    {
+     "k": "taught",
+     "by": "tradition/srividya",
+     "t": "A guru of the temple of Lalitambika in Coimbatore teaches meditation on the sun, for health and for a life that does not end.",
+     "s": 1
+    },
+    {
+     "k": "found",
+     "t": "In Kerala the first initiation is often into the mantra of the young goddess Bala.",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "part_of",
+     "tradition/shakta-traditions",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "located_in",
+     "place/india",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/article-samaya-healing",
+     "loc": "PDF p. 1",
+     "url": "https://doi.org/10.3390/rel12080607"
+    },
+    {
+     "id": "source/article-samaya-sun",
+     "loc": "PDF p. 1",
+     "url": "https://doi.org/10.3390/rel15080900"
+    },
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “The Young Goddess Who Dances through the Ordinariness of Life—A Study on the Tantric Traditions of Kerala”, 2022",
+     "url": "https://doaj.org/article/6d8c3633634f4dc6a35e6dc766f63fa5"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   }
+  },
+  {
+   "id": "tradition/village-goddesses",
+   "file": "articles/doaj/hindu-goddess.jsonl",
+   "kind": "family",
+   "label": "Village goddesses of South India",
+   "desc": "Villages of the south have their own goddesses, such as Mariyamman. She is close to those who fall ill with a pox, and to the fields.",
+   "said": [
+    {
+     "k": "told",
+     "by": "tradition/village-goddesses",
+     "t": "When someone falls ill with a pox, the goddess Mariyamman has arrived in that person.",
+     "s": 0
+    },
+    {
+     "k": "found",
+     "t": "Tamil families on the tea estates of Sri Lanka keep yearly feasts for Mariyamman, and nothing else that they organise is as large.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "located_in",
+     "place/india",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "place/sri-lanka",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “Sprouts of the Body, Sprouts of the Field: Identification of the Goddess with Poxes in South India”, 2019",
+     "url": "https://doaj.org/article/1a07c3b3943a46cb9516053c9e74fae2"
+    },
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “The goddess of the tea estates”, 2018",
+     "url": "https://doaj.org/article/9558be2e152140d590e288866980b245"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   }
+  },
+  {
+   "id": "tradition/ganesha-worship-in-maharashtra",
+   "file": "articles/doaj/ganesh-festival.jsonl",
+   "kind": "family",
+   "label": "Worship of Ganesha in Maharashtra",
+   "desc": "For ten days each year Mumbai keeps the feast of Ganesha with processions and images in the streets.",
+   "said": [
+    {
+     "k": "told",
+     "by": "tradition/ganesha-worship-in-maharashtra",
+     "t": "Ganesha takes obstacles away. People turn to him when they begin a work.",
+     "s": 1
+    },
+    {
+     "k": "found",
+     "t": "The feast in Mumbai is tied to the political struggle against British colonial rule.",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "located_in",
+     "place/india",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “Heterotopic Assemblages within Religious Structures: Ganesh Utsav and the Streets of Mumbai”, 2019",
+     "url": "https://doaj.org/article/6ceb63e2ba874296956c3b91685670e1"
+    },
+    {
+     "id": "source/crooke-popular-religion-1",
+     "loc": "line 3840 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/43681"
+    },
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “Heterotopic Assemblages within Religious Structures: Ganesh Utsav and the Streets of Mumbai”, 2019",
+     "url": "https://doaj.org/article/6ceb63e2ba874296956c3b91685670e1"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   }
+  },
+  {
+   "id": "tradition/saura-worship",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "family",
+   "label": "Worship of the Sun",
+   "desc": "Some Hindus have worshipped Surya, the Sun, above all others. William Crooke names Konark and Multan as great places of this worship.",
+   "said": [
+    {
+     "k": "told",
+     "by": "tradition/saura-worship",
+     "t": "Some see Brahma in the rising sun, Shiva in the sun of midday and Vishnu in the setting sun.",
+     "s": 1
+    },
+    {
+     "k": "told",
+     "by": "tradition/saura-worship",
+     "t": "Some ate nothing in the morning before they had seen the sun rise.",
+     "s": 3
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "place/konark",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "place/multan",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/crooke-popular-religion-1",
+     "loc": "line 350 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/43681"
+    },
+    {
+     "id": "source/crooke-popular-religion-1",
+     "loc": "line 358 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/43681"
+    },
+    {
+     "id": "source/crooke-popular-religion-1",
+     "loc": "line 444 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/43681"
+    },
+    {
+     "id": "source/crooke-popular-religion-1",
+     "loc": "line 364 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/43681"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   }
+  },
+  {
+   "id": "tradition/alvars",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "lineage",
+   "label": "Alvars",
+   "desc": "Twelve Tamil poets who sang to Vishnu. Their 4000 verses are called the Nalayiram and are used in the daily worship of the Sri Vaishnavas.",
+   "said": [
+    {
+     "k": "found",
+     "t": "Charles Eliot holds that Nammalvar, the most revered of them, may have lived in the 7th or 8th century.",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/sri-vaishnavism",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "place/srirangam",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 10046 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “நாச்சியார் திருமொழியில் ஆண்டாள் வெளிப்படுத்தும் அகப்போராட்டங்கள் / Andal's Inner Longing Expressed in Nachiyar Thirumozhi”, 2025",
+     "url": "https://doaj.org/article/735f2afc68c946a6b73eb1168141b506"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 10025 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   }
+  },
+  {
+   "id": "tradition/nayanars",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "lineage",
+   "label": "Nayanars",
+   "desc": "Sixty-three saints of the Tamil worshippers of Shiva. The hymns of three of them, Sambandar, Appar and Sundarar, form the Tevaram.",
+   "said": [
+    {
+     "k": "told",
+     "by": "tradition/nayanars",
+     "t": "Nambi Andar Nambi gathered their hymns in the time of King Rajaraja.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/shaiva-siddhanta",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "place/sirkazhi",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "place/chidambaram",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 9277 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 9274 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   }
+  },
+  {
+   "id": "person/andal",
+   "file": "articles/doaj/vaishnavism.jsonl",
+   "kind": "person",
+   "label": "Andal",
+   "names": [
+    {
+     "t": "ஆண்டாள்",
+     "lang": "ta",
+     "s": 0
+    }
+   ],
+   "desc": "A poet of the Tamil country, and the only woman among the twelve Alvars. Her songs speak of her longing for Vishnu.",
+   "said": [
+    {
+     "k": "found",
+     "t": "A study of 2022 says that Vaishnavas did not accept her hymns at first, because they speak of love for the Lord.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "member_of",
+     "tradition/alvars",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “நாச்சியார் திருமொழியில் ஆண்டாள் வெளிப்படுத்தும் அகப்போராட்டங்கள் / Andal's Inner Longing Expressed in Nachiyar Thirumozhi”, 2025",
+     "url": "https://doaj.org/article/735f2afc68c946a6b73eb1168141b506"
+    },
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “The Amorous Longings in the Hymns of Andal”, 2022",
+     "url": "https://doaj.org/article/72db12fbca1146e8a20121401e483236"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0,
+     "tie": 0
+    }
+   },
+   "tie": "Sri Vaishnavas count her among the poets whose songs they sing."
+  },
+  {
+   "id": "person/mirabai",
+   "file": "articles/doaj/bhakti-poetry.jsonl",
+   "kind": "person",
+   "label": "Mirabai",
+   "desc": "A princess of Rajasthan who sang to Krishna. She lived in the 16th century, as Nora Melnikova writes; Charles Eliot dates her to about 1420.",
+   "said": [
+    {
+     "k": "told",
+     "by": "tradition/hinduism",
+     "t": "The image of Krishna came to life in answer to her prayers.",
+     "s": 2
+    },
+    {
+     "k": "found",
+     "t": "The accounts of her life grew longer with every century, above all in the last one.",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/hinduism",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “Mīrābāī—a Saint or a Rebel?”, 2018",
+     "url": "https://doaj.org/article/7640bf28675c4bffa32f492dd23351d7"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 10633 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 10636 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0,
+     "tie": 0
+    }
+   },
+   "tie": "She sang to Krishna."
+  },
+  {
+   "id": "person/tukaram",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "person",
+   "label": "Tukaram",
+   "desc": "A poet of Maharashtra who lived in the village of Dehu. He was born about 1600, and pilgrims still sing his poems on the way to Pandharpur.",
+   "start": {
+    "y": 1600,
+    "p": "circa",
+    "s": 0
+   },
+   "said": [
+    {
+     "k": "taught",
+     "by": "person/tukaram",
+     "t": "“Dedicate all you do to God and have done with it: Tukâ says, do not ask me again and again: nothing else is to be taught but this”.",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "member_of",
+     "tradition/varkari",
+     {
+      "s": 3
+     }
+    ],
+    [
+     "lived_in",
+     "place/dehu",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 10651 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/article-tukaram",
+     "loc": "PDF p. 6",
+     "url": "https://doi.org/10.3390/rel10020110"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 11099 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/article-tukaram",
+     "loc": "PDF p. 2",
+     "url": "https://doi.org/10.3390/rel10020110"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0,
+     "tie": 0
+    }
+   },
+   "tie": "Varkari pilgrims sing his poems."
+  },
+  {
+   "id": "person/tulsidas",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "person",
+   "label": "Tulsidas",
+   "desc": "A poet who told the life of Rama in Hindi. Almost all Hindus of northern India honour his book.",
+   "said": [
+    {
+     "k": "taught",
+     "by": "person/tulsidas",
+     "t": "Rama is the highest Lord, and to worship him is not against the worship of Shiva.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/hinduism",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 8146 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 6316 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0,
+     "tie": 0
+    }
+   },
+   "tie": "His Hindi Ramayana is honoured across northern India."
+  },
+  {
+   "id": "person/surdas",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "person",
+   "label": "Surdas",
+   "desc": "A blind poet who sang of Krishna in the country of Braj, about 1550.",
+   "said": [
+    {
+     "k": "told",
+     "by": "tradition/pushtimarg",
+     "t": "Krishna himself came down and wrote for him.",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/pushtimarg",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "place/mathura",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 10643 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    }
+   ],
+   "tie": "He sang of Krishna."
+  },
+  {
+   "id": "person/chaitanya",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "person",
+   "label": "Chaitanya",
+   "desc": "A teacher from Nabadwip in Bengal. He became an ascetic in 1509, at the age of 24, went as a pilgrim to Odisha, the south and Vrindavan, and filled the streets with song for Krishna.",
+   "said": [
+    {
+     "k": "told",
+     "by": "tradition/gaudiya-vaishnavism",
+     "t": "Chaitanya is Krishna himself.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "founder_of",
+     "tradition/gaudiya-vaishnavism",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "lived_in",
+     "place/nabadwip",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "travelled_to",
+     "place/vrindavan",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "travelled_to",
+     "place/puri",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/chaitanya-charitamrita",
+     "loc": "line 315 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/38016"
+    },
+    {
+     "id": "source/chaitanya-charitamrita",
+     "loc": "line 296 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/38016"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0,
+     "tie": 0
+    }
+   },
+   "tie": "The Gaudiya Vaishnavas follow him."
+  },
+  {
+   "id": "person/kabir",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "person",
+   "label": "Kabir",
+   "desc": "A poet from Varanasi or near it. He was born to Muslim parents, probably about 1440, and became a pupil of Ramananda. Both Hindus and Muslims are among his followers.",
+   "start": {
+    "y": 1440,
+    "p": "circa",
+    "s": 0
+   },
+   "said": [
+    {
+     "k": "taught",
+     "by": "person/kabir",
+     "t": "“O servant, where dost thou seek Me? Lo! I am beside thee. I am neither in temple nor in mosque: I am neither in Kaaba nor in Kailash: Neither am I in rites and ceremonies, nor in Yoga and renunciation.”",
+     "s": 1
+    },
+    {
+     "k": "view",
+     "by": "person/kabir",
+     "t": "He calls himself the child of Allah and of Ram at once.",
+     "s": 3
+    }
+   ],
+   "rel": [
+    [
+     "student_of",
+     "person/ramananda",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "lived_in",
+     "place/varanasi",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/songs-of-kabir",
+     "loc": "line 66 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/6519"
+    },
+    {
+     "id": "source/songs-of-kabir",
+     "loc": "line 635 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/6519"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 11575 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/songs-of-kabir",
+     "loc": "line 120 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/6519"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0,
+     "tie": 0
+    }
+   },
+   "tie": "The Kabir Panth follows him."
+  },
+  {
+   "id": "tradition/kabir-panth",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "movement",
+   "label": "Kabir Panth",
+   "desc": "The communities that follow Kabir. A Hindu and a Muslim community each have a monastery at Maghar, where he is buried, and both share a ritual meal.",
+   "said": [
+    {
+     "k": "taught",
+     "by": "person/kabir",
+     "t": "“It is needless to ask of a saint the caste to which he belongs”.",
+     "s": 1
+    },
+    {
+     "k": "record",
+     "t": "Charles Eliot gives about a million followers in all, in 1921.",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "founded_by",
+     "person/kabir",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "grew_from",
+     "tradition/ramanandis",
+     {
+      "basis": "told",
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 11575 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/songs-of-kabir",
+     "loc": "line 652 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/6519"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 11580 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   }
+  },
+  {
+   "id": "person/ravidas",
+   "unfiled": "The article is read and cited, not copied: its line in the harvest names no version of the licence.",
+   "kind": "person",
+   "label": "Ravidas",
+   "desc": "A saint and poet whom the Ravidassias, a Dalit community, honour above all others.",
+   "said": [
+    {
+     "k": "taught",
+     "by": "person/ravidas",
+     "t": "To go on pilgrimage is in vain. Look within, and build a community of equals.",
+     "s": 1
+    },
+    {
+     "k": "taught",
+     "by": "person/ravidas",
+     "t": "There is a city without sorrow, Begumpura, with no caste and no state.",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/ravidassias",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/article-ravidassia-italy",
+     "loc": "PDF p. 4",
+     "url": "https://doi.org/10.3390/rel16070922"
+    },
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “Travelling Through Caste”, None",
+     "url": "https://doaj.org/article/88c48ea5dc36447196d7137e9dc52d44"
+    },
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “Dravidian Futurities: A Creative Process”, 2023",
+     "url": "https://doaj.org/article/4485f375906d4d30a991171ed73be4dc"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0,
+     "tie": 0
+    }
+   },
+   "tie": "The Ravidassias follow him."
+  },
+  {
+   "id": "person/lalla",
+   "file": "articles/doaj/hindu-pakistan.jsonl",
+   "kind": "person",
+   "label": "Lalla",
+   "desc": "A woman of Kashmir who sang of Shiva. She is also called Lal Ded.",
+   "said": [
+    {
+     "k": "found",
+     "t": "The poems of Lalla and of the Muslim teacher Nur al-Din Rishi share words and thoughts. Both ask for a simple life, kindness to animals and patience with others.",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/kashmir-shaivism",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “Shaivism and Islamic mysticism in Kashmir valley: Focused on comparison between Lalla Ded and Sheikh Nour al-din Reshi”, 2025",
+     "url": "https://doaj.org/article/310e57b9dad54f048e25e8f8c1936078"
+    }
+   ],
+   "tie": "She sang of Shiva."
+  },
+  {
+   "id": "tradition/ravidassias",
+   "unfiled": "The article is read and cited, not copied: its line in the harvest names no version of the licence.",
+   "kind": "movement",
+   "label": "Ravidassias",
+   "desc": "A Dalit community from Punjab that follows Ravidas. In 2010 the leaders of Dera Ballan declared it a religion apart from Sikhism. In Italy it has many temples; that of Vicenza opened in 2004.",
+   "said": [
+    {
+     "k": "view",
+     "by": "tradition/ravidassias",
+     "t": "Theirs is a religion of its own.",
+     "s": 0
+    },
+    {
+     "k": "witness",
+     "by": "tradition/ravidassias",
+     "t": "Members in Italy say that people at work, in schools and in offices take them for Hindus or for Sikhs.",
+     "s": 1
+    },
+    {
+     "k": "found",
+     "t": "The movement has its roots in a long experience of exclusion.",
+     "s": 3
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "person/ravidas",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "place/vicenza",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/article-ravidassia-italy",
+     "loc": "PDF p. 4",
+     "url": "https://doi.org/10.3390/rel16070922"
+    },
+    {
+     "id": "source/article-ravidassia-italy",
+     "loc": "PDF p. 2",
+     "url": "https://doi.org/10.3390/rel16070922"
+    },
+    {
+     "id": "source/article-ravidassia-italy",
+     "loc": "PDF p. 7",
+     "url": "https://doi.org/10.3390/rel16070922"
+    },
+    {
+     "id": "source/article-ravidassia-italy",
+     "loc": "PDF p. 4",
+     "url": "https://doi.org/10.3390/rel16070922"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   }
+  },
+  {
+   "id": "tradition/satnamis",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "movement",
+   "label": "Satnamis",
+   "desc": "Followers of Ghasi Das in Chhattisgarh. Almost all belong to the Chamar caste. Satnami means a worshipper of the true name of God.",
+   "said": [
+    {
+     "k": "taught",
+     "by": "person/ghasi-das",
+     "t": "There is one God, and his name is to be worshipped. All people are equal, and there is no caste.",
+     "s": 1
+    },
+    {
+     "k": "taught",
+     "by": "person/ghasi-das",
+     "t": "No images are to be kept in the house. The sun may be greeted each morning and evening, with a prayer for protection.",
+     "s": 2
+    },
+    {
+     "k": "record",
+     "t": "In the census of 1901 nearly 400,000 people in the Central Provinces of India called themselves Satnamis.",
+     "s": 3
+    }
+   ],
+   "rel": [
+    [
+     "founded_by",
+     "person/ghasi-das",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "located_in",
+     "place/india",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/russell-tribes-castes-1",
+     "loc": "line 12423 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/20583"
+    },
+    {
+     "id": "source/russell-tribes-castes-1",
+     "loc": "line 12518 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/20583"
+    },
+    {
+     "id": "source/russell-tribes-castes-1",
+     "loc": "line 12515 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/20583"
+    },
+    {
+     "id": "source/russell-tribes-castes-1",
+     "loc": "line 12426 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/20583"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   }
+  },
+  {
+   "id": "tradition/matua",
+   "unfiled": "The article is read and cited, not copied: its line in the harvest names no version of the licence.",
+   "kind": "movement",
+   "label": "Matua",
+   "desc": "A community from the marshes of eastern Bengal, whose people others treated as untouchable. Harichand Thakur and his son Guruchand founded it. Since 1947 its centre is Thakurnagar in West Bengal.",
+   "said": [
+    {
+     "k": "taught",
+     "by": "person/harichand-thakur",
+     "t": "Keep your religion at home, with your wife and family, and be an ascetic there.",
+     "s": 2
+    },
+    {
+     "k": "view",
+     "by": "tradition/matua",
+     "t": "Many Matuas today count themselves among the Hindus.",
+     "s": 3
+    },
+    {
+     "k": "view",
+     "by": "tradition/matua",
+     "t": "A part of the community is against this, because caste Hindus oppressed them.",
+     "s": 4
+    }
+   ],
+   "rel": [
+    [
+     "founded_by",
+     "person/harichand-thakur",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "located_in",
+     "place/india",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "related_to",
+     "place/bangladesh",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/article-matua",
+     "loc": "PDF p. 1",
+     "url": "https://doi.org/10.3390/rel14060787"
+    },
+    {
+     "id": "source/article-matua",
+     "loc": "PDF p. 5",
+     "url": "https://doi.org/10.3390/rel14060787"
+    },
+    {
+     "id": "source/article-matua",
+     "loc": "PDF p. 9",
+     "url": "https://doi.org/10.3390/rel14060787"
+    },
+    {
+     "id": "source/article-matua",
+     "loc": "PDF p. 6",
+     "url": "https://doi.org/10.3390/rel14060787"
+    },
+    {
+     "id": "source/article-matua",
+     "loc": "PDF p. 17",
+     "url": "https://doi.org/10.3390/rel14060787"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   }
+  },
+  {
+   "id": "person/harichand-thakur",
+   "unfiled": "The article is read and cited, not copied: its line in the harvest names no version of the licence.",
+   "kind": "person",
+   "label": "Harichand Thakur",
+   "desc": "He founded the Matua community in eastern Bengal, and his son Guruchand led it after him. Both taught that women and men are equal and that all should learn.",
+   "rel": [
+    [
+     "founder_of",
+     "tradition/matua",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/article-matua",
+     "loc": "PDF p. 1",
+     "url": "https://doi.org/10.3390/rel14060787"
+    },
+    {
+     "id": "source/article-matua",
+     "loc": "PDF p. 2",
+     "url": "https://doi.org/10.3390/rel14060787"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0,
+     "tie": 0
+    }
+   },
+   "tie": "The Matua community began with him."
+  },
+  {
+   "id": "person/ghasi-das",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "person",
+   "label": "Ghasi Das",
+   "desc": "A Chamar from the Bilaspur district who began the Satnami movement in Chhattisgarh between 1820 and 1830. He died in 1850, eighty years old.",
+   "end": {
+    "y": 1850,
+    "p": "year",
+    "s": 1
+   },
+   "said": [
+    {
+     "k": "told",
+     "by": "tradition/satnamis",
+     "t": "He wished to die after the death of his wife and sons, and the trees bent and would not let him fall. Then God sent him out to teach.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "founder_of",
+     "tradition/satnamis",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/russell-tribes-castes-1",
+     "loc": "line 12433 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/20583"
+    },
+    {
+     "id": "source/russell-tribes-castes-1",
+     "loc": "line 12544 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/20583"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0,
+     "tie": 0
+    }
+   },
+   "tie": "The Satnamis of Chhattisgarh follow him."
+  },
+  {
+   "id": "person/narayana-guru",
+   "unfiled": "The article is read and cited, not copied: its line in the harvest names no version of the licence.",
+   "kind": "person",
+   "label": "Narayana Guru",
+   "desc": "A teacher in Kerala. In 1888 he consecrated a temple of Shiva at Aruvippuram, an act that upper castes had kept for themselves.",
+   "said": [
+    {
+     "k": "taught",
+     "by": "person/narayana-guru",
+     "t": "He asked for one religion, one caste and one God for all people.",
+     "s": 1
+    },
+    {
+     "k": "record",
+     "t": "The society that carries his name, the SNDP Yogam, was open to people of every caste and religion.",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "influenced_by",
+     "person/shankara",
+     {
+      "s": 3
+     }
+    ],
+    [
+     "related_to",
+     "place/thiruvananthapuram",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "event/travancore-temple-entry-proclamation",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/article-narayana-guru",
+     "loc": "PDF p. 3",
+     "url": "https://doi.org/10.53989/jcp.v5i3.26.39"
+    },
+    {
+     "id": "source/article-narayana-guru",
+     "loc": "PDF p. 2",
+     "url": "https://doi.org/10.53989/jcp.v5i3.26.39"
+    },
+    {
+     "id": "source/article-narayana-guru",
+     "loc": "PDF p. 3",
+     "url": "https://doi.org/10.53989/jcp.v5i3.26.39"
+    },
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “The Advaita Philosophy of Sreenarayana Guru in Advaita Deepika: An Analysis of Historical Monuments in Karunagapally Taluk”, 2025",
+     "url": "https://doaj.org/article/9b57b4327c5640d0b2e90409e50bf932"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0,
+     "tie": 0
+    }
+   },
+   "tie": "He opened worship to people whom upper castes kept out."
+  },
+  {
+   "id": "event/travancore-temple-entry-proclamation",
+   "unfiled": "The document is read and cited, not copied: it has no open licence.",
+   "kind": "law",
+   "label": "Temple Entry Proclamation of Travancore",
+   "desc": "On 12 November 1936 the Maharaja of Travancore opened the temples of his government to every Hindu.",
+   "start": {
+    "y": 1936,
+    "m": 11,
+    "d": 12,
+    "p": "day"
+   },
+   "said": [
+    {
+     "k": "record",
+     "t": "The proclamation says that no Hindu should be denied the comfort of the faith by reason of birth, caste or community.",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "occurred_at",
+     "place/india",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/travancore-proclamation-1936",
+     "loc": "PDF p. 1",
+     "url": "https://490kdbtemples.org/wp-content/uploads/2016/11/the-travancore-temple-entry-proclamation-12-11-1936.pdf"
+    }
+   ]
+  },
+  {
+   "id": "topic/ambedkars-leaving",
+   "unfiled": "The document is read and cited, not copied: it has no open licence.",
+   "kind": "history",
+   "label": "Ambedkar and the way out of Hinduism",
+   "desc": "B. R. Ambedkar wrote that most untouchables who had thought about it saw one way out: to leave Hinduism for another religion. A conference of Mahars in Bombay decided so on 31 May 1936. The museum of Buddhism tells what followed.",
+   "tie": "The movement away from Hinduism is part of the history of caste among Hindus.",
+   "said": [
+    {
+     "k": "view",
+     "by": "person/ambedkar",
+     "t": "Untouchables gain by leaving. He sets out four objections to it, and answers each.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "person/ambedkar",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "place/india",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/ambedkar-writings-5",
+     "loc": "PDF p. 418",
+     "url": "https://www.mea.gov.in/images/CPV/Volume5.pdf"
+    },
+    {
+     "id": "source/ambedkar-writings-5",
+     "loc": "PDF p. 418",
+     "url": "https://www.mea.gov.in/images/CPV/Volume5.pdf"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0,
+     "tie": 0
+    }
+   }
+  },
+  {
+   "id": "person/ambedkar",
+   "unfiled": "The document is read and cited, not copied: it has no open licence.",
+   "kind": "person",
+   "label": "B. R. Ambedkar",
+   "desc": "A writer against caste. He argued that untouchables should leave Hinduism for another religion.",
+   "said": [
+    {
+     "k": "record",
+     "t": "Threats and curses met those who stood behind the decision of 1936, he writes.",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "place/india",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/ambedkar-writings-5",
+     "loc": "PDF p. 418",
+     "url": "https://www.mea.gov.in/images/CPV/Volume5.pdf"
+    },
+    {
+     "id": "source/ambedkar-writings-5",
+     "loc": "PDF p. 418",
+     "url": "https://www.mea.gov.in/images/CPV/Volume5.pdf"
+    },
+    {
+     "id": "source/ambedkar-writings-5",
+     "loc": "PDF p. 418",
+     "url": "https://www.mea.gov.in/images/CPV/Volume5.pdf"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0,
+     "tie": 0
+    }
+   },
+   "tie": "He wrote against caste among Hindus."
+  },
+  {
+   "id": "topic/adivasi-religions-and-hinduism",
+   "file": "articles/doaj/adivasi-religion.jsonl",
+   "kind": "subject",
+   "label": "Adivasi religions beside Hinduism",
+   "desc": "The Adivasi peoples of India have religions of their own. Many Adivasis say that they are not Hindus, while the law and some Hindu groups count them as such.",
+   "tie": "The museum does not tell these religions as parts of Hinduism. This page names the question.",
+   "said": [
+    {
+     "k": "found",
+     "t": "An Adivasi scholar from Jharkhand writes that the religion of the Adivasis is distinct, and that they resist being taken into Hinduism.",
+     "s": 2
+    },
+    {
+     "k": "record",
+     "t": "A law of India on untouchability counts Adivasis among the Hindus.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "located_in",
+     "place/india",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “Hindu Orientalism and the Question of the Adivasis”, 2026",
+     "url": "https://doaj.org/article/2e085598d6f14487b2e9690bfe6fd737"
+    },
+    {
+     "id": "source/judgment-sabarimala-2018",
+     "loc": "PDF p. 284",
+     "url": "https://api.sci.gov.in/supremecourt/2006/18956/18956_2006_Judgement_28-Sep-2018.pdf"
+    },
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “Hindu Orientalism and the Question of the Adivasis”, 2026",
+     "url": "https://doaj.org/article/2e085598d6f14487b2e9690bfe6fd737"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0,
+     "tie": 0
+    }
+   }
+  },
+  {
+   "id": "tradition/brahmo-samaj",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "movement",
+   "label": "Brahmo Samaj",
+   "desc": "Ram Mohan Roy and his friends founded this society in Bengal in 1830. It worships one God, without images. Debendranath Tagore and Keshub Chandra Sen led it later.",
+   "start": {
+    "y": 1830,
+    "p": "year",
+    "s": 0
+   },
+   "said": [
+    {
+     "k": "taught",
+     "by": "tradition/brahmo-samaj",
+     "t": "The deed of its meeting house names what it is for: “the worship and adoration of the eternal, unsearchable and immutable Being who is the Author and Preserver of the Universe”.",
+     "s": 1
+    },
+    {
+     "k": "record",
+     "t": "In 1843 Debendranath Tagore wrote a form of entry by which members gave up the worship of images.",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "founded_by",
+     "person/ram-mohan-roy",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "place/kolkata",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/russell-tribes-castes-1",
+     "loc": "line 8542 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/20583"
+    },
+    {
+     "id": "source/russell-tribes-castes-1",
+     "loc": "line 8545 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/20583"
+    },
+    {
+     "id": "source/russell-tribes-castes-1",
+     "loc": "line 8576 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/20583"
+    },
+    {
+     "id": "source/article-brahmo-sahaja",
+     "loc": "PDF p. 1",
+     "url": "https://doi.org/10.3390/rel10060384"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   }
+  },
+  {
+   "id": "tradition/arya-samaj",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "movement",
+   "label": "Arya Samaj",
+   "desc": "Dayananda Saraswati founded this society; its centre at Lahore dates from 1877. It rests on the Vedas alone and rejects the worship of images.",
+   "said": [
+    {
+     "k": "taught",
+     "by": "person/dayananda-saraswati",
+     "t": "The Vedas teach one God and no worship of images.",
+     "s": 1
+    },
+    {
+     "k": "told",
+     "by": "tradition/arya-samaj",
+     "t": "Vishnu and Shiva are two names of the one God.",
+     "s": 2
+    },
+    {
+     "k": "record",
+     "t": "The census of India counted nearly 250,000 members in 1911, against 92,000 in 1901.",
+     "s": 4
+    }
+   ],
+   "rel": [
+    [
+     "founded_by",
+     "person/dayananda-saraswati",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "place/lahore",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/russell-tribes-castes-1",
+     "loc": "line 8256 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/20583"
+    },
+    {
+     "id": "source/russell-tribes-castes-1",
+     "loc": "line 8253 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/20583"
+    },
+    {
+     "id": "source/russell-tribes-castes-1",
+     "loc": "line 8338 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/20583"
+    },
+    {
+     "id": "source/article-lajpat-rai",
+     "loc": "PDF p. 1",
+     "url": "https://doi.org/10.3390/rel14060744"
+    },
+    {
+     "id": "source/russell-tribes-castes-1",
+     "loc": "line 8225 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/20583"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   }
+  },
+  {
+   "id": "tradition/ramakrishna-mission",
+   "unfiled": "The article is read and cited, not copied: its line in the harvest names no version of the licence.",
+   "kind": "movement",
+   "label": "Ramakrishna Mission and the Vedanta societies",
+   "desc": "Swami Vivekananda founded the first Vedanta Society in New York in 1894, and the Ramakrishna Mission at Belur in 1897, named after his teacher Ramakrishna.",
+   "start": {
+    "y": 1897,
+    "p": "year",
+    "s": 0
+   },
+   "said": [
+    {
+     "k": "taught",
+     "by": "person/vivekananda",
+     "t": "“I am neither the mind, nor the body, nor am I the organs; I am Existence-Knowledge-Bliss Absolute”.",
+     "s": 1
+    },
+    {
+     "k": "taught",
+     "by": "person/ramakrishna",
+     "t": "There is more than one true way. Vivekananda carried this teaching into his lectures.",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "founded_by",
+     "person/vivekananda",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "place/new-york",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/article-vedanta-caste",
+     "loc": "PDF p. 1",
+     "url": "https://doi.org/10.3390/rel15080889"
+    },
+    {
+     "id": "source/vivekananda-jnana-yoga",
+     "loc": "line 1383 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/72368"
+    },
+    {
+     "id": "source/article-vedanta-caste",
+     "loc": "PDF p. 4",
+     "url": "https://doi.org/10.3390/rel15080889"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   }
+  },
+  {
+   "id": "tradition/theosophical-society",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "movement",
+   "label": "Theosophical Society",
+   "desc": "A society founded in America in 1875 that later took up the cause of Hinduism in India. It is a neighbour of the Hindu traditions.",
+   "start": {
+    "y": 1875,
+    "p": "year",
+    "s": 0
+   },
+   "said": [
+    {
+     "k": "taught",
+     "by": "person/annie-besant",
+     "t": "Annie Besant said at Varanasi in 1907: “Theosophy, with the Vedanta, proclaims the universal Self”.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "place/varanasi",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/morrison-new-ideas-in-india",
+     "loc": "line 3037 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/14294"
+    },
+    {
+     "id": "source/besant-introduction-to-yoga",
+     "loc": "line 1424 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/4278"
+    },
+    {
+     "id": "source/morrison-new-ideas-in-india",
+     "loc": "line 2701 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/14294"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   }
+  },
+  {
+   "id": "tradition/integral-yoga",
+   "file": "articles/doaj/aurobindo.jsonl",
+   "kind": "movement",
+   "label": "Community of Sri Aurobindo and the Mother",
+   "desc": "Followers of the thinker Aurobindo and of Mirra Alfassa, whom they call the Mother. Auroville, a town near Puducherry that rests on his teaching, opened on 28 February 1968.",
+   "said": [
+    {
+     "k": "taught",
+     "by": "person/aurobindo",
+     "t": "The universe is consciousness made visible, and humankind is on the way to a higher state of it.",
+     "s": 1
+    },
+    {
+     "k": "found",
+     "t": "Auroville was planned for 50,000 people. In 2012 it had 1,700, and some critics called it a colonial enterprise.",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "founded_by",
+     "person/aurobindo",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "located_in",
+     "place/india",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “Auroville, une cité utopique en Inde”, 2012",
+     "url": "https://doaj.org/article/6d9db2a0b349458a86efb53857590784"
+    },
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “The Union of Spirit and Matter: Science, Consciousness, and a Life Divine”, 2011",
+     "url": "https://doaj.org/article/1584b7f8779b4bec844c33f7aef73748"
+    },
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “Auroville, une cité utopique en Inde”, 2012",
+     "url": "https://doaj.org/article/6d9db2a0b349458a86efb53857590784"
+    },
+    {
+     "id": "source/article-aurobindo-isha",
+     "loc": "PDF p. 1",
+     "url": "https://doi.org/10.3390/rel12070484"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   }
+  },
+  {
+   "id": "person/aurobindo",
+   "file": "articles/doaj/aurobindo.jsonl",
+   "kind": "person",
+   "label": "Aurobindo",
+   "desc": "An Indian thinker who died in 1950. In an essay of 1912 he set out how to read the scriptures of the Vedanta.",
+   "end": {
+    "y": 1950,
+    "p": "year",
+    "s": 0
+   },
+   "rel": [
+    [
+     "founder_of",
+     "tradition/integral-yoga",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “Auroville, une cité utopique en Inde”, 2012",
+     "url": "https://doaj.org/article/6d9db2a0b349458a86efb53857590784"
+    },
+    {
+     "id": "source/article-aurobindo-isha",
+     "loc": "PDF p. 1",
+     "url": "https://doi.org/10.3390/rel12070484"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 1,
+     "tie": 1
+    }
+   },
+   "tie": "He wrote on the Upanishads, and a community follows him."
+  },
+  {
+   "id": "person/ramana-maharshi",
+   "file": "articles/doaj/advaita-vedanta.jsonl",
+   "kind": "person",
+   "label": "Ramana Maharshi",
+   "desc": "A teacher whose words are read together with the texts of Advaita Vedanta.",
+   "rel": [
+    [
+     "related_to",
+     "tradition/smarta-tradition",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "place/india",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “An Interview with Michael James: The Teachings of Ramana Maharshi Clarify the Philosophy and Practice of Advaita Vēdānta”, 2023",
+     "url": "https://doaj.org/article/aae6ca976f11416d916e76d51cc8db48"
+    }
+   ],
+   "tie": "He taught Advaita Vedanta."
+  },
+  {
+   "id": "person/shirdi-sai-baba",
+   "file": "articles/doaj/sathya-sai-baba.jsonl",
+   "kind": "person",
+   "label": "Sai Baba of Shirdi",
+   "desc": "A teacher at Shirdi whom both Hindus and Muslims took for one of their own. He never said which he was. Pilgrims visit his grave and the mosque where he lived.",
+   "said": [
+    {
+     "k": "told",
+     "by": "tradition/hinduism",
+     "t": "Hindu followers see in him a guru, and even a god who came down to help them.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "place/india",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “Hinduizm ve İslam Arasında: Şirdi Sai Baba Örneği”, 2021",
+     "url": "https://doaj.org/article/0a582dd99e8e4fa9acf966eebede5e0f"
+    },
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “Hinduizm ve İslam Arasında: Şirdi Sai Baba Örneği”, 2021",
+     "url": "https://doaj.org/article/0a582dd99e8e4fa9acf966eebede5e0f"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0,
+     "tie": 0
+    }
+   },
+   "tie": "Many Hindus honour him as a guru."
+  },
+  {
+   "id": "tradition/sathya-sai-movement",
+   "file": "articles/doaj/sathya-sai-baba.jsonl",
+   "kind": "movement",
+   "label": "Followers of Sathya Sai Baba",
+   "desc": "A movement with its centre at Prasanthi Nilayam in India and with groups in other countries, among them Indonesia. It runs hospitals that ask for no payment.",
+   "said": [
+    {
+     "k": "taught",
+     "by": "tradition/sathya-sai-movement",
+     "t": "Love all and serve all.",
+     "s": 2
+    },
+    {
+     "k": "found",
+     "t": "In Indonesia Hindus rejected the group at first and accept it now, as a study of 2018 says.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "person/shirdi-sai-baba",
+     {
+      "s": 3
+     }
+    ],
+    [
+     "located_in",
+     "place/india",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "place/indonesia",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “World Heart Day 2025 in Prasanthi Nilayam, India: A Silver Jubilee of the World Heart Federation Advocacy at the Centenary of a Humanitarian Legacy”, 2026",
+     "url": "https://doaj.org/article/29e973300132432e93e9147489520a3e"
+    },
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “HINDU SPIRITUAL GROUPS IN INDONESIA AND THEIR ACTIVE ROLES IN MAINTAINING HARMONY”, 2018",
+     "url": "https://doaj.org/article/488d049dffe54275af1972756d2aca8f"
+    },
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “World Heart Day 2025 in Prasanthi Nilayam, India: A Silver Jubilee of the World Heart Federation Advocacy at the Centenary of a Humanitarian Legacy”, 2026",
+     "url": "https://doaj.org/article/29e973300132432e93e9147489520a3e"
+    },
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “Hinduizm ve İslam Arasında: Şirdi Sai Baba Örneği”, 2021",
+     "url": "https://doaj.org/article/0a582dd99e8e4fa9acf966eebede5e0f"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   }
+  },
+  {
+   "id": "tradition/modern-yoga",
+   "file": "articles/doaj/mahabharata.jsonl",
+   "kind": "movement",
+   "label": "Modern yoga",
+   "desc": "Yoga as postures and breathing, practised by millions across the world. The students of Krishnamacharya shaped it.",
+   "said": [
+    {
+     "k": "found",
+     "t": "Vivekananda brought a yoga of the Vedanta to the West and thought little of postures. Later teachers put postures first.",
+     "s": 1
+    },
+    {
+     "k": "found",
+     "t": "Modern yoga is often cut off from its roots.",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "person/vivekananda",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “Yoga”, 2024",
+     "url": "https://doaj.org/article/d728cc4bab634ca6a64ce71af3e261a8"
+    },
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “Yoga”, 2024",
+     "url": "https://doaj.org/article/d728cc4bab634ca6a64ce71af3e261a8"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   }
+  },
+  {
+   "id": "tradition/newar-hinduism",
+   "file": "articles/doaj/newar-religion.jsonl",
+   "kind": "family",
+   "label": "Hinduism of the Newar",
+   "desc": "The Newar are the early inhabitants of the Kathmandu Valley, in Kathmandu, Patan and Bhaktapur. Hindu and Buddhist worship live side by side among them.",
+   "said": [
+    {
+     "k": "told",
+     "by": "tradition/newar-hinduism",
+     "t": "The Nepala-mahatmya, a Hindu book of Nepal, says that to worship the Buddha is to worship Shiva.",
+     "s": 2
+    },
+    {
+     "k": "view",
+     "by": "person/charles-eliot",
+     "t": "The two religions often honour one image under two names.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "located_in",
+     "place/nepal",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "place/bhaktapur",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "place/patan",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "place/kathmandu",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “El impacto de la religión y la cultura en la conservación del paisaje y la planificación urbana en las ciudades de Nepal”, 2018",
+     "url": "https://doaj.org/article/990968f07e8d4c01aa9b13ed71d01bc6"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 5114 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 5110 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   }
+  },
+  {
+   "id": "tradition/hindus-of-nepal",
+   "unfiled": "The article is read and cited, not copied: its line in the harvest names no version of the licence.",
+   "kind": "family",
+   "label": "Hindus of Nepal",
+   "desc": "Kings of Nepal ruled as Hindu kings, and until 2006 the country was the only Hindu state in the world. The temple of Pashupatinath stands in Kathmandu.",
+   "said": [
+    {
+     "k": "found",
+     "t": "For centuries the kings used Hinduism to ground their rule and to make one nation.",
+     "s": 3
+    },
+    {
+     "k": "found",
+     "t": "People of the lower castes and those who are not Hindus had long been unhappy with the state’s policy on religion.",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "located_in",
+     "place/nepal",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "place/kathmandu",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/article-nepal-state",
+     "loc": "PDF p. 2",
+     "url": "https://doi.org/10.24833/2541-8831-2023-1-25-38-46"
+    },
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “El impacto de la religión y la cultura en la conservación del paisaje y la planificación urbana en las ciudades de Nepal”, 2018",
+     "url": "https://doaj.org/article/990968f07e8d4c01aa9b13ed71d01bc6"
+    },
+    {
+     "id": "source/article-nepal-state",
+     "loc": "PDF p. 2",
+     "url": "https://doi.org/10.24833/2541-8831-2023-1-25-38-46"
+    },
+    {
+     "id": "source/article-nepal-state",
+     "loc": "PDF p. 2",
+     "url": "https://doi.org/10.24833/2541-8831-2023-1-25-38-46"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   }
+  },
+  {
+   "id": "tradition/tengger",
+   "file": "articles/doaj/hinduism-indonesia.jsonl",
+   "kind": "family",
+   "label": "Tengger of Java",
+   "desc": "A mountain people of eastern Java with rites of their own. Some of them are Hindus, others are Muslims or Buddhists.",
+   "said": [
+    {
+     "k": "found",
+     "t": "In the marriage rites of the Tengger the actions follow their own custom, and the prayers have taken in Hindu words.",
+     "s": 1
+    },
+    {
+     "k": "view",
+     "by": "person/charles-eliot",
+     "t": "In 1921 he writes that they were not Muslims even in name.",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "located_in",
+     "place/indonesia",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “PESAN KERUKUNAN CERITA LISAN MASYARAKAT TENGGER DESA NGADAS KABUPATEN MALANG (Harmonious Messages On The Folklore Of Tengger Community In Ngadas Village, Malang Indonesia)”, 2016",
+     "url": "https://doaj.org/article/24014e101b5c41f88f9b1a71d8677a34"
+    },
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “TRADITIONAL MARRIAGE IN THE TENGGER COMMUNITY PERSPECTIVE OF ACCULTURATION THEORY”, 2024",
+     "url": "https://doaj.org/article/5d4dfdef7a8d41baa460277e793c5564"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-3",
+     "loc": "line 6840 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16847"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   }
+  },
+  {
+   "id": "tradition/cham-hindus",
+   "file": "articles/doaj/cham-hindu.jsonl",
+   "kind": "family",
+   "label": "Hindus of the Cham",
+   "desc": "The Cham of Vietnam descend from the people of Champa. Those who are Hindus live in Phan Rang and Phan Ri, beside the Muslim Cham Bani.",
+   "said": [
+    {
+     "k": "record",
+     "t": "In 1989 about 131,000 Cham were counted in Vietnam. In Phan Rang and Phan Ri about half of them are Hindus.",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "located_in",
+     "place/vietnam",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "place/my-son",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “The Cham Bani of Vietnam”, 2006",
+     "url": "https://doaj.org/article/f4764e026d8d4ef0b42427fa00fa2922"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-3",
+     "loc": "line 6096 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16847"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   }
+  },
+  {
+   "id": "tradition/court-brahmans-of-thailand",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "lineage",
+   "label": "Court Brahmans of Thailand",
+   "desc": "Brahmans who serve the royal court in Bangkok. They lead old rites of the year, such as the first ploughing.",
+   "said": [
+    {
+     "k": "record",
+     "t": "Since the time of King Mongkut Buddhist monks are present at these rites too, Charles Eliot writes in 1921.",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "seat_at",
+     "place/bangkok",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "located_in",
+     "place/thailand",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-3",
+     "loc": "line 3979 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16847"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-3",
+     "loc": "line 3982 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16847"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   }
+  },
+  {
+   "id": "tradition/hindus-of-old-java-and-cambodia",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "family",
+   "label": "Hindus of old Java and Cambodia",
+   "desc": "Kings of Java and of the Khmer built temples for Hindu gods. Those of Prambanan, of the Dieng plateau and of Angkor still stand.",
+   "rel": [
+    [
+     "related_to",
+     "place/prambanan",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "place/dieng",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "related_to",
+     "place/angkor",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "located_in",
+     "place/indonesia",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "located_in",
+     "place/cambodia",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-3",
+     "loc": "line 7092 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16847"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-3",
+     "loc": "line 4680 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16847"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-3",
+     "loc": "line 6747 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16847"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   }
+  },
+  {
+   "id": "tradition/hindus-of-sri-lanka",
+   "file": "articles/doaj/hindu-temple-united-states.jsonl",
+   "kind": "family",
+   "label": "Hindus of Sri Lanka",
+   "desc": "Tamil Hindus of the island keep the yearly feast of the temple of Nallur in Jaffna. On the pilgrimage to Kataragama, Tamil Hindus and Sinhala Buddhists walk together.",
+   "said": [
+    {
+     "k": "found",
+     "t": "In the village of Panama, Tamil Hindus and Sinhala Buddhists share rites, even after years of war.",
+     "s": 1
+    },
+    {
+     "k": "record",
+     "t": "The ancestors of the Up-country Tamils came from South India between the 1870s and the 1930s, to work on the tea estates.",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "located_in",
+     "place/sri-lanka",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "place/nallur",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "place/jaffna",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "place/kataragama",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “Cutaneous larva migrans among devotees of the Nallur temple in Jaffna, Sri Lanka”, 2012",
+     "url": "https://doaj.org/article/21e3cce003f6422487878e9088cbd4d2"
+    },
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “Collective ritual as a way of transcending ethno-religious divide: the case of Kataragama Pāda Yātrā in Sri Lanka”, 2017",
+     "url": "https://doaj.org/article/605751cd82c549d7b59cc7e8e78e81b4"
+    },
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “The goddess of the tea estates”, 2018",
+     "url": "https://doaj.org/article/9558be2e152140d590e288866980b245"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   }
+  },
+  {
+   "id": "tradition/hindus-of-trinidad",
+   "unfiled": "The document is read and cited, not copied: it has no open licence.",
+   "kind": "family",
+   "label": "Hindus of Trinidad",
+   "desc": "Hindus of Trinidad play Ramleela, the story of Rama, in the open air, for nine to eleven days. Many play the tassa drum.",
+   "said": [
+    {
+     "k": "found",
+     "t": "Among the indentured workers of the colonies the Ramayana was of great importance, writes the historian Brij V. Lal.",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "located_in",
+     "place/trinidad",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "located_in",
+     "place/trinidad-and-tobago",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/ramtahal-kumar-ramleela",
+     "loc": "PDF p. 2",
+     "url": "https://journals.sta.uwi.edu/ojs/index.php/clj/article/download/8861/7283/14110"
+    },
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “Sweet Tassa: Music of the Indian Caribbean Diaspora”, 2022",
+     "url": "https://doaj.org/article/0a8a7aff78ec40a599e51753c53d2c24"
+    },
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “Indian indenture: History and historiography in a nutshell”, 2021",
+     "url": "https://doaj.org/article/9418ea6fd9ec43eb9ac10c993c2359a5"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   }
+  },
+  {
+   "id": "tradition/hindus-of-mauritius",
+   "file": "docs/leads-2026-12-27/reading-matters-2023-goettingen.pdf",
+   "kind": "family",
+   "label": "Hindus of Mauritius",
+   "desc": "Hindus of Mauritius walk to the lake Grand Bassin at the feast of Shivaratri. They call it Ganga Talao, the lake of the Ganges.",
+   "said": [
+    {
+     "k": "found",
+     "t": "Priests come from South India and northern Sri Lanka to serve the Tamil temples of the island.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "located_in",
+     "place/mauritius",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "place/grand-bassin",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/article-grand-bassin",
+     "loc": "PDF p. 97",
+     "url": "https://univerlag.uni-goettingen.de/bitstream/handle/3/isbn-978-3-86395-584-7/ReadingMatters_bookVers2.pdf"
+    },
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “The Migrant Priests of the Tamil Diaspora Hindu Temples: Caste, Profiles, Circulations and Agency of Transnational Religious Actors”, 2020",
+     "url": "https://doaj.org/article/59a646a57f8c4cb6843fc10d9cdbcc4e"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   }
+  },
+  {
+   "id": "tradition/hindus-of-fiji",
+   "file": "articles/doaj/indentured-labour-indian.jsonl",
+   "kind": "family",
+   "label": "Hindus of Fiji",
+   "desc": "Many Hindus of Fiji descend from the Girmitiyas, people from India who worked on the plantations under contract from 1879 to 1916.",
+   "said": [
+    {
+     "k": "found",
+     "t": "Recruiters often misled the workers about the work and about how far away Fiji is.",
+     "s": 1
+    },
+    {
+     "k": "found",
+     "t": "The Ramayana was of great importance to the workers, writes the historian Brij V. Lal.",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "located_in",
+     "place/fiji",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “Fiji’s indentured labourers: An introduction to the Fiji Girmitiyas”, 2026",
+     "url": "https://doaj.org/article/2f78bb575d7746d1a98238b08688a1c2"
+    },
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “Fiji’s indentured labourers: An introduction to the Fiji Girmitiyas”, 2026",
+     "url": "https://doaj.org/article/2f78bb575d7746d1a98238b08688a1c2"
+    },
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “Indian indenture: History and historiography in a nutshell”, 2021",
+     "url": "https://doaj.org/article/9418ea6fd9ec43eb9ac10c993c2359a5"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   }
+  },
+  {
+   "id": "tradition/hindus-of-south-africa",
+   "unfiled": "The article is read and cited, not copied: its line in the harvest names no version of the licence.",
+   "kind": "family",
+   "label": "Hindus of South Africa",
+   "desc": "Hindus of South Africa worship the Goddess in many forms. Families from South India honour her as Amman, as Kali and as Draupadi.",
+   "said": [
+    {
+     "k": "witness",
+     "by": "tradition/hindus-of-south-africa",
+     "t": "Hindu leaders spoke before the Truth and Reconciliation Commission in November 1997 about how their community suffered, and about those of its members who supported apartheid.",
+     "s": 1
+    },
+    {
+     "k": "found",
+     "t": "Under apartheid people classed as Indian had no vote.",
+     "s": 3
+    }
+   ],
+   "rel": [
+    [
+     "located_in",
+     "place/south-africa",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "place/durban",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/article-goddess-south-africa",
+     "loc": "PDF p. 1",
+     "url": "https://doi.org/10.14426/ajgr.v24i1.852"
+    },
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “Truth and reconciliation in South Africa: Hindu experiences and concerns”, 2004",
+     "url": "https://doaj.org/article/63bb5a1602a54d998cbdb88f056b9aa2"
+    },
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “Globalisation and its effects on Religious Practices: A Case Study of the Hindu Community in Durban, South Africa”, 2022",
+     "url": "https://doaj.org/article/9e6fcecbb2cd432d86e16cabadd83d59"
+    },
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “Race-Religious Discrimination in South Africa's Hindu Marriages”, 2024",
+     "url": "https://doaj.org/article/da3a829fb5a74760ba039ba95d77c083"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   }
+  },
+  {
+   "id": "tradition/hindus-of-east-africa",
+   "file": "articles/doaj/hindu-south-africa.jsonl",
+   "kind": "family",
+   "label": "Hindus of East Africa",
+   "desc": "Hindus from Gujarat came to East Africa through trade. Some of their families moved on from Mozambique to Portugal and to Britain.",
+   "said": [
+    {
+     "k": "witness",
+     "by": "tradition/hindus-of-east-africa",
+     "t": "One woman went back to Maputo twelve years after she had left, and met old friends and relatives.",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "place/india",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “Transnacionalidade e História de Vida: Uma mulher hindu de regresso a Maputo”, 2016",
+     "url": "https://doaj.org/article/a82eaf08237c46988099cc8ede5ce5be"
+    }
+   ]
+  },
+  {
+   "id": "tradition/hindus-of-north-america",
+   "file": "articles/doaj/hindu-temple-united-states.jsonl",
+   "kind": "family",
+   "label": "Hindus of North America",
+   "desc": "Tamil families from Sri Lanka keep temples in Toronto and Montréal, and the first Vedanta Society opened in New York in 1894.",
+   "said": [
+    {
+     "k": "found",
+     "t": "Many Tamils in Toronto have tried to turn away from caste, and caste still marks out the temples from one another.",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "place/toronto",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "place/new-york",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "located_in",
+     "place/canada",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "located_in",
+     "place/united-states",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “Caste, Space, and Retail Religiosity in Tamil Toronto”, 2025",
+     "url": "https://doaj.org/article/09834abdfdcb47d8a016f2435cc13f29"
+    },
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “Sri Lankan Tamil Hindus and other Tamis in the Montréal diaspora”, 2018",
+     "url": "https://doaj.org/article/892b1e129f3a43fb92680eeab6307bd1"
+    },
+    {
+     "id": "source/article-vedanta-caste",
+     "loc": "PDF p. 1",
+     "url": "https://doi.org/10.3390/rel15080889"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   }
+  },
+  {
+   "id": "topic/temples-of-the-diaspora",
+   "file": "articles/doaj/hindu-nationalism.jsonl",
+   "kind": "subject",
+   "label": "Temples built by migrants",
+   "desc": "Since the 1980s Hindu temples have multiplied outside India. Families build them, and priests travel from South India and northern Sri Lanka to serve them.",
+   "tie": "Temples are where Hindu families far from India meet.",
+   "said": [
+    {
+     "k": "found",
+     "t": "In Denmark the first temples of the Tamil Hindus were consecrated about the year 2000. Once a year the gods are drawn through the streets on a wagon.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "place/mauritius",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "place/canada",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “The Migrant Priests of the Tamil Diaspora Hindu Temples: Caste, Profiles, Circulations and Agency of Transnational Religious Actors”, 2020",
+     "url": "https://doaj.org/article/59a646a57f8c4cb6843fc10d9cdbcc4e"
+    },
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “Lad guden komme til os: Tempelprocessioner hos srilankansk-tamilske hinduer i Danmark”, 2017",
+     "url": "https://doaj.org/article/3eb66218fee84cfc91cadc315ce3e641"
+    },
+    {
+     "id": "source/article-ravidassia-italy",
+     "loc": "PDF p. 7",
+     "url": "https://doi.org/10.3390/rel16070922"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0,
+     "tie": 0
+    }
+   }
+  },
+  {
+   "id": "tradition/hindus-of-pakistan",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "family",
+   "label": "Hindus of Pakistan",
+   "desc": "The temple of the goddess Hinglaj stands on a hill in the west of what is now Pakistan. Hindus of many crafts and castes visit it, and in 1914 a Muslim served the goddess there.",
+   "rel": [
+    [
+     "located_in",
+     "place/pakistan",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "place/hinglaj",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/folk-lore-notes-gujarat",
+     "loc": "line 3110 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/56144"
+    }
+   ]
+  },
+  {
+   "id": "tradition/hindus-of-bangladesh",
+   "unfiled": "The article is read and cited, not copied: its line in the harvest names no version of the licence.",
+   "kind": "family",
+   "label": "Hindus of Bangladesh",
+   "desc": "Hindus are a minority in Bangladesh. A law from the time of East Pakistan, the Vested Property Act, has shaped their right to own land.",
+   "said": [
+    {
+     "k": "found",
+     "t": "The act marks Hindus as citizens whose loyalty is always in doubt, writes Shelley Feldman.",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "located_in",
+     "place/bangladesh",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/article-bangladesh-media",
+     "loc": "PDF p. 1",
+     "url": "https://doi.org/10.15575/rpj.v3i1.1442"
+    },
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “The Hindu as Other: State, Law, and Land Relations in Contemporary Bangladesh”, 2016",
+     "url": "https://doaj.org/article/56129faf3cb94d569d6c92dd338132e0"
+    },
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “The Hindu as Other: State, Law, and Land Relations in Contemporary Bangladesh”, 2016",
+     "url": "https://doaj.org/article/56129faf3cb94d569d6c92dd338132e0"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   }
+  },
+  {
+   "id": "person/shankara",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "person",
+   "label": "Shankara",
+   "desc": "A teacher who, as tradition says, came from Kaladi in Kerala. He wrote on the Upanishads, the Vedanta Sutras and the Bhagavad Gita.",
+   "said": [
+    {
+     "k": "found",
+     "t": "The accounts of his life are for the most part legends, writes Charles Eliot.",
+     "s": 3
+    }
+   ],
+   "rel": [
+    [
+     "born_in",
+     "place/kaladi",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "founder_of",
+     "tradition/dashanami-monasteries",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 9021 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 9024 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 9001 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 9015 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0,
+     "tie": 0
+    }
+   },
+   "tie": "The Smartas and four monasteries trace themselves to him."
+  },
+  {
+   "id": "person/ramanuja",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "person",
+   "label": "Ramanuja",
+   "desc": "A teacher of the Tamil country. In his commentary on the Vedanta Sutras he joins the worship of one Lord with the teaching of the Upanishads.",
+   "said": [
+    {
+     "k": "taught",
+     "by": "person/ramanuja",
+     "t": "The world and the souls are no illusion. They are, as it were, the body of God.",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "founder_of",
+     "tradition/sri-vaishnavism",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 10159 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/ramanuja-sribhashya",
+     "loc": "line 223 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/7297"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0,
+     "tie": 0
+    }
+   },
+   "tie": "The Sri Vaishnavas follow him."
+  },
+  {
+   "id": "person/madhva",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "person",
+   "label": "Madhva",
+   "desc": "A teacher of the 13th century in the south of India, who taught that God and the soul are distinct.",
+   "rel": [
+    [
+     "founder_of",
+     "tradition/madhva-tradition",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "worked_in",
+     "place/udupi",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/tattva-muktavali",
+     "loc": "line 79 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/7175"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 10320 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0,
+     "tie": 0
+    }
+   },
+   "tie": "The monasteries of Udupi follow him."
+  },
+  {
+   "id": "person/purnananda-chakravartin",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "person",
+   "label": "Purnananda Chakravartin",
+   "desc": "A poet from Bengal of the school of Madhva. When he lived is not known.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/madhva-tradition",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/tattva-muktavali",
+     "loc": "line 71 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/7175"
+    }
+   ],
+   "tie": "He wrote a poem for the teaching of Madhva."
+  },
+  {
+   "id": "person/nimbarka",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "person",
+   "label": "Nimbarka",
+   "desc": "A teacher of the worship of Krishna. He wrote a short commentary on the Vedanta Sutras and ten verses that sum up his teaching.",
+   "rel": [
+    [
+     "founder_of",
+     "tradition/nimbarka-tradition",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 10014 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    }
+   ],
+   "tie": "A Vaishnava school follows him."
+  },
+  {
+   "id": "person/vallabha",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "person",
+   "label": "Vallabha",
+   "desc": "The teacher whose path is called Pushtimarg. He died as an ascetic.",
+   "rel": [
+    [
+     "founder_of",
+     "tradition/pushtimarg",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 10791 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    }
+   ],
+   "tie": "The Pushtimarg follows him."
+  },
+  {
+   "id": "person/ramananda",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "person",
+   "label": "Ramananda",
+   "desc": "A teacher in Varanasi who sang to Rama in the language of the people. When he lived is not certain.",
+   "said": [
+    {
+     "k": "told",
+     "by": "tradition/ramanandis",
+     "t": "Some say that he was born at Prayagraj, others at Melukote.",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "founder_of",
+     "tradition/ramanandis",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "lived_in",
+     "place/varanasi",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 10566 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 10574 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 10570 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0,
+     "tie": 0
+    }
+   },
+   "tie": "The Ramanandis follow him."
+  },
+  {
+   "id": "person/namdev",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "person",
+   "label": "Namdev",
+   "desc": "A poet of Maharashtra who sang to the god of Pandharpur.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/varkari",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "place/pandharpur",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 11063 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 11071 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0,
+     "tie": 0
+    }
+   },
+   "tie": "He sang to the god of Pandharpur."
+  },
+  {
+   "id": "person/sahajananda-swami",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "person",
+   "label": "Sahajananda Swami",
+   "desc": "A Brahman from northern India, born about 1780, who became the teacher Swaminarayan in Gujarat.",
+   "start": {
+    "y": 1780,
+    "p": "circa",
+    "s": 0
+   },
+   "said": [
+    {
+     "k": "taught",
+     "by": "person/sahajananda-swami",
+     "t": "People may eat apart by caste here, but in the life to come there is no caste, he told Bishop Heber.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "founder_of",
+     "tradition/swaminarayan-tradition",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 10872 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/russell-tribes-castes-1",
+     "loc": "line 13170 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/20583"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0,
+     "tie": 0
+    }
+   },
+   "tie": "The Swaminarayan tradition follows him."
+  },
+  {
+   "id": "person/shankaradeva",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "person",
+   "label": "Shankaradeva",
+   "desc": "He brought the worship of Vishnu to the people of Assam in the 16th century.",
+   "said": [
+    {
+     "k": "told",
+     "by": "tradition/ekasarana",
+     "t": "He lived for 120 years, his biographies say, and died in 1569.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "founder_of",
+     "tradition/ekasarana",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 11121 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 11141 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0,
+     "tie": 0
+    }
+   },
+   "tie": "The Vaishnavas of Assam follow him."
+  },
+  {
+   "id": "person/gorakhnath",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "person",
+   "label": "Gorakhnath",
+   "desc": "The yogi whom the Natha yogis name as the founder of their order.",
+   "said": [
+    {
+     "k": "told",
+     "by": "tradition/natha-yogis",
+     "t": "He had twelve pupils, and each of the twelve branches of the order honours one of them.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "founder_of",
+     "tradition/natha-yogis",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/russell-tribes-castes-3",
+     "loc": "line 10101 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/41424"
+    },
+    {
+     "id": "source/russell-tribes-castes-3",
+     "loc": "line 10017 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/41424"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0,
+     "tie": 0
+    }
+   },
+   "tie": "The Natha yogis name him as their founder."
+  },
+  {
+   "id": "person/basava",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "person",
+   "label": "Basava",
+   "desc": "The founder of the Lingayat community. His nephew Channabasava helped him.",
+   "said": [
+    {
+     "k": "taught",
+     "by": "person/basava",
+     "t": "All members of the community, women and men, are equal.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "founder_of",
+     "tradition/lingayats",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 9617 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 9674 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0,
+     "tie": 0
+    }
+   },
+   "tie": "The Lingayats follow him."
+  },
+  {
+   "id": "person/ramprasad-sen",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "person",
+   "label": "Ramprasad Sen",
+   "desc": "A poet of Bengal (1718–1775) who sang to Kali as his mother. Villages still sing his songs, Charles Eliot writes in 1921.",
+   "start": {
+    "y": 1718,
+    "p": "year"
+   },
+   "end": {
+    "y": 1775,
+    "p": "year"
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/shaktas-of-bengal",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 12367 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    }
+   ],
+   "tie": "He sang to the goddess Kali."
+  },
+  {
+   "id": "person/ram-mohan-roy",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "person",
+   "label": "Ram Mohan Roy",
+   "desc": "A Brahman of Bengal, born in 1772, who founded the Brahmo Samaj.",
+   "start": {
+    "y": 1772,
+    "p": "year",
+    "s": 0
+   },
+   "rel": [
+    [
+     "founder_of",
+     "tradition/brahmo-samaj",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/russell-tribes-castes-1",
+     "loc": "line 8494 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/20583"
+    },
+    {
+     "id": "source/russell-tribes-castes-1",
+     "loc": "line 8542 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/20583"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0,
+     "tie": 0
+    }
+   },
+   "tie": "He founded the Brahmo Samaj."
+  },
+  {
+   "id": "person/dayananda-saraswati",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "person",
+   "label": "Dayananda Saraswati",
+   "desc": "A Brahman of Gujarat, born in 1824, who founded the Arya Samaj. He died at Ajmer in 1883.",
+   "start": {
+    "y": 1824,
+    "p": "year",
+    "s": 0
+   },
+   "end": {
+    "y": 1883,
+    "p": "year",
+    "s": 1
+   },
+   "said": [
+    {
+     "k": "witness",
+     "by": "person/dayananda-saraswati",
+     "t": "As a boy he watched mice run over an image of Shiva by night, and could no longer believe that it was God.",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "founder_of",
+     "tradition/arya-samaj",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/russell-tribes-castes-1",
+     "loc": "line 8228 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/20583"
+    },
+    {
+     "id": "source/russell-tribes-castes-1",
+     "loc": "line 8259 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/20583"
+    },
+    {
+     "id": "source/russell-tribes-castes-1",
+     "loc": "line 8236 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/20583"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0,
+     "tie": 0
+    }
+   },
+   "tie": "He founded the Arya Samaj."
+  },
+  {
+   "id": "person/vivekananda",
+   "unfiled": "The article is read and cited, not copied: its line in the harvest names no version of the licence.",
+   "kind": "person",
+   "label": "Swami Vivekananda",
+   "desc": "A pupil of Ramakrishna. He spoke at the World’s Parliament of Religions in Chicago in 1893 and founded the Ramakrishna Mission.",
+   "rel": [
+    [
+     "founder_of",
+     "tradition/ramakrishna-mission",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "student_of",
+     "person/ramakrishna",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "travelled_to",
+     "place/chicago",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "travelled_to",
+     "place/new-york",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/article-vedanta-caste",
+     "loc": "PDF p. 1",
+     "url": "https://doi.org/10.3390/rel15080889"
+    },
+    {
+     "id": "source/article-vedanta-caste",
+     "loc": "PDF p. 1",
+     "url": "https://doi.org/10.3390/rel15080889"
+    },
+    {
+     "id": "source/article-vedanta-caste",
+     "loc": "PDF p. 4",
+     "url": "https://doi.org/10.3390/rel15080889"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0,
+     "tie": 0
+    }
+   },
+   "tie": "He founded the Ramakrishna Mission."
+  },
+  {
+   "id": "person/ramakrishna",
+   "unfiled": "The article is read and cited, not copied: its line in the harvest names no version of the licence.",
+   "kind": "person",
+   "label": "Ramakrishna",
+   "desc": "The guru of Swami Vivekananda, who named his mission after him.",
+   "rel": [
+    [
+     "teacher_of",
+     "person/vivekananda",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/article-vedanta-caste",
+     "loc": "PDF p. 4",
+     "url": "https://doi.org/10.3390/rel15080889"
+    }
+   ],
+   "tie": "The Ramakrishna Mission bears his name."
+  },
+  {
+   "id": "person/annie-besant",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "person",
+   "label": "Annie Besant",
+   "desc": "President of the Theosophical Society. She lectured on yoga at Varanasi in 1907, and with others founded the Hindu College there.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/theosophical-society",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "worked_in",
+     "place/varanasi",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/besant-introduction-to-yoga",
+     "loc": "line 43 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/4278"
+    },
+    {
+     "id": "source/morrison-new-ideas-in-india",
+     "loc": "line 1003 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/14294"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0,
+     "tie": 0
+    }
+   },
+   "tie": "She led the Theosophical Society in India."
+  },
+  {
+   "id": "person/charles-eliot",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "person",
+   "label": "Charles Eliot",
+   "desc": "The author of Hinduism and Buddhism, a book in three volumes from 1921. The museum cites it often, and names its author where he judges.",
+   "tie": "His book is a source of many pages of this museum.",
+   "rel": [
+    [
+     "related_to",
+     "tradition/hinduism",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 28 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    }
+   ]
+  },
+  {
+   "id": "person/robert-vane-russell",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "person",
+   "label": "R. V. Russell",
+   "desc": "The author of The Tribes and Castes of the Central Provinces of India, 1916, a book from the time of British rule.",
+   "tie": "His book is a source of several pages of this museum.",
+   "rel": [
+    [
+     "related_to",
+     "place/india",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/russell-tribes-castes-2",
+     "loc": "line 1 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/22010"
+    }
+   ]
+  }
+ ]
+}

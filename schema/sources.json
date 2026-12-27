@@ -255,6 +255,296 @@
    "lic": "pd",
    "url": "https://www.gutenberg.org/ebooks/42992",
    "publisher": "Project Gutenberg"
+  },
+  {
+   "id": "source/vivekananda-jnana-yoga",
+   "kind": "book",
+   "label": "Swami Vivekananda, Lectures on Jnana Yoga, New York, 1907",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/72368",
+   "inside": [
+    "tradition/ramakrishna-mission"
+   ],
+   "publisher": "Project Gutenberg"
+  },
+  {
+   "id": "source/article-iskcon-darwin",
+   "kind": "article",
+   "label": ", VAISHNAVISM, ANTIEVOLUTIONISM, AND AMBIGUITIES: REVISITING ISKCON'S DARWIN-SKEPTICISM, 2018",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.1111/zygo.12395",
+   "publisher": "Zygon"
+  },
+  {
+   "id": "source/article-matua",
+   "kind": "article",
+   "label": "Sukanya Sarbadhikary and Dishani Roy, Gender, Education and Citizenship as Ideological Weapons of an ‘Army of Holy Women’ in Bengal: The Matua Matri Sena, 2023",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.3390/rel14060787",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/ramanuja-sribhashya",
+   "kind": "book",
+   "label": "Ramanuja, commentary on the Vedanta Sutras, translated by George Thibaut, 1904",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/7297",
+   "inside": [
+    "tradition/sri-vaishnavism"
+   ],
+   "publisher": "Project Gutenberg"
+  },
+  {
+   "id": "source/shankara-commentary",
+   "kind": "book",
+   "label": "Shankara, commentary on the Vedanta Sutras, translated by George Thibaut",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/16295",
+   "inside": [
+    "tradition/smarta-tradition"
+   ],
+   "publisher": "Project Gutenberg"
+  },
+  {
+   "id": "source/sarva-darsana-samgraha",
+   "kind": "book",
+   "label": "Madhava Acharya, The Sarva-Darsana-Samgraha, translated by E. B. Cowell and A. E. Gough",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/34125",
+   "publisher": "Project Gutenberg"
+  },
+  {
+   "id": "source/tattva-muktavali",
+   "kind": "book",
+   "label": "Purnananda Chakravartin, The Tattva-Muktavali, translated by E. B. Cowell, 1883",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/7175",
+   "inside": [
+    "tradition/madhva-tradition"
+   ],
+   "publisher": "Project Gutenberg"
+  },
+  {
+   "id": "source/chaitanya-charitamrita",
+   "kind": "book",
+   "label": "Krishnadasa Kaviraja, Chaitanya’s Pilgrimages and Teachings, translated by Jadunath Sarkar",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/38016",
+   "inside": [
+    "tradition/gaudiya-vaishnavism"
+   ],
+   "publisher": "Project Gutenberg"
+  },
+  {
+   "id": "source/songs-of-kabir",
+   "kind": "book",
+   "label": "Songs of Kabir, translated by Rabindranath Tagore, 1915",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/6519",
+   "inside": [
+    "tradition/kabir-panth"
+   ],
+   "publisher": "Project Gutenberg"
+  },
+  {
+   "id": "source/besant-introduction-to-yoga",
+   "kind": "book",
+   "label": "Annie Besant, An Introduction to Yoga, four lectures at Benares, 1907",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/4278",
+   "inside": [
+    "tradition/theosophical-society"
+   ],
+   "publisher": "Project Gutenberg"
+  },
+  {
+   "id": "source/russell-tribes-castes-1",
+   "kind": "book",
+   "label": "R. V. Russell, The Tribes and Castes of the Central Provinces of India, volume 1, 1916",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/20583",
+   "publisher": "Project Gutenberg"
+  },
+  {
+   "id": "source/bose-hindoos-as-they-are",
+   "kind": "book",
+   "label": "Shib Chunder Bose, The Hindoos as They Are, 1881",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/37722",
+   "publisher": "Project Gutenberg"
+  },
+  {
+   "id": "source/morrison-new-ideas-in-india",
+   "kind": "book",
+   "label": "John Morrison, New Ideas in India During the Nineteenth Century, 1906",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/14294",
+   "publisher": "Project Gutenberg"
+  },
+  {
+   "id": "source/article-samaya-sun",
+   "kind": "article",
+   "label": "Maciej Karasinski, The God Who Is Visible to All: Healing and Sun Worship in Śrīvidyā Tantra, 2024",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.3390/rel15080900",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/article-samaya-healing",
+   "kind": "article",
+   "label": "Maciej Karasinski-Sroka, When the Poison Is the Cure—Healing and Embodiment in Contemporary Śrīvidyā Tantra of the Lalitāmbikā Temple, 2021",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.3390/rel12080607",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/article-bauls",
+   "kind": "article",
+   "label": "Uttaran Dutta and Mohan Jyoti Dutta, Songs of the Bauls: Voices from the Margins as Transformative Infrastructures, 2019",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.3390/rel10050335",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/article-baul-songs",
+   "kind": "article",
+   "label": "Carola Erika Lorea, “How many know how to (make) love?” Semantic understanding of Bengali Bāul songs and politics of power in the lineage of Bhaba Pagla, 2017",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.13135/1825-263X/2262",
+   "publisher": "Kervan. International Journal of Afro-Asiatic Studies"
+  },
+  {
+   "id": "source/article-narayana-guru",
+   "kind": "article",
+   "label": "Rakhee Viswambharan and Suresh Rangarajan, Sree Narayana Guru: Reflections on Liberation of Marginalized and Promotion of Social Justice, 2026",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.53989/jcp.v5i3.26.39",
+   "publisher": "Journal of Contemporary Politics"
+  },
+  {
+   "id": "source/article-brahmo-sahaja",
+   "kind": "article",
+   "label": "Abhishek Ghosh, Innate Intuition: An Intellectual History of Sahaja-jñāna and Sahaja Samādhi in Brahmoism and Modern Vaiṣṇavism, 2019",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.3390/rel10060384",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/article-lajpat-rai",
+   "kind": "article",
+   "label": "Vanya Vaidehi Bhargav, The Hinduism and Hindu Nationalism of Lala Lajpat Rai, 2023",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.3390/rel14060744",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/article-vedanta-caste",
+   "kind": "article",
+   "label": "Jeffery D. Long, On Swami Vivekananda and Caste Prejudice: Ethical Implications of the Experience of Non-Duality, 2024",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.3390/rel15080889",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/article-nepal-state",
+   "kind": "article",
+   "label": "E. E. Novinskiy, Discussion on the Political Status of Hinduism in Modern Nepal (in Russian), 2023",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.24833/2541-8831-2023-1-25-38-46"
+  },
+  {
+   "id": "source/article-horis",
+   "kind": "article",
+   "label": "Erika Caranti, Masāne kī horī: Singing life in the cremation ground, 2022",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.13135/1825-263X/7001",
+   "publisher": "Kervan. International Journal of Afro-Asiatic Studies"
+  },
+  {
+   "id": "source/article-kamakhya-tales",
+   "kind": "article",
+   "label": "Emilie Arrago-Boruah, Using Verbal Art to Deal with Conflicts: Women’s Voices on Family and Kinship in Kāmākhyā (Assam), 2019",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.3390/rel10080455",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/crooke-tribes-castes-nwp-1",
+   "kind": "book",
+   "label": "William Crooke, The Tribes and Castes of the North-Western Provinces and Oudh, volume 1, 1896",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/74620",
+   "publisher": "Project Gutenberg"
+  },
+  {
+   "id": "source/article-bangladesh-media",
+   "kind": "article",
+   "label": "Anurag Paul, Unholy Alliance: Nationalism, Communalism, and the 2024 Anti-Hindu Violence in Bangladesh, 2025",
+   "lic": "cc-by-sa",
+   "url": "https://doi.org/10.15575/rpj.v3i1.1442",
+   "publisher": "Religion and Policy Journal"
+  },
+  {
+   "id": "source/article-mahanaya",
+   "kind": "article",
+   "label": "Jackson Barkley Stephenson, Ornament of Reality: Language Ideology in a Tantric Śākta Text, 2023",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.3390/rel14040456",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/article-aurobindo-isha",
+   "kind": "article",
+   "label": "Swami Medhananda, Why Sri Aurobindo’s Hermeneutics Still Matters: Philology and the Transformative Possibilities of Scripture, 2021",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.3390/rel12070484",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/article-goddess-south-africa",
+   "kind": "article",
+   "label": "Pralini Naidoo, Deconstructing Shakti: Investigating representations of the Hindu goddess in South Africa, 2020",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.14426/ajgr.v24i1.852",
+   "publisher": "African Journal of Gender and Religion (AJGR)"
+  },
+  {
+   "id": "source/vsna-lingayat-dharma",
+   "kind": "document",
+   "label": "S. Munavalli, Lingayat Dharma, Veerashaiva Samaja of North America",
+   "lic": "link-only",
+   "url": "https://vsna-public.s3.amazonaws.com/publications/Publication_Lingayat_Dharma.pdf",
+   "inside": [
+    "tradition/lingayats"
+   ]
+  },
+  {
+   "id": "source/judgment-sabarimala-2018",
+   "kind": "document",
+   "label": "Supreme Court of India, judgment on the temple of Sabarimala, 28 September 2018",
+   "lic": "link-only",
+   "url": "https://api.sci.gov.in/supremecourt/2006/18956/18956_2006_Judgement_28-Sep-2018.pdf"
+  },
+  {
+   "id": "source/travancore-proclamation-1936",
+   "kind": "document",
+   "label": "Temple Entry Proclamation of Travancore, 12 November 1936",
+   "lic": "link-only",
+   "url": "https://490kdbtemples.org/wp-content/uploads/2016/11/the-travancore-temple-entry-proclamation-12-11-1936.pdf"
+  },
+  {
+   "id": "source/ambedkar-writings-5",
+   "kind": "document",
+   "label": "B. R. Ambedkar, volume 5 of the Writings and Speeches",
+   "lic": "link-only",
+   "url": "https://www.mea.gov.in/images/CPV/Volume5.pdf"
+  },
+  {
+   "id": "source/ramtahal-kumar-ramleela",
+   "kind": "document",
+   "label": "Kumaree Ramtahal and Marilyn Kumar, on Ramleela in Trinidad, 2016",
+   "lic": "link-only",
+   "url": "https://journals.sta.uwi.edu/ojs/index.php/clj/article/download/8861/7283/14110"
   }
  ]
 }

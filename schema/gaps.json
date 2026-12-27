@@ -6,87 +6,160 @@
   {
    "id": "family/vedic-and-smarta-traditions",
    "under": "Families",
-   "name": "Vedic and Smarta traditions"
+   "name": "Vedic and Smarta traditions",
+   "has": [
+    "tradition/dashanami-monasteries",
+    "tradition/nambudiri-vedic-tradition",
+    "tradition/smarta-tradition"
+   ]
   },
   {
    "id": "family/vedic-and-smarta-traditions/vedic-schools-shakha-and-their-living-recitation",
    "under": "Vedic and Smarta traditions",
-   "name": "Vedic schools (shakha) and their living recitation, Nambudiri and others"
+   "name": "Vedic schools (shakha) and their living recitation, Nambudiri and others",
+   "has": [
+    "tradition/nambudiri-vedic-tradition"
+   ]
   },
   {
    "id": "family/vedic-and-smarta-traditions/shrauta-ritual",
    "under": "Vedic and Smarta traditions",
-   "name": "Shrauta ritual"
+   "name": "Shrauta ritual",
+   "has": [
+    "practice/shrauta-ritual"
+   ]
   },
   {
    "id": "family/vedic-and-smarta-traditions/smarta-worship-of-five-deities",
    "under": "Vedic and Smarta traditions",
-   "name": "Smarta worship of five deities"
+   "name": "Smarta worship of five deities",
+   "has": [
+    "tradition/smarta-tradition"
+   ]
   },
   {
    "id": "family/vedic-and-smarta-traditions/the-monasteries-linked-to-shankara-sringeri-dwarka",
    "under": "Vedic and Smarta traditions",
-   "name": "the monasteries linked to Shankara (Sringeri, Dwarka, Puri, Joshimath, and Kanchi with the dispute about its standing)"
+   "name": "the monasteries linked to Shankara (Sringeri, Dwarka, Puri, Joshimath, and Kanchi with the dispute about its standing)",
+   "has": [
+    "tradition/dashanami-monasteries"
+   ]
   },
   {
    "id": "family/vaishnava",
    "under": "Families",
-   "name": "Vaishnava"
+   "name": "Vaishnava",
+   "has": [
+    "tradition/bauls",
+    "tradition/ekasarana",
+    "tradition/gaudiya-vaishnavism",
+    "tradition/madhva-tradition",
+    "tradition/nimbarka-tradition",
+    "tradition/pushtimarg",
+    "tradition/ramanandis",
+    "tradition/sahajiya",
+    "tradition/sri-vaishnavism",
+    "tradition/swaminarayan-tradition",
+    "tradition/varkari"
+   ]
   },
   {
    "id": "family/vaishnava/sri-vaishnavas-vadakalai-and-tenkalai",
    "under": "Vaishnava",
-   "name": "Sri Vaishnavas, Vadakalai and Tenkalai"
+   "name": "Sri Vaishnavas, Vadakalai and Tenkalai",
+   "has": [
+    "tradition/sri-vaishnavism",
+    "tradition/tenkalai",
+    "tradition/vadakalai"
+   ]
   },
   {
    "id": "family/vaishnava/madhvas-tradition-and-udupi",
    "under": "Vaishnava",
-   "name": "Madhva's tradition and Udupi"
+   "name": "Madhva's tradition and Udupi",
+   "has": [
+    "tradition/madhva-tradition"
+   ]
   },
   {
    "id": "family/vaishnava/nimbarka",
    "under": "Vaishnava",
-   "name": "Nimbarka"
+   "name": "Nimbarka",
+   "has": [
+    "tradition/nimbarka-tradition"
+   ]
   },
   {
    "id": "family/vaishnava/vallabha-and-pushtimarg",
    "under": "Vaishnava",
-   "name": "Vallabha and Pushtimarg"
+   "name": "Vallabha and Pushtimarg",
+   "has": [
+    "tradition/pushtimarg"
+   ]
   },
   {
    "id": "family/vaishnava/gaudiya-vaishnavas-and-iskcon",
    "under": "Vaishnava",
-   "name": "Gaudiya Vaishnavas and ISKCON"
+   "name": "Gaudiya Vaishnavas and ISKCON",
+   "has": [
+    "tradition/gaudiya-vaishnavism",
+    "tradition/iskcon"
+   ]
   },
   {
    "id": "family/vaishnava/ramanandis",
    "under": "Vaishnava",
-   "name": "Ramanandis"
+   "name": "Ramanandis",
+   "has": [
+    "tradition/ramanandis"
+   ]
   },
   {
    "id": "family/vaishnava/varkari-of-maharashtra",
    "under": "Vaishnava",
-   "name": "Varkari of Maharashtra"
+   "name": "Varkari of Maharashtra",
+   "has": [
+    "tradition/varkari"
+   ]
   },
   {
    "id": "family/vaishnava/swaminarayan-branches",
    "under": "Vaishnava",
-   "name": "Swaminarayan branches"
+   "name": "Swaminarayan branches",
+   "has": [
+    "tradition/swaminarayan-tradition"
+   ]
   },
   {
    "id": "family/vaishnava/ekasarana-of-assam-and-its-sattras",
    "under": "Vaishnava",
-   "name": "Ekasarana of Assam and its sattras"
+   "name": "Ekasarana of Assam and its sattras",
+   "has": [
+    "tradition/ekasarana"
+   ]
   },
   {
    "id": "family/vaishnava/sahajiya-and-baul-circles",
    "under": "Vaishnava",
-   "name": "Sahajiya and Baul circles"
+   "name": "Sahajiya and Baul circles",
+   "has": [
+    "tradition/bauls",
+    "tradition/sahajiya"
+   ]
   },
   {
    "id": "family/shaiva",
    "under": "Families",
-   "name": "Shaiva"
+   "name": "Shaiva",
+   "has": [
+    "tradition/aghoris",
+    "tradition/kalamukhas",
+    "tradition/kashmir-shaivism",
+    "tradition/kaumara",
+    "tradition/lingayats",
+    "tradition/natha-yogis",
+    "tradition/pashupatas"
+   ]
   },
   {
    "id": "family/shaiva/shaiva-siddhanta-and-its-mathas",
@@ -99,212 +172,370 @@
   {
    "id": "family/shaiva/kashmir-shaivism",
    "under": "Shaiva",
-   "name": "Kashmir Shaivism"
+   "name": "Kashmir Shaivism",
+   "has": [
+    "tradition/kashmir-shaivism"
+   ]
   },
   {
    "id": "family/shaiva/pashupatas-and-kalamukhas",
    "under": "Shaiva",
-   "name": "Pashupatas and Kalamukhas"
+   "name": "Pashupatas and Kalamukhas",
+   "has": [
+    "tradition/kalamukhas",
+    "tradition/pashupatas"
+   ]
   },
   {
    "id": "family/shaiva/natha-yogis",
    "under": "Shaiva",
-   "name": "Natha yogis"
+   "name": "Natha yogis",
+   "has": [
+    "tradition/natha-yogis"
+   ]
   },
   {
    "id": "family/shaiva/aghori",
    "under": "Shaiva",
-   "name": "Aghori"
+   "name": "Aghori",
+   "has": [
+    "tradition/aghoris"
+   ]
   },
   {
    "id": "family/shaiva/lingayats-membership-disputed-many-say-a-religion",
    "under": "Shaiva",
-   "name": "Lingayats (membership disputed: many say a religion of their own)"
+   "name": "Lingayats (membership disputed: many say a religion of their own)",
+   "has": [
+    "tradition/lingayats"
+   ]
   },
   {
    "id": "family/shaiva/kaumara-the-worship-of-murugan",
    "under": "Shaiva",
-   "name": "Kaumara: the worship of Murugan"
+   "name": "Kaumara: the worship of Murugan",
+   "has": [
+    "tradition/kaumara"
+   ]
   },
   {
    "id": "family/shakta-and-tantra",
    "under": "Families",
-   "name": "Shakta and Tantra"
+   "name": "Shakta and Tantra",
+   "has": [
+    "tradition/shakta-traditions",
+    "tradition/srividya",
+    "tradition/village-goddesses"
+   ]
   },
   {
    "id": "family/shakta-and-tantra/kamakhya-and-the-shakta-pithas",
    "under": "Shakta and Tantra",
-   "name": "Kamakhya and the Shakta pithas"
+   "name": "Kamakhya and the Shakta pithas",
+   "has": [
+    "tradition/kamakhya-tradition"
+   ]
   },
   {
    "id": "family/shakta-and-tantra/durga-and-kali-in-bengal",
    "under": "Shakta and Tantra",
-   "name": "Durga and Kali in Bengal"
+   "name": "Durga and Kali in Bengal",
+   "has": [
+    "tradition/shaktas-of-bengal"
+   ]
   },
   {
    "id": "family/shakta-and-tantra/srividya",
    "under": "Shakta and Tantra",
-   "name": "Srividya"
+   "name": "Srividya",
+   "has": [
+    "tradition/srividya"
+   ]
   },
   {
    "id": "family/shakta-and-tantra/village-goddesses-gramadevata",
    "under": "Shakta and Tantra",
-   "name": "village goddesses (gramadevata)"
+   "name": "village goddesses (gramadevata)",
+   "has": [
+    "tradition/village-goddesses"
+   ]
   },
   {
    "id": "family/ganapatya-and-saura",
    "under": "Families",
-   "name": "Ganapatya and Saura"
+   "name": "Ganapatya and Saura",
+   "has": [
+    "tradition/ganesha-worship-in-maharashtra",
+    "tradition/saura-worship"
+   ]
   },
   {
    "id": "family/ganapatya-and-saura/ganesha-in-maharashtra",
    "under": "Ganapatya and Saura",
-   "name": "Ganesha in Maharashtra"
+   "name": "Ganesha in Maharashtra",
+   "has": [
+    "tradition/ganesha-worship-in-maharashtra"
+   ]
   },
   {
    "id": "family/ganapatya-and-saura/surya-konark-modhera",
    "under": "Ganapatya and Saura",
-   "name": "Surya: Konark, Modhera"
+   "name": "Surya: Konark, Modhera",
+   "has": [
+    "tradition/saura-worship"
+   ]
   },
   {
    "id": "family/bhakti-and-sant-poets",
    "under": "Families",
-   "name": "Bhakti and Sant poets"
+   "name": "Bhakti and Sant poets",
+   "has": [
+    "person/kabir",
+    "person/lalla",
+    "person/mirabai",
+    "tradition/alvars",
+    "tradition/nayanars"
+   ]
   },
   {
    "id": "family/bhakti-and-sant-poets/alvars-and-nayanars-andal-and-karaikkal-ammaiyar",
    "under": "Bhakti and Sant poets",
-   "name": "Alvars and Nayanars, Andal and Karaikkal Ammaiyar"
+   "name": "Alvars and Nayanars, Andal and Karaikkal Ammaiyar",
+   "has": [
+    "person/andal",
+    "tradition/alvars",
+    "tradition/nayanars"
+   ]
   },
   {
    "id": "family/bhakti-and-sant-poets/mirabai-tukaram-tulsidas-surdas-chaitanya",
    "under": "Bhakti and Sant poets",
-   "name": "Mirabai, Tukaram, Tulsidas, Surdas, Chaitanya"
+   "name": "Mirabai, Tukaram, Tulsidas, Surdas, Chaitanya",
+   "has": [
+    "person/chaitanya",
+    "person/mirabai",
+    "person/surdas",
+    "person/tukaram",
+    "person/tulsidas"
+   ]
   },
   {
    "id": "family/bhakti-and-sant-poets/kabir-and-ravidas-claimed-by-several-communities",
    "under": "Bhakti and Sant poets",
-   "name": "Kabir and Ravidas (claimed by several communities)"
+   "name": "Kabir and Ravidas (claimed by several communities)",
+   "has": [
+    "person/kabir",
+    "person/ravidas",
+    "tradition/kabir-panth"
+   ]
   },
   {
    "id": "family/bhakti-and-sant-poets/lalla-of-kashmir",
    "under": "Bhakti and Sant poets",
-   "name": "Lalla of Kashmir"
+   "name": "Lalla of Kashmir",
+   "has": [
+    "person/lalla"
+   ]
   },
   {
    "id": "family/dalit-and-lower-caste-religious-movements",
    "under": "Families",
-   "name": "Dalit and lower-caste religious movements"
+   "name": "Dalit and lower-caste religious movements",
+   "has": [
+    "person/narayana-guru",
+    "tradition/matua",
+    "tradition/ravidassias",
+    "tradition/satnamis"
+   ]
   },
   {
    "id": "family/dalit-and-lower-caste-religious-movements/ravidassias-membership-disputed",
    "under": "Dalit and lower-caste religious movements",
-   "name": "Ravidassias (membership disputed)"
+   "name": "Ravidassias (membership disputed)",
+   "has": [
+    "tradition/ravidassias"
+   ]
   },
   {
    "id": "family/dalit-and-lower-caste-religious-movements/satnamis",
    "under": "Dalit and lower-caste religious movements",
-   "name": "Satnamis"
+   "name": "Satnamis",
+   "has": [
+    "person/ghasi-das",
+    "tradition/satnamis"
+   ]
   },
   {
    "id": "family/dalit-and-lower-caste-religious-movements/matua",
    "under": "Dalit and lower-caste religious movements",
-   "name": "Matua"
+   "name": "Matua",
+   "has": [
+    "person/harichand-thakur",
+    "tradition/matua"
+   ]
   },
   {
    "id": "family/dalit-and-lower-caste-religious-movements/narayana-guru-in-kerala",
    "under": "Dalit and lower-caste religious movements",
-   "name": "Narayana Guru in Kerala"
+   "name": "Narayana Guru in Kerala",
+   "has": [
+    "person/narayana-guru"
+   ]
   },
   {
    "id": "family/dalit-and-lower-caste-religious-movements/temple-entry",
    "under": "Dalit and lower-caste religious movements",
-   "name": "temple entry"
+   "name": "temple entry",
+   "has": [
+    "event/travancore-temple-entry-proclamation"
+   ]
   },
   {
    "id": "family/dalit-and-lower-caste-religious-movements/ambedkars-leaving-told-with-buddhism",
    "under": "Dalit and lower-caste religious movements",
-   "name": "Ambedkar's leaving, told with Buddhism"
+   "name": "Ambedkar's leaving, told with Buddhism",
+   "has": [
+    "person/ambedkar",
+    "topic/ambedkars-leaving"
+   ]
   },
   {
    "id": "family/adivasi-religions-beside-and-within",
    "under": "Families",
-   "name": "Adivasi religions beside and within"
+   "name": "Adivasi religions beside and within",
+   "has": [
+    "topic/adivasi-religions-and-hinduism"
+   ]
   },
   {
    "id": "family/adivasi-religions-beside-and-within/each-people-in-its-own-words-many",
    "under": "Adivasi religions beside and within",
-   "name": "each people in its own words; many do not call themselves Hindu"
+   "name": "each people in its own words; many do not call themselves Hindu",
+   "has": [
+    "topic/adivasi-religions-and-hinduism"
+   ]
   },
   {
    "id": "family/reform-and-modern-movements",
    "under": "Families",
-   "name": "Reform and modern movements"
+   "name": "Reform and modern movements",
+   "has": [
+    "person/ramana-maharshi",
+    "person/shirdi-sai-baba",
+    "tradition/arya-samaj",
+    "tradition/brahmo-samaj",
+    "tradition/integral-yoga",
+    "tradition/modern-yoga",
+    "tradition/ramakrishna-mission"
+   ]
   },
   {
    "id": "family/reform-and-modern-movements/brahmo-samaj",
    "under": "Reform and modern movements",
-   "name": "Brahmo Samaj"
+   "name": "Brahmo Samaj",
+   "has": [
+    "tradition/brahmo-samaj"
+   ]
   },
   {
    "id": "family/reform-and-modern-movements/arya-samaj",
    "under": "Reform and modern movements",
-   "name": "Arya Samaj"
+   "name": "Arya Samaj",
+   "has": [
+    "tradition/arya-samaj"
+   ]
   },
   {
    "id": "family/reform-and-modern-movements/ramakrishna-mission-and-vedanta-societies",
    "under": "Reform and modern movements",
-   "name": "Ramakrishna Mission and Vedanta societies"
+   "name": "Ramakrishna Mission and Vedanta societies",
+   "has": [
+    "tradition/ramakrishna-mission"
+   ]
   },
   {
    "id": "family/reform-and-modern-movements/theosophists-as-neighbours",
    "under": "Reform and modern movements",
-   "name": "Theosophists as neighbours"
+   "name": "Theosophists as neighbours",
+   "has": [
+    "tradition/theosophical-society"
+   ]
   },
   {
    "id": "family/reform-and-modern-movements/aurobindo-and-the-mother",
    "under": "Reform and modern movements",
-   "name": "Aurobindo and the Mother"
+   "name": "Aurobindo and the Mother",
+   "has": [
+    "person/aurobindo",
+    "tradition/integral-yoga"
+   ]
   },
   {
    "id": "family/reform-and-modern-movements/ramana-maharshi",
    "under": "Reform and modern movements",
-   "name": "Ramana Maharshi"
+   "name": "Ramana Maharshi",
+   "has": [
+    "person/ramana-maharshi"
+   ]
   },
   {
    "id": "family/reform-and-modern-movements/sathya-sai-baba-and-other-modern-gurus",
    "under": "Reform and modern movements",
-   "name": "Sathya Sai Baba and other modern gurus, critics included"
+   "name": "Sathya Sai Baba and other modern gurus, critics included",
+   "has": [
+    "person/shirdi-sai-baba",
+    "tradition/sathya-sai-movement"
+   ]
   },
   {
    "id": "family/reform-and-modern-movements/modern-yoga",
    "under": "Reform and modern movements",
-   "name": "modern yoga"
+   "name": "modern yoga",
+   "has": [
+    "tradition/modern-yoga"
+   ]
   },
   {
    "id": "family/nepal-and-the-himalaya",
    "under": "Families",
-   "name": "Nepal and the Himalaya"
+   "name": "Nepal and the Himalaya",
+   "has": [
+    "tradition/hindus-of-nepal",
+    "tradition/newar-hinduism"
+   ]
   },
   {
    "id": "family/nepal-and-the-himalaya/newar-hinduism-beside-newar-buddhism",
    "under": "Nepal and the Himalaya",
-   "name": "Newar Hinduism beside Newar Buddhism"
+   "name": "Newar Hinduism beside Newar Buddhism",
+   "has": [
+    "tradition/newar-hinduism"
+   ]
   },
   {
    "id": "family/nepal-and-the-himalaya/pashupatinath",
    "under": "Nepal and the Himalaya",
-   "name": "Pashupatinath"
+   "name": "Pashupatinath",
+   "has": [
+    "tradition/hindus-of-nepal"
+   ]
   },
   {
    "id": "family/nepal-and-the-himalaya/janakpur",
    "under": "Nepal and the Himalaya",
-   "name": "Janakpur"
+   "name": "Janakpur",
+   "left": "No file of the harvest tells of the worship at Janakpur. The articles that name the town are about medicine and earthquakes."
   },
   {
    "id": "family/southeast-asia",
    "under": "Families",
-   "name": "Southeast Asia"
+   "name": "Southeast Asia",
+   "has": [
+    "tradition/cham-hindus",
+    "tradition/court-brahmans-of-thailand",
+    "tradition/hindus-of-old-java-and-cambodia",
+    "tradition/tengger"
+   ]
   },
   {
    "id": "family/southeast-asia/bali",
@@ -317,97 +548,157 @@
   {
    "id": "family/southeast-asia/the-tengger-of-java",
    "under": "Southeast Asia",
-   "name": "the Tengger of Java"
+   "name": "the Tengger of Java",
+   "has": [
+    "tradition/tengger"
+   ]
   },
   {
    "id": "family/southeast-asia/the-cham-of-vietnam",
    "under": "Southeast Asia",
-   "name": "the Cham of Vietnam"
+   "name": "the Cham of Vietnam",
+   "has": [
+    "tradition/cham-hindus"
+   ]
   },
   {
    "id": "family/southeast-asia/court-brahmins-of-thailand-and-cambodia",
    "under": "Southeast Asia",
-   "name": "court brahmins of Thailand and Cambodia"
+   "name": "court brahmins of Thailand and Cambodia",
+   "has": [
+    "tradition/court-brahmans-of-thailand"
+   ]
   },
   {
    "id": "family/southeast-asia/khmer-and-javanese-temples-of-the-past",
    "under": "Southeast Asia",
-   "name": "Khmer and Javanese temples of the past"
+   "name": "Khmer and Javanese temples of the past",
+   "has": [
+    "tradition/hindus-of-old-java-and-cambodia"
+   ]
   },
   {
    "id": "family/sri-lanka",
    "under": "Families",
-   "name": "Sri Lanka"
+   "name": "Sri Lanka",
+   "has": [
+    "tradition/hindus-of-sri-lanka"
+   ]
   },
   {
    "id": "family/sri-lanka/tamil-shaivas-nallur-kataragama-shared-with-buddhists",
    "under": "Sri Lanka",
-   "name": "Tamil Shaivas, Nallur, Kataragama shared with Buddhists and Muslims"
+   "name": "Tamil Shaivas, Nallur, Kataragama shared with Buddhists and Muslims",
+   "has": [
+    "tradition/hindus-of-sri-lanka"
+   ]
   },
   {
    "id": "family/the-indentured-diaspora",
    "under": "Families",
-   "name": "The indentured diaspora"
+   "name": "The indentured diaspora",
+   "has": [
+    "tradition/hindus-of-fiji",
+    "tradition/hindus-of-mauritius",
+    "tradition/hindus-of-south-africa",
+    "tradition/hindus-of-trinidad"
+   ]
   },
   {
    "id": "family/the-indentured-diaspora/trinidad-guyana-suriname",
    "under": "The indentured diaspora",
-   "name": "Trinidad, Guyana, Suriname"
+   "name": "Trinidad, Guyana, Suriname",
+   "has": [
+    "tradition/hindus-of-trinidad"
+   ]
   },
   {
    "id": "family/the-indentured-diaspora/mauritius-reunion",
    "under": "The indentured diaspora",
-   "name": "Mauritius, Réunion"
+   "name": "Mauritius, Réunion",
+   "has": [
+    "tradition/hindus-of-mauritius"
+   ]
   },
   {
    "id": "family/the-indentured-diaspora/fiji",
    "under": "The indentured diaspora",
-   "name": "Fiji"
+   "name": "Fiji",
+   "has": [
+    "tradition/hindus-of-fiji"
+   ]
   },
   {
    "id": "family/the-indentured-diaspora/south-africa",
    "under": "The indentured diaspora",
-   "name": "South Africa"
+   "name": "South Africa",
+   "has": [
+    "tradition/hindus-of-south-africa"
+   ]
   },
   {
    "id": "family/the-newer-diaspora",
    "under": "Families",
-   "name": "The newer diaspora"
+   "name": "The newer diaspora",
+   "has": [
+    "tradition/hindus-of-east-africa",
+    "tradition/hindus-of-north-america"
+   ]
   },
   {
    "id": "family/the-newer-diaspora/east-africa",
    "under": "The newer diaspora",
-   "name": "East Africa"
+   "name": "East Africa",
+   "has": [
+    "tradition/hindus-of-east-africa"
+   ]
   },
   {
    "id": "family/the-newer-diaspora/britain-north-america-the-gulf-australia",
    "under": "The newer diaspora",
-   "name": "Britain, North America, the Gulf, Australia"
+   "name": "Britain, North America, the Gulf, Australia",
+   "has": [
+    "tradition/hindus-of-north-america"
+   ]
   },
   {
    "id": "family/the-newer-diaspora/temples-built-by-communities",
    "under": "The newer diaspora",
-   "name": "temples built by communities"
+   "name": "temples built by communities",
+   "has": [
+    "topic/temples-of-the-diaspora"
+   ]
   },
   {
    "id": "family/pakistan-bangladesh-and-afghanistan",
    "under": "Families",
-   "name": "Pakistan, Bangladesh and Afghanistan"
+   "name": "Pakistan, Bangladesh and Afghanistan",
+   "has": [
+    "tradition/hindus-of-bangladesh",
+    "tradition/hindus-of-pakistan"
+   ]
   },
   {
    "id": "family/pakistan-bangladesh-and-afghanistan/sindh-and-hinglaj",
    "under": "Pakistan, Bangladesh and Afghanistan",
-   "name": "Sindh and Hinglaj"
+   "name": "Sindh and Hinglaj",
+   "has": [
+    "tradition/hindus-of-pakistan"
+   ]
   },
   {
    "id": "family/pakistan-bangladesh-and-afghanistan/bengals-hindus",
    "under": "Pakistan, Bangladesh and Afghanistan",
-   "name": "Bengal's Hindus"
+   "name": "Bengal's Hindus",
+   "has": [
+    "tradition/hindus-of-bangladesh"
+   ]
   },
   {
    "id": "family/pakistan-bangladesh-and-afghanistan/the-last-hindus-of-kabul",
    "under": "Pakistan, Bangladesh and Afghanistan",
-   "name": "the last Hindus of Kabul"
+   "name": "the last Hindus of Kabul",
+   "left": "No file of the harvest tells of the Hindus of Kabul. The articles on Afghanistan are about other matters."
   },
   {
    "id": "axis/time/the-indus-cities-what-is-known-and",
@@ -437,12 +728,19 @@
   {
    "id": "axis/time/alvars-and-nayanars",
    "under": "Time",
-   "name": "Alvars and Nayanars"
+   "name": "Alvars and Nayanars",
+   "has": [
+    "tradition/alvars",
+    "tradition/nayanars"
+   ]
   },
   {
    "id": "axis/time/the-great-temple-age",
    "under": "Time",
-   "name": "the great temple age"
+   "name": "the great temple age",
+   "has": [
+    "tradition/hindus-of-old-java-and-cambodia"
+   ]
   },
   {
    "id": "axis/time/under-sultans-and-mughals-destruction-patronage-and",
@@ -462,7 +760,15 @@
   {
    "id": "axis/time/reform",
    "under": "Time",
-   "name": "reform"
+   "name": "reform",
+   "has": [
+    "person/dayananda-saraswati",
+    "person/ram-mohan-roy",
+    "person/vivekananda",
+    "tradition/arya-samaj",
+    "tradition/brahmo-samaj",
+    "tradition/ramakrishna-mission"
+   ]
   },
   {
    "id": "axis/time/indenture",

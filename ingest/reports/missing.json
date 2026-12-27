@@ -2,6 +2,14 @@
  "v": 1,
  "about": "For each class, how many records have no date, no place, no picture, no licence and no second source. Written by \"museum ingest\".",
  "classes": {
+  "event": {
+   "records": 1,
+   "no_date": 0,
+   "no_place": 0,
+   "no_picture": 1,
+   "no_licence": 0,
+   "no_second_source": 1
+  },
   "feast": {
    "records": 1,
    "no_date": 1,
@@ -34,6 +42,14 @@
    "no_licence": 0,
    "no_second_source": 1
   },
+  "person": {
+   "records": 36,
+   "no_date": 28,
+   "no_place": 21,
+   "no_picture": 36,
+   "no_licence": 0,
+   "no_second_source": 26
+  },
   "place": {
    "records": 90,
    "no_date": 90,
@@ -42,21 +58,37 @@
    "no_licence": 0,
    "no_second_source": 15
   },
-  "source": {
-   "records": 31,
-   "no_date": 31,
-   "no_place": 31,
-   "no_picture": 31,
+  "practice": {
+   "records": 1,
+   "no_date": 1,
+   "no_place": 1,
+   "no_picture": 1,
    "no_licence": 0,
-   "no_second_source": 31
+   "no_second_source": 0
   },
-  "tradition": {
+  "source": {
+   "records": 65,
+   "no_date": 65,
+   "no_place": 65,
+   "no_picture": 65,
+   "no_licence": 0,
+   "no_second_source": 65
+  },
+  "topic": {
    "records": 3,
    "no_date": 3,
-   "no_place": 3,
+   "no_place": 0,
    "no_picture": 3,
    "no_licence": 0,
-   "no_second_source": 3
+   "no_second_source": 1
+  },
+  "tradition": {
+   "records": 62,
+   "no_date": 59,
+   "no_place": 9,
+   "no_picture": 62,
+   "no_licence": 0,
+   "no_second_source": 22
   },
   "work": {
    "records": 1,

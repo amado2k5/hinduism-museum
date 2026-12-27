@@ -19,6 +19,8 @@
   "about": "/about/",
   "method": "/about/method/",
   "search": "/search/",
+  "person": "/lives/ramanuja/",
+  "list-person": "/lives/",
   "connections": "/web/india/i-located-in-place/"
  },
  "also": [

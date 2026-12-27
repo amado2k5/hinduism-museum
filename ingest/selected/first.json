@@ -19,17 +19,19 @@
   },
   {
    "id": "tradition/balinese-hinduism",
-   "file": "texts/samples/prototype-records.json",
+   "unfiled": "The Wikidata revision is named in the source; the harvest file holds it together with sentences under another licence",
    "kind": "school",
    "label": "Balinese Hinduism",
    "names": [
     {
      "t": "Agama Hindu ring Bali",
-     "lang": "ban"
+     "lang": "ban",
+     "s": 0
     },
     {
      "t": "Hinduisme Bali",
-     "lang": "id"
+     "lang": "id",
+     "s": 0
     }
    ],
    "src": [
@@ -37,18 +39,84 @@
      "id": "source/wikidata",
      "loc": "Q4850935, revision 2578680881",
      "url": "https://www.wikidata.org/w/index.php?title=Q4850935&oldid=2578680881"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-3",
+     "loc": "line 7727 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16847"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-3",
+     "loc": "line 7747 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16847"
+    },
+    {
+     "id": "source/article-fortress-bali",
+     "loc": "PDF p. 4",
+     "url": "https://doi.org/10.24071/ijhs.v8i2.8164"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-3",
+     "loc": "line 7728 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16847"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-3",
+     "loc": "line 7740 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16847"
+    },
+    {
+     "id": "source/article-fortress-bali",
+     "loc": "PDF p. 1",
+     "url": "https://doi.org/10.24071/ijhs.v8i2.8164"
     }
-   ]
+   ],
+   "desc": "The Hindu religion of the island of Bali. Charles Eliot calls it a distinct and national faith. A council of the Hindus was founded in Denpasar in 1959.",
+   "said": [
+    {
+     "k": "told",
+     "by": "tradition/balinese-hinduism",
+     "t": "Many families say that their ancestors came from the kingdom of Majapahit on Java.",
+     "s": 5
+    },
+    {
+     "k": "found",
+     "t": "To be recognised by the state of Indonesia, the Hindus there had to adjust and change their religion.",
+     "s": 6
+    }
+   ],
+   "rel": [
+    [
+     "seat_at",
+     "place/denpasar",
+     {
+      "s": 3
+     }
+    ],
+    [
+     "located_in",
+     "place/bali",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   }
   },
   {
    "id": "tradition/shaiva-siddhanta",
-   "file": "texts/samples/prototype-records.json",
+   "unfiled": "The Wikidata revision is named in the source; the harvest file holds it together with sentences under another licence",
    "kind": "school",
    "label": "Shaiva Siddhanta",
    "names": [
     {
      "t": "சைவ சித்தாந்தம்",
-     "lang": "ta"
+     "lang": "ta",
+     "s": 0
     }
    ],
    "src": [
@@ -56,8 +124,41 @@
      "id": "source/wikidata",
      "loc": "Q2760628, revision 2523149938",
      "url": "https://www.wikidata.org/w/index.php?title=Q2760628&oldid=2523149938"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 7758 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 9285 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
     }
-   ]
+   ],
+   "desc": "A school of the Tamil worshippers of Shiva. It honours the Tiruvachakam of Manikkavachakar, a poem in which the soul pours itself out to God.",
+   "said": [
+    {
+     "k": "taught",
+     "by": "tradition/shaiva-siddhanta",
+     "t": "Only a guru who is both god and man can teach the way, and the true guru is Shiva himself.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "located_in",
+     "place/india",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   }
   },
   {
    "id": "work/rigveda",
@@ -92,7 +193,7 @@
   },
   {
    "id": "feast/pongal",
-   "file": "texts/samples/prototype-records.json",
+   "unfiled": "The Wikidata revision is named in the source; the harvest file holds it together with sentences under another licence",
    "kind": "feast",
    "label": "Pongal",
    "names": [
