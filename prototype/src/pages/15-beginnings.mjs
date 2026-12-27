@@ -39,6 +39,6 @@ ${part('To come', list(
     html`<li><h3>With a village goddess</h3><p>${ph('a village goddess, in the words of the people who keep her shrine', 'we have no source yet')}</p></li>`,
     html`<li><h3>With a word</h3><p>${ph('one word, with the languages it is used in and what it means to those who use it', 'we have no dictionary or source for a word yet')}</p></li>`))}
 ${LEADS}`,
-      [['By place', '/web/', 'The web of places'], ['By telling', '/tellings/', 'Tellings'], ['By tradition', '/traditions/', 'Six traditions, by name'], ['By season', '/round/', 'The round of the year'], ['By person', '/lives/', 'Lives'], ['Walk the circuit', '/traditions/warkari/#circuit', 'The walk to Pandharpur']]),
+      [['By place', '/web/', 'The web of places'], ['By telling', '/tellings/', 'Tellings'], ['By tradition', '/traditions/', 'Traditions, by name'], ['By season', '/round/', 'The round of the year'], ['By person', '/lives/', 'Lives'], ['Walk the circuit', '/traditions/warkari/#circuit', 'The walk to Pandharpur']]),
   }) }, records: [{ url: '/beginnings/', title: 'Beginnings', kind: 'List', desc: 'Every place to begin, by kind', names: [] }] };
 }

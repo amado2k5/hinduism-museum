@@ -8,7 +8,7 @@
 - Hindu traditions have many centres. Every page is a place to arrive at, and shows the ways on.
 - Each community is to describe itself. Where sides differ, each view has its owner, and the museum gives no verdict.
 - A sentence comes from a named source with its licence, or its place is marked as empty, with the reason.
-- **AI agents built this. No reader of Sanskrit, Tamil or any other language here has checked this, and no member of these traditions.**
+- **AI agents built this. No person has checked this.**
 - Books, PDFs, scans and pictures are not kept in this repository.
 
 ## See the prototype

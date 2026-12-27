@@ -160,8 +160,8 @@ Made by `prototype-kit/gaps.mjs` from `prototype/placeholders.json`: 110 places 
 
 | Missing | Why |
 |---|---|
+| many more traditions: of villages, of women, of Nepal, Sri Lanka, Mauritius, Fiji, Guyana, Suriname and South Africa | a few stand here to show the pattern |
 | where it lives | Wikidata names no country |
-| many more traditions: of villages, of women, of Nepal, Sri Lanka, Mauritius, Fiji, Guyana, Suriname and South Africa | six stand here to show the pattern |
 | Adivasi people on their own religions, in their own words | we have no source from inside yet |
 
 ## `/traditions/bali/`

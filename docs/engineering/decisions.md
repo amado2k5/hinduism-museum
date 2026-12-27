@@ -20,3 +20,4 @@ One line each, with the reason. Decisions for all four museums are in `religions
 | 14 | 2026-12-26 | The drawn kolam at the first screen is taken out. | A reader of the design saw ornament in it. It is a daily rite, and a program had drawn it. |
 | 15 | 2026-12-26 | The threshold is a broad band of rani pink; titles are without serifs; the map is made of dots. | With thin lines and serif titles its inner pages looked like Christianity's. |
 | 16 | 2026-12-26 | "Ways on" leaves out what only repeats the head of the page. | A way on should lead somewhere particular. |
+| 17 | 2026-12-26 | Lingayats stand in a short list of their own, "Traditions whose place is disputed", and no longer among the Hindu traditions. | The list itself took a side, whatever the note beside it said. Gemini was asked. |
