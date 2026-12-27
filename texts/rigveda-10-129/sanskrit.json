@@ -10,7 +10,7 @@
  "source": "source/rigveda-sanskrit-wikisource",
  "url": "https://sa.wikisource.org/w/index.php?oldid=402226",
  "from": {
-  "file": "rigveda-10-129.json",
+  "file": "texts/samples/rigveda-10-129.json",
   "version": 0
  },
  "hash": "3370b42e78fe0cdc1f54b94f9d21257f3dad9084c7453a2b2f23d0305a91a402",
