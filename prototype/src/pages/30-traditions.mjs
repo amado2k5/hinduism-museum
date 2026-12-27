@@ -1,4 +1,4 @@
-// Traditions: six of them by name, one in full (Bali), one whose membership is disputed (Lingayats), one thin page.
+// Traditions: five by name, one in full (Bali), one thin page; and Lingayats, whose place is disputed, in a list of their own.
 import { html, page, place, ph, told, t, src, figure } from '../chrome.mjs';
 import { arrive, finder, tt, part, names, quote, onRecord, wikidata, HOME, LEADS } from '../words.mjs';
 
@@ -14,7 +14,6 @@ export default function (ctx) {
   const LIST = () => [
     ['Bali', '/traditions/bali/', [['ban-Latn', bali.names_own.ban]], where(bali), ''],
     ['Gaudiya Vaishnavism', '/traditions/gaudiya-vaishnavism/', [['bn', gau.names_own.bn]], where(gau), 'A short page so far.'],
-    ['Lingayats', '/traditions/lingayats/', [['kn', lin.names_own.kn]], where(lin), 'Many Lingayats call theirs a religion of its own, and not a part of Hinduism. That they stand in this list is a choice of the museum.'],
     ['Shaiva Siddhanta', '/traditions/shaiva-siddhanta/', [['ta', sha.names_own.ta]], where(sha), ''],
     ['Trinidad and Tobago', '/traditions/trinidad-and-tobago/', [], where(tri), ''],
     ['Warkari', '/traditions/warkari/', [['mr', 'वारकरी']], where(war), ''],
@@ -23,10 +22,12 @@ export default function (ctx) {
   const P = (path, title, desc, make) => () => page({ path, title, desc, crumb: up, body: place(...make()) });
 
   return { pages: {
-    '/traditions/': () => page({ path: '/traditions/', title: 'Traditions', desc: 'Six traditions in alphabetical order. None is the measure of the others.', crumb: [HOME],
-      body: place(html`${arrive({ sort: 'Many centres', name: 'Traditions', lede: 'Six traditions, in the order of the English alphabet. The order says nothing about age, size or weight.' })}
+    '/traditions/': () => page({ path: '/traditions/', title: 'Traditions', desc: 'Five traditions in alphabetical order, and one whose place is disputed. None is the measure of the others.', crumb: [HOME],
+      body: place(html`${arrive({ sort: 'Many centres', name: 'Traditions', lede: 'Five traditions, in the order of the English alphabet. The order says nothing about age, size or weight.' })}
 <ul class="list">${LIST().map(([n, u, own, w, x]) => html`<li>${own.length ? html`<span class="own">${own.map(([l, s]) => t(s, l))}</span>` : ''}<h2><a href="${u}">${n}</a></h2><p>${w}${x ? html` ${x}` : ''}</p></li>`)}</ul>
-<p>${ph('many more traditions: of villages, of women, of Nepal, Sri Lanka, Mauritius, Fiji, Guyana, Suriname and South Africa', 'six stand here to show the pattern')}</p>
+<p>${ph('many more traditions: of villages, of women, of Nepal, Sri Lanka, Mauritius, Fiji, Guyana, Suriname and South Africa', 'a few stand here to show the pattern')}</p>
+<h2>Traditions whose place is disputed</h2>
+<ul class="list"><li><span class="own">${t(lin.names_own.kn, 'kn')}</span><h3><a href="/traditions/lingayats/">Lingayats</a></h3><p>${where(lin)} Many Lingayats call theirs a religion of its own. Others count it among the Hindu traditions. The museum takes no side.</p></li></ul>
 <p>Jainism and Sikhism are religions of their own. They are not in this list.</p>
 <p>Many Adivasi people follow religions of their own too, and ask to be counted so. In November 2020 the assembly of the Indian state of Jharkhand asked that the census give one of them, Sarna, a place of its own. People who follow Sarna have asked for this for decades.</p>${own('Jharkhand Assembly passes resolution for separate identity code for tribals', 'Down To Earth, 11 November 2020', 'https://www.downtoearth.org.in/governance/jharkhand-assembly-passes-resolution-for-separate-identity-code-for-tribals-74189')}${own('On the resolution of the Jharkhand Assembly', 'University of Sussex', 'https://www.sussex.ac.uk/broadcast/read/54270')}<p>${ph('Adivasi people on their own religions, in their own words', 'we have no source from inside yet')}</p>${LEADS}`,
         [['By place', '/web/', 'The web of places'], ['By telling', '/tellings/', 'Tellings'], ['By season', '/round/', 'The round of the year'], ['By person', '/lives/', 'Lives'], ['Walk the circuit', '/traditions/warkari/#circuit', 'The walk to Pandharpur']]) }),
@@ -50,7 +51,8 @@ ${inside('Gaudiya Vaishnavas, about themselves', 'what they hold, and how they s
       [['By person', '/lives/rassundari-devi/', 'Rassundari Devi, who wrote in Bengali'], ['By tradition', '/traditions/warkari/', 'Warkari, who worship Krishna as Vitthala'], ['By place', '/web/', 'The web of places'], ['By telling', '/tellings/', 'Tellings']]]),
 
     '/traditions/lingayats/': P('/traditions/lingayats/', 'Lingayats', 'Many Lingayats call theirs a religion of its own. Who says what, with dates. No verdict is given.', () => [html`${arrive({ sort: 'Basava, Akka Mahadevi and poems in Kannada', own: [['kn', lin.names_own.kn]], name: 'Lingayats' })}
-<p class="lede">This page stands in a museum of Hindu traditions. That is a choice of the museum, and many Lingayats dispute it. They call theirs a religion of its own.</p>
+<p class="lede">Many Lingayats call theirs a religion of its own. Others count it among the Hindu traditions.</p>
+<p>The museum takes no side. So Lingayats do not stand in its list of Hindu traditions, but in <a href="/traditions/">a short list of their own</a>.</p>
 <section class="part"><h2>Basava and the vachanas</h2>
 ${told('finding', 'Varsha Nair, for Sahapedia', html`<p>In the 12th century many people gathered around the poet and saint Basava, also called Basavanna. They were called sharanas. In the city of Kalyana he set up a hall where they met and talked.</p>
 <p>Their poems are the vachanas: free poems in Kannada. Akka Mahadevi was one of the women among the poets. Others were a ferryman, a washerman and a basket maker. Many poems speak against the ranking of people.</p>${own('The Vachanas of Akkamahadevi', 'Varsha Nair, Sahapedia', 'https://www.sahapedia.org/the-vachanas-of-akkamahadevi-0')}`)}
@@ -65,7 +67,7 @@ ${told('view', 'Those who count Lingayats among Hindus', html`<p>${ph('their wor
 <p>${ph('what has been decided since 2018, by a court or a census', 'we have no newer source yet')}</p></section>
 ${part('Practice', html`<p>${ph('the personal linga and its worship, told by people who carry one', 'the only sentence on file is the encyclopaedia’s, quoted above')}</p>`)}
 ${wikidata(lin, 'Name in Kannada')}${LEADS}`,
-      [['By tradition', '/traditions/', 'Six traditions, by name'], ['By place', '/web/', 'The web of places'], ['Another telling', '/crossing/', 'Painful histories: where voices differ'], ['By person', '/lives/', 'Lives']]]),
+      [['By tradition', '/traditions/', 'Traditions, by name'], ['By place', '/web/', 'The web of places'], ['Another telling', '/crossing/', 'Painful histories: where voices differ'], ['By person', '/lives/', 'Lives']]]),
 
     '/traditions/shaiva-siddhanta/': P('/traditions/shaiva-siddhanta/', 'Shaiva Siddhanta', 'A Shaiva tradition of South India and Sri Lanka that draws on Tamil hymns.', () => [html`${arrive({ sort: 'A tradition of South India and Sri Lanka', own: [['ta', sha.names_own.ta], ['sa', 'शैवसिद्धान्त']], name: 'Shaiva Siddhanta', lede: 'Its name in Tamil, and in Sanskrit.' })}
 <section class="part"><h2>What Wikipedia says</h2>${onRecord(sha, { latin: { 'Śaiva-siddhānta': 'sa-Latn', 'Caiva cittāntam': 'ta-Latn' } })}</section>
