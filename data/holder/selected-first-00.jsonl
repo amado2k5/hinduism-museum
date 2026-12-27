@@ -1,0 +1,1 @@
+{"id":"holder/cleveland-museum-of-art","kind":"museum","label":"The Cleveland Museum of Art","src":[{"id":"source/cleveland-open-access","loc":"the name of the museum in its open data"}],"prov":{"by":"ingest/selected-first","v":2,"model":"claude-opus-5-6"}}

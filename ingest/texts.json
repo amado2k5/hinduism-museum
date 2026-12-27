@@ -1,0 +1,52 @@
+{
+ "passages": [
+  {
+   "passage": "passage/rigveda-10-129",
+   "file": "rigveda-10-129.json",
+   "title": "Rigveda 10.129",
+   "versions": [
+    {
+     "id": "sanskrit",
+     "version": 0,
+     "lic": "cc-by-sa",
+     "source": "source/rigveda-sanskrit-wikisource"
+    },
+    {
+     "id": "sanskrit-accents",
+     "version": 1,
+     "lic": "cc-by-sa",
+     "source": "source/rigveda-sanskrit-wikisource"
+    },
+    {
+     "id": "sanskrit-latin-letters",
+     "version": 2,
+     "lang": "sa-Latn",
+     "lic": "cc-by",
+     "source": "source/rigveda-vedaweb"
+    },
+    {
+     "id": "english-griffith",
+     "version": 3,
+     "lic": "pd",
+     "source": "source/griffith-rigveda"
+    }
+   ],
+   "aligned": [
+    {
+     "versions": [
+      "sanskrit",
+      "sanskrit-accents",
+      "sanskrit-latin-letters",
+      "english-griffith"
+     ],
+     "why": "All four count this hymn in the same seven verses. They are matched by verse, never word by word.",
+     "source": "source/rigveda-vedaweb"
+    }
+   ],
+   "notes": [
+    "Griffith translated in the nineteenth century. His words are one reading, and an old one.",
+    "The pages of Wikisource were not compared with a printed book."
+   ]
+  }
+ ]
+}

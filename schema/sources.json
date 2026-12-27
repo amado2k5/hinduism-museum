@@ -1,0 +1,67 @@
+{
+ "about": "The sources of the first small piece.",
+ "sources": [
+  {
+   "id": "source/hinduism-museum",
+   "kind": "reference",
+   "label": "Crossings",
+   "desc": "The choices of this museum itself",
+   "lic": "cc0",
+   "url": "https://hinduism.islam.museum/",
+   "publisher": "Crossings"
+  },
+  {
+   "id": "source/wikidata",
+   "kind": "database",
+   "label": "Wikidata",
+   "desc": "The free knowledge base. Anyone can edit it; the museum takes names from it and no more",
+   "lic": "cc0",
+   "url": "https://www.wikidata.org/",
+   "publisher": "Wikimedia Foundation"
+  },
+  {
+   "id": "source/pleiades",
+   "kind": "gazetteer",
+   "label": "Pleiades",
+   "desc": "A gazetteer of ancient places",
+   "lic": "cc-by",
+   "url": "https://pleiades.stoa.org/downloads",
+   "publisher": "Pleiades"
+  },
+  {
+   "id": "source/cleveland-open-access",
+   "kind": "museum-collection",
+   "label": "The Cleveland Museum of Art, Open Access data",
+   "lic": "cc0",
+   "url": "https://clevelandart.org/open-access",
+   "publisher": "The Cleveland Museum of Art"
+  },
+  {
+   "id": "source/rigveda-sanskrit-wikisource",
+   "kind": "scripture",
+   "label": "Rigveda 10.129, Sanskrit Wikisource",
+   "lic": "cc-by-sa",
+   "url": "https://sa.wikisource.org/w/index.php?oldid=402226",
+   "publisher": "Wikisource",
+   "inside": [
+    "tradition/hinduism"
+   ]
+  },
+  {
+   "id": "source/rigveda-vedaweb",
+   "kind": "scripture",
+   "label": "Rigveda, annotated text of the University of Zurich, in VedaWeb",
+   "lic": "cc-by",
+   "url": "https://github.com/VedaWebProject/vedaweb-data/tree/d3eb8af7324338161520d2d35eae8f7e985a19a5/rigveda/TEI",
+   "publisher": "VedaWeb"
+  },
+  {
+   "id": "source/griffith-rigveda",
+   "kind": "scripture",
+   "label": "The Hymns of the Rigveda, translated by Ralph T. H. Griffith",
+   "lic": "pd",
+   "url": "https://en.wikisource.org/w/index.php?oldid=14396955",
+   "publisher": "Wikisource"
+  }
+ ]
+}

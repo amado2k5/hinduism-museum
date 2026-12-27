@@ -1,0 +1,56 @@
+{
+ "country": {
+  "slug": "hinduism",
+  "name": "Hinduism",
+  "wikidata": "Q9089"
+ },
+ "engine": {
+  "ref": "e220443afaac31f5a539d1da43826cf0fe82b90b",
+  "sha": "e220443afaac31f5a539d1da43826cf0fe82b90b"
+ },
+ "lang": "en",
+ "title": "Crossings",
+ "short_title": "Hinduism",
+ "tagline": "A museum of Hinduism: its texts, its traditions, its places.",
+ "themes": {
+  "dark": "Night",
+  "light": "Day"
+ },
+ "scripts": [
+  {
+   "id": "deva",
+   "lang": "sa"
+  },
+  {
+   "id": "taml",
+   "lang": "ta"
+  }
+ ],
+ "map": {
+  "frame": [
+   60,
+   5,
+   100,
+   35
+  ],
+  "known": {
+   "north_of": [
+    "place/ujjain",
+    "place/madurai"
+   ],
+   "east_of": [
+    "place/kanchipuram",
+    "place/ujjain"
+   ]
+  }
+ },
+ "floors": {
+  "connections": 1,
+  "same_point": 1,
+  "min_nodes": 5
+ },
+ "budgets": {
+  "scripts": 50000,
+  "fonts": 260000
+ }
+}

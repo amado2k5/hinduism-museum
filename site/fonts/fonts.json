@@ -1,0 +1,126 @@
+[
+ {
+  "family": "Castoro",
+  "weight": "400 700",
+  "style": "normal",
+  "subset": "latin",
+  "file": "text/castoro-var-latin-6d86dba73c.woff2",
+  "bytes": 27904,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00E1, U+00E9, U+00ED, U+00F2-00F3, U+00FA, U+0325, U+2013, U+201C-201D",
+  "scripts": [
+   "latn"
+  ],
+  "source": "bb709c3a7f177dcf",
+  "licence": "text/OFL-castoro.txt",
+  "copyright": "Copyright 2020 The Castoro Project Authors (https://github.com/TiroTypeworks/Castoro)"
+ },
+ {
+  "family": "Castoro",
+  "weight": "400 700",
+  "style": "normal",
+  "subset": "latin-ext",
+  "file": "text/castoro-var-latin-ext-13e272b5cc.woff2",
+  "bytes": 5732,
+  "range": "U+0101, U+012B, U+0155, U+015B, U+016B, U+0301, U+0325, U+1E25, U+1E37, U+1E43, U+1E45, U+1E63, U+1E6D",
+  "scripts": [
+   "latn"
+  ],
+  "source": "bb709c3a7f177dcf",
+  "licence": "text/OFL-castoro.txt",
+  "copyright": "Copyright 2020 The Castoro Project Authors (https://github.com/TiroTypeworks/Castoro)"
+ },
+ {
+  "family": "Castoro",
+  "weight": "400 700",
+  "style": "italic",
+  "subset": "latin",
+  "file": "text/castoro-var-italic-latin-44dc444bb1.woff2",
+  "bytes": 28544,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00E1, U+00E9, U+00ED, U+00F2-00F3, U+00FA, U+0325, U+2013, U+201C-201D",
+  "scripts": [
+   "latn"
+  ],
+  "source": "471cbb972caa4167",
+  "licence": "text/OFL-castoro.txt",
+  "copyright": "Copyright 2020 The Castoro Project Authors (https://github.com/TiroTypeworks/Castoro)"
+ },
+ {
+  "family": "Castoro",
+  "weight": "400 700",
+  "style": "italic",
+  "subset": "latin-ext",
+  "file": "text/castoro-var-italic-latin-ext-ab58aff595.woff2",
+  "bytes": 5948,
+  "range": "U+0101, U+012B, U+0155, U+015B, U+016B, U+0301, U+0325, U+1E25, U+1E37, U+1E43, U+1E45, U+1E63, U+1E6D",
+  "scripts": [
+   "latn"
+  ],
+  "source": "471cbb972caa4167",
+  "licence": "text/OFL-castoro.txt",
+  "copyright": "Copyright 2020 The Castoro Project Authors (https://github.com/TiroTypeworks/Castoro)"
+ },
+ {
+  "family": "Anek Latin",
+  "weight": "400 700",
+  "style": "normal",
+  "subset": "latin",
+  "file": "text/anek-latin-var-latin-6062af65fb.woff2",
+  "bytes": 26712,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00E1, U+00E9, U+00ED, U+00F2-00F3, U+00FA, U+2013, U+201C-201D",
+  "scripts": [
+   "latn"
+  ],
+  "source": "062169b26a1ef891",
+  "licence": "text/OFL-aneklatin.txt",
+  "copyright": "Copyright 2021 The Anek Project Authors (https://github.com/EkType/Anek)"
+ },
+ {
+  "family": "Anek Latin",
+  "weight": "400 700",
+  "style": "normal",
+  "subset": "latin-ext",
+  "file": "text/anek-latin-var-latin-ext-10f7baf3d7.woff2",
+  "bytes": 3668,
+  "range": "U+0101, U+012B, U+0155, U+015B, U+016B, U+0301, U+1E25, U+1E37, U+1E43, U+1E45, U+1E63, U+1E6D",
+  "scripts": [
+   "latn"
+  ],
+  "source": "062169b26a1ef891",
+  "licence": "text/OFL-aneklatin.txt",
+  "copyright": "Copyright 2021 The Anek Project Authors (https://github.com/EkType/Anek)"
+ },
+ {
+  "family": "Tiro Devanagari Sanskrit",
+  "weight": "400",
+  "style": "normal",
+  "subset": "deva",
+  "file": "text/tiro-devanagari-sanskrit-regular-deva-edf6fb297c.woff2",
+  "bytes": 109024,
+  "range": "U+0020, U+0902-0903, U+0905-0907, U+0915, U+0917, U+0919-091C, U+091F, U+0924-0928, U+092A, U+092C-0930, U+0932-0933, U+0935-0939, U+093D-0943, U+0947-0948, U+094B, U+094D, U+0951-0952, U+0964, U+0969, U+200C-200D",
+  "script": "deva",
+  "scripts": [
+   "arab",
+   "deva"
+  ],
+  "source": "de9cf4bd2bf8a592",
+  "licence": "text/OFL-tirodevanagarisanskrit.txt",
+  "copyright": "Copyright 2020 The Indigo Project Authors (https://github.com/TiroTypeworks/Indigo)"
+ },
+ {
+  "family": "Tiro Tamil",
+  "weight": "400",
+  "style": "normal",
+  "subset": "taml",
+  "file": "text/tiro-tamil-regular-taml-028d6739aa.woff2",
+  "bytes": 6640,
+  "range": "U+0020, U+0B95, U+0B99-0B9A, U+0BA4, U+0BA8, U+0BAA, U+0BAE, U+0BB2, U+0BB5, U+0BBE-0BBF, U+0BC8, U+0BCA, U+0BCD, U+200C-200D",
+  "script": "taml",
+  "scripts": [
+   "arab",
+   "taml"
+  ],
+  "source": "9b3bbf0f4e1b4593",
+  "licence": "text/OFL-tirotamil.txt",
+  "copyright": "Copyright 2020 The Indigo Project Authors (https://github.com/TiroTypeworks/Indigo)"
+ }
+]

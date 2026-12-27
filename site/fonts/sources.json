@@ -1,0 +1,87 @@
+{
+ "about": "The typefaces of the museum, from Google Fonts, each under the SIL Open Font License.",
+ "faces": [
+  {
+   "family": "Castoro",
+   "file": "Castoro[wght].ttf",
+   "weight": "400 700",
+   "style": "normal",
+   "axes": {
+    "wght": [
+     400,
+     700
+    ]
+   },
+   "regular": {
+    "wght": 400
+   },
+   "fallback": [
+    "Georgia",
+    "/System/Library/Fonts/Supplemental/Georgia.ttf"
+   ],
+   "licence": "OFL-castoro.txt"
+  },
+  {
+   "family": "Castoro",
+   "file": "Castoro-Italic[wght].ttf",
+   "weight": "400 700",
+   "style": "italic",
+   "axes": {
+    "wght": [
+     400,
+     700
+    ]
+   },
+   "regular": {
+    "wght": 400
+   },
+   "fallback": [
+    "Georgia",
+    "/System/Library/Fonts/Supplemental/Georgia.ttf"
+   ],
+   "licence": "OFL-castoro.txt"
+  },
+  {
+   "family": "Anek Latin",
+   "file": "AnekLatin[wdth,wght].ttf",
+   "weight": "400 700",
+   "style": "normal",
+   "axes": {
+    "wght": [
+     400,
+     700
+    ],
+    "wdth": 100
+   },
+   "regular": {
+    "wght": 400,
+    "wdth": 100
+   },
+   "fallback": [
+    "Arial",
+    "/System/Library/Fonts/Supplemental/Arial.ttf"
+   ],
+   "licence": "OFL-aneklatin.txt"
+  },
+  {
+   "family": "Tiro Devanagari Sanskrit",
+   "file": "TiroDevanagariSanskrit-Regular.ttf",
+   "weight": "400",
+   "style": "normal",
+   "subsets": [
+    "deva"
+   ],
+   "licence": "OFL-tirodevanagarisanskrit.txt"
+  },
+  {
+   "family": "Tiro Tamil",
+   "file": "TiroTamil-Regular.ttf",
+   "weight": "400",
+   "style": "normal",
+   "subsets": [
+    "taml"
+   ],
+   "licence": "OFL-tirotamil.txt"
+  }
+ ]
+}
