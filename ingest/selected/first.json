@@ -123,8 +123,34 @@
      "id": "source/pleiades",
      "loc": "50138",
      "url": "https://pleiades.stoa.org/places/50138"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 9504 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "1269750",
+     "url": "https://www.geonames.org/1269750"
     }
-   ]
+   ],
+   "tie": "One of the well-known temples of Shiva in the Tamil country stands here.",
+   "rel": [
+    [
+     "located_in",
+     "place/india",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   }
   },
   {
    "id": "place/kanchipuram",
@@ -140,8 +166,34 @@
      "id": "source/pleiades",
      "loc": "839190400",
      "url": "https://pleiades.stoa.org/places/839190400"
+    },
+    {
+     "id": "source/russell-tribes-castes-3",
+     "loc": "line 14922 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/41424"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "1269750",
+     "url": "https://www.geonames.org/1269750"
     }
-   ]
+   ],
+   "tie": "Dancers served the temple here, as R. V. Russell writes in 1916.",
+   "rel": [
+    [
+     "located_in",
+     "place/india",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   }
   },
   {
    "id": "place/ujjain",
@@ -157,8 +209,34 @@
      "id": "source/pleiades",
      "loc": "59972",
      "url": "https://pleiades.stoa.org/places/59972"
+    },
+    {
+     "id": "source/russell-tribes-castes-2",
+     "loc": "line 4035 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/22010"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "1269750",
+     "url": "https://www.geonames.org/1269750"
     }
-   ]
+   ],
+   "tie": "Ascetic orders meet here to bathe in the river, in turn with three other cities.",
+   "rel": [
+    [
+     "located_in",
+     "place/india",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   }
   },
   {
    "id": "object/prasnapradipa-page-cleveland-1933-503",

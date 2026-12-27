@@ -1,0 +1,2988 @@
+{
+ "v": 1,
+ "about": "The places of the museum. A program writes the points from GeoNames (tools/ingest/place-points.py); each tie rests on the source that the record names.",
+ "by": "The session religions-build, an AI. No person has checked it.",
+ "model": "claude-opus-5-6",
+ "records": [
+  {
+   "id": "place/india",
+   "unfiled": "A country that the places of the museum name; its number is in GeoNames.",
+   "kind": "country",
+   "label": "India",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "1269750",
+     "url": "https://www.geonames.org/1269750"
+    }
+   ]
+  },
+  {
+   "id": "place/nepal",
+   "unfiled": "A country that the places of the museum name; its number is in GeoNames.",
+   "kind": "country",
+   "label": "Nepal",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "1282988",
+     "url": "https://www.geonames.org/1282988"
+    }
+   ]
+  },
+  {
+   "id": "place/sri-lanka",
+   "unfiled": "A country that the places of the museum name; its number is in GeoNames.",
+   "kind": "country",
+   "label": "Sri Lanka",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "1227603",
+     "url": "https://www.geonames.org/1227603"
+    }
+   ]
+  },
+  {
+   "id": "place/indonesia",
+   "unfiled": "A country that the places of the museum name; its number is in GeoNames.",
+   "kind": "country",
+   "label": "Indonesia",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "1643084",
+     "url": "https://www.geonames.org/1643084"
+    }
+   ]
+  },
+  {
+   "id": "place/cambodia",
+   "unfiled": "A country that the places of the museum name; its number is in GeoNames.",
+   "kind": "country",
+   "label": "Cambodia",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "1831722",
+     "url": "https://www.geonames.org/1831722"
+    }
+   ]
+  },
+  {
+   "id": "place/vietnam",
+   "unfiled": "A country that the places of the museum name; its number is in GeoNames.",
+   "kind": "country",
+   "label": "Vietnam",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "1562822",
+     "url": "https://www.geonames.org/1562822"
+    }
+   ]
+  },
+  {
+   "id": "place/thailand",
+   "unfiled": "A country that the places of the museum name; its number is in GeoNames.",
+   "kind": "country",
+   "label": "Thailand",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "1605651",
+     "url": "https://www.geonames.org/1605651"
+    }
+   ]
+  },
+  {
+   "id": "place/pakistan",
+   "unfiled": "A country that the places of the museum name; its number is in GeoNames.",
+   "kind": "country",
+   "label": "Pakistan",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "1168579",
+     "url": "https://www.geonames.org/1168579"
+    }
+   ]
+  },
+  {
+   "id": "place/bangladesh",
+   "unfiled": "A country that the places of the museum name; its number is in GeoNames.",
+   "kind": "country",
+   "label": "Bangladesh",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "1210997",
+     "url": "https://www.geonames.org/1210997"
+    }
+   ]
+  },
+  {
+   "id": "place/trinidad-and-tobago",
+   "unfiled": "A country that the places of the museum name; its number is in GeoNames.",
+   "kind": "country",
+   "label": "Trinidad and Tobago",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "3573591",
+     "url": "https://www.geonames.org/3573591"
+    }
+   ]
+  },
+  {
+   "id": "place/mauritius",
+   "unfiled": "A country that the places of the museum name; its number is in GeoNames.",
+   "kind": "country",
+   "label": "Mauritius",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "934292",
+     "url": "https://www.geonames.org/934292"
+    }
+   ]
+  },
+  {
+   "id": "place/south-africa",
+   "unfiled": "A country that the places of the museum name; its number is in GeoNames.",
+   "kind": "country",
+   "label": "South Africa",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "953987",
+     "url": "https://www.geonames.org/953987"
+    }
+   ]
+  },
+  {
+   "id": "place/fiji",
+   "kind": "country",
+   "label": "Fiji",
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “Fiji’s indentured labourers: An introduction to the Fiji Girmitiyas”, 2026",
+     "url": "https://doaj.org/article/2f78bb575d7746d1a98238b08688a1c2"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "2205218",
+     "url": "https://www.geonames.org/2205218"
+    }
+   ],
+   "tie": "Labourers from India worked on the plantations here from 1879 to 1916.",
+   "file": "articles/doaj/indentured-labour-indian.jsonl",
+   "x": {
+    "s": {
+     "tie": 0
+    }
+   }
+  },
+  {
+   "id": "place/united-states",
+   "unfiled": "A country that the places of the museum name; its number is in GeoNames.",
+   "kind": "country",
+   "label": "United States",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "6252001",
+     "url": "https://www.geonames.org/6252001"
+    }
+   ]
+  },
+  {
+   "id": "place/italy",
+   "unfiled": "A country that the places of the museum name; its number is in GeoNames.",
+   "kind": "country",
+   "label": "Italy",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "3175395",
+     "url": "https://www.geonames.org/3175395"
+    }
+   ]
+  },
+  {
+   "id": "place/canada",
+   "unfiled": "A country that the places of the museum name; its number is in GeoNames.",
+   "kind": "country",
+   "label": "Canada",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "6251999",
+     "url": "https://www.geonames.org/6251999"
+    }
+   ]
+  },
+  {
+   "id": "place/chidambaram",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "city",
+   "label": "Chidambaram",
+   "names": [
+    {
+     "t": "சிதம்பரம்",
+     "lang": "ta",
+     "s": 1
+    }
+   ],
+   "tie": "The temple of the dancing Shiva stands here, in what Charles Eliot calls the Golden Hall.",
+   "rel": [
+    [
+     "located_in",
+     "place/india",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 7725 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "1274256",
+     "url": "https://www.geonames.org/1274256"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    11.39933,
+    79.69144
+   ]
+  },
+  {
+   "id": "place/srirangam",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "town",
+   "label": "Srirangam",
+   "names": [
+    {
+     "t": "ஸ்ரீரங்கம்",
+     "lang": "ta",
+     "s": 1
+    }
+   ],
+   "tie": "A large temple of Vishnu stands here.",
+   "rel": [
+    [
+     "located_in",
+     "place/india",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/thurston-castes-4",
+     "loc": "line 12443 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/42994"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "1255624",
+     "url": "https://www.geonames.org/1255624"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    10.85733,
+    78.69713
+   ]
+  },
+  {
+   "id": "place/thanjavur",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "city",
+   "label": "Thanjavur",
+   "names": [
+    {
+     "t": "தஞ்சாவூர்",
+     "lang": "ta",
+     "s": 1
+    }
+   ],
+   "tie": "The Chola king Rajaraja had a temple here; its inscriptions of 1004 count 400 temple women.",
+   "rel": [
+    [
+     "located_in",
+     "place/india",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/russell-tribes-castes-3",
+     "loc": "line 14917 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/41424"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "1254649",
+     "url": "https://www.geonames.org/1254649"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    10.78523,
+    79.13909
+   ]
+  },
+  {
+   "id": "place/rameswaram",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "town",
+   "label": "Rameswaram",
+   "names": [
+    {
+     "t": "இராமேஸ்வரம்",
+     "lang": "ta",
+     "s": 1
+    }
+   ],
+   "tie": "The temple here is dedicated to a linga that, as it is told, Rama set up.",
+   "rel": [
+    [
+     "located_in",
+     "place/india",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 6313 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "1258698",
+     "url": "https://www.geonames.org/1258698"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    9.2885,
+    79.31271
+   ]
+  },
+  {
+   "id": "place/tiruvannamalai",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "city",
+   "label": "Tiruvannamalai",
+   "names": [
+    {
+     "t": "திருவண்ணாமலை",
+     "lang": "ta",
+     "s": 1
+    }
+   ],
+   "tie": "One of the well-known temples of Shiva in the Tamil country stands here.",
+   "rel": [
+    [
+     "located_in",
+     "place/india",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/thurston-castes-5",
+     "loc": "line 7314 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/42995"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "1254327",
+     "url": "https://www.geonames.org/1254327"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    12.22662,
+    79.07461
+   ]
+  },
+  {
+   "id": "place/sirkazhi",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "town",
+   "label": "Sirkazhi",
+   "names": [
+    {
+     "t": "சீர்காழி",
+     "lang": "ta",
+     "s": 1
+    }
+   ],
+   "tie": "Followers of Shiva tell that the child poet Sambandar first sang here.",
+   "rel": [
+    [
+     "located_in",
+     "place/india",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/thurston-castes-2",
+     "loc": "line 13015 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/42992"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "1256075",
+     "url": "https://www.geonames.org/1256075"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    11.23725,
+    79.73585
+   ]
+  },
+  {
+   "id": "place/palani",
+   "file": "articles/doaj/hindu-pilgrimage.jsonl",
+   "kind": "city",
+   "label": "Palani",
+   "names": [
+    {
+     "t": "பழனி",
+     "lang": "ta",
+     "s": 1
+    }
+   ],
+   "tie": "A main pilgrimage of the Tamil country leads here, to Murugan.",
+   "rel": [
+    [
+     "located_in",
+     "place/india",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “Pour une géographie sociale des faits religieux”, 2013",
+     "url": "https://doaj.org/article/69c36da65f49405bb7ab3ade46cd0c6d"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "1260671",
+     "url": "https://www.geonames.org/1260671"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    10.45034,
+    77.5209
+   ]
+  },
+  {
+   "id": "place/guruvayur",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "town",
+   "label": "Guruvayur",
+   "tie": "Families bring vows and offerings to the temple here.",
+   "rel": [
+    [
+     "located_in",
+     "place/india",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/thurston-omens",
+     "loc": "line 4543 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/35690"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "1270603",
+     "url": "https://www.geonames.org/1270603"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    10.5943,
+    76.0411
+   ]
+  },
+  {
+   "id": "place/thiruvananthapuram",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "city",
+   "label": "Thiruvananthapuram",
+   "tie": "The temple of Padmanabha stands here.",
+   "rel": [
+    [
+     "located_in",
+     "place/india",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/thurston-castes-4",
+     "loc": "line 2201 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/42994"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "1254163",
+     "url": "https://www.geonames.org/1254163"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    8.4855,
+    76.94924
+   ]
+  },
+  {
+   "id": "place/kaladi",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "town",
+   "label": "Kaladi",
+   "tie": "Tradition names this town as the birthplace of the teacher Shankara.",
+   "rel": [
+    [
+     "located_in",
+     "place/india",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 9001 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "1268512",
+     "url": "https://www.geonames.org/1268512"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    10.17316,
+    76.44277
+   ]
+  },
+  {
+   "id": "place/sabarimala",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "site",
+   "label": "Sabarimala",
+   "tie": "Pilgrims come to the hill temple here.",
+   "rel": [
+    [
+     "located_in",
+     "place/india",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/thurston-castes-7",
+     "loc": "line 6333 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/42997"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "11680197",
+     "url": "https://www.geonames.org/11680197"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    9.43562,
+    77.08097
+   ]
+  },
+  {
+   "id": "place/sringeri",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "town",
+   "label": "Sringeri",
+   "tie": "One of the four monasteries that tradition gives to Shankara is here.",
+   "rel": [
+    [
+     "located_in",
+     "place/india",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 9024 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "1255633",
+     "url": "https://www.geonames.org/1255633"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    13.41698,
+    75.25271
+   ]
+  },
+  {
+   "id": "place/udupi",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "city",
+   "label": "Udupi",
+   "tie": "The followers of Madhva have eight monasteries and a temple of Krishna here.",
+   "rel": [
+    [
+     "located_in",
+     "place/india",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 10317 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "1253952",
+     "url": "https://www.geonames.org/1253952"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    13.33467,
+    74.74617
+   ]
+  },
+  {
+   "id": "place/tirupati",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "city",
+   "label": "Tirupati",
+   "tie": "Many families make their vows to Venkateshvara, the god of the temple here.",
+   "rel": [
+    [
+     "located_in",
+     "place/india",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/thurston-omens",
+     "loc": "line 3845 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/35690"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "1254360",
+     "url": "https://www.geonames.org/1254360"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    13.63551,
+    79.41989
+   ]
+  },
+  {
+   "id": "place/srisailam",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "site",
+   "label": "Srisailam",
+   "tie": "One of the five Lingayat centres is here, as Edgar Thurston lists them in 1909.",
+   "rel": [
+    [
+     "located_in",
+     "place/india",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/thurston-castes-4",
+     "loc": "line 7676 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/42994"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "12684311",
+     "url": "https://www.geonames.org/12684311"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    16.01099,
+    78.8305
+   ]
+  },
+  {
+   "id": "place/hampi",
+   "file": "articles/doaj/hindu-temple-united-states.jsonl",
+   "kind": "village",
+   "label": "Hampi",
+   "tie": "The Vijaya Vittala temple of the 15th century stands here.",
+   "rel": [
+    [
+     "located_in",
+     "place/india",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “Acoustic analysis of two Hindu temples in Southern India”, 2025",
+     "url": "https://doaj.org/article/38f5ecc2e9104380ac34f8dd830a0536"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "1270448",
+     "url": "https://www.geonames.org/1270448"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    15.3352,
+    76.4603
+   ]
+  },
+  {
+   "id": "place/pandharpur",
+   "unfiled": "The article is read and cited, not copied: its line in the harvest names no version of the licence.",
+   "kind": "city",
+   "label": "Pandharpur",
+   "tie": "Pilgrims walk here from across Maharashtra to the temple of Vitthal.",
+   "rel": [
+    [
+     "located_in",
+     "place/india",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/article-tukaram",
+     "loc": "PDF p. 1",
+     "url": "https://doi.org/10.3390/rel10020110"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "1260546",
+     "url": "https://www.geonames.org/1260546"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    17.67924,
+    75.33098
+   ]
+  },
+  {
+   "id": "place/dehu",
+   "unfiled": "The article is read and cited, not copied: its line in the harvest names no version of the licence.",
+   "kind": "village",
+   "label": "Dehu",
+   "tie": "The poet Tukaram had his home in this village.",
+   "rel": [
+    [
+     "located_in",
+     "place/india",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/article-tukaram",
+     "loc": "PDF p. 6",
+     "url": "https://doi.org/10.3390/rel10020110"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "1273304",
+     "url": "https://www.geonames.org/1273304"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    18.71851,
+    73.76635
+   ]
+  },
+  {
+   "id": "place/alandi",
+   "unfiled": "The article is read and cited, not copied: its line in the harvest names no version of the licence.",
+   "kind": "town",
+   "label": "Alandi",
+   "tie": "A temple of the poet Jnaneshvar stands here, in his home village.",
+   "rel": [
+    [
+     "located_in",
+     "place/india",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/article-tukaram",
+     "loc": "PDF p. 2",
+     "url": "https://doi.org/10.3390/rel10020110"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "1279066",
+     "url": "https://www.geonames.org/1279066"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    18.67756,
+    73.89868
+   ]
+  },
+  {
+   "id": "place/nashik",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "city",
+   "label": "Nashik",
+   "tie": "Pilgrims come here to bathe in the river Godavari.",
+   "rel": [
+    [
+     "located_in",
+     "place/india",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/folk-lore-notes-gujarat",
+     "loc": "line 2654 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/56144"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "1261731",
+     "url": "https://www.geonames.org/1261731"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    19.99727,
+    73.79096
+   ]
+  },
+  {
+   "id": "place/dwarka",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "town",
+   "label": "Dwarka",
+   "tie": "Krishna is told to have built his city Dvaraka on this coast.",
+   "rel": [
+    [
+     "located_in",
+     "place/india",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 6438 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "1272140",
+     "url": "https://www.geonames.org/1272140"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    22.23944,
+    68.96778
+   ]
+  },
+  {
+   "id": "place/somnath",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "site",
+   "label": "Somnath",
+   "tie": "Mahmud of Ghazni sacked this temple town in one of his raids between 997 and 1030.",
+   "rel": [
+    [
+     "located_in",
+     "place/india",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-1",
+     "loc": "line 4441 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/15255"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "1255818",
+     "url": "https://www.geonames.org/1255818"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    20.88808,
+    70.40129
+   ]
+  },
+  {
+   "id": "place/nathdwara",
+   "unfiled": "The article is read and cited, not copied: its line in the harvest names no version of the licence.",
+   "kind": "town",
+   "label": "Nathdwara",
+   "tie": "The image of Shri Nathji has had its temple here since 1671.",
+   "rel": [
+    [
+     "located_in",
+     "place/india",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/article-cowdung",
+     "loc": "PDF p. 14",
+     "url": "https://doi.org/10.3390/rel10020071"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "1261711",
+     "url": "https://www.geonames.org/1261711"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    24.93805,
+    73.82392
+   ]
+  },
+  {
+   "id": "place/pushkar",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "town",
+   "label": "Pushkar",
+   "tie": "Pilgrims visit the lake here, and a temple of Brahma stands beside it.",
+   "rel": [
+    [
+     "located_in",
+     "place/india",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/crooke-popular-religion-1",
+     "loc": "line 1946 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/43681"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "1259148",
+     "url": "https://www.geonames.org/1259148"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    26.49022,
+    74.55211
+   ]
+  },
+  {
+   "id": "place/badrinath",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "site",
+   "label": "Badrinath",
+   "tie": "Brahmans from Kerala serve the temple here, which Shankara is said to have founded.",
+   "rel": [
+    [
+     "located_in",
+     "place/india",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 9702 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "1277960",
+     "url": "https://www.geonames.org/1277960"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    30.7333,
+    79.2833
+   ]
+  },
+  {
+   "id": "place/kedarnath",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "village",
+   "label": "Kedarnath",
+   "tie": "One of the five Lingayat centres is here, as Charles Eliot lists them in 1921.",
+   "rel": [
+    [
+     "located_in",
+     "place/india",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 9908 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "1267345",
+     "url": "https://www.geonames.org/1267345"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    30.72016,
+    79.06831
+   ]
+  },
+  {
+   "id": "place/haridwar",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "city",
+   "label": "Haridwar",
+   "tie": "Ascetic orders meet here to bathe in the Ganges, in turn with three other cities.",
+   "rel": [
+    [
+     "located_in",
+     "place/india",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/russell-tribes-castes-2",
+     "loc": "line 4035 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/22010"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "1270351",
+     "url": "https://www.geonames.org/1270351"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    29.94791,
+    78.16025
+   ]
+  },
+  {
+   "id": "place/kurukshetra",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "city",
+   "label": "Kurukshetra",
+   "tie": "The war of the Mahabharata is told of this plain.",
+   "rel": [
+    [
+     "located_in",
+     "place/india",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/folk-lore-notes-gujarat",
+     "loc": "line 2274 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/56144"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "8986322",
+     "url": "https://www.geonames.org/8986322"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    29.9657,
+    76.837
+   ]
+  },
+  {
+   "id": "place/jwalamukhi",
+   "unfiled": "The article is read and cited, not copied: its line in the harvest names no version of the licence.",
+   "kind": "town",
+   "label": "Jwalamukhi",
+   "tie": "Ascetics of the Nath order come here in spring and autumn, to the goddess Jvalamukhi.",
+   "rel": [
+    [
+     "located_in",
+     "place/india",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/article-jvalamukhi",
+     "loc": "PDF p. 9",
+     "url": "https://doi.org/10.3390/rel16081002"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "1269119",
+     "url": "https://www.geonames.org/1269119"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    31.87456,
+    76.32013
+   ]
+  },
+  {
+   "id": "place/varanasi",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "city",
+   "label": "Varanasi",
+   "names": [
+    {
+     "t": "வாரணாசி",
+     "lang": "ta",
+     "s": 1
+    }
+   ],
+   "tie": "Charles Eliot counts it among the best-known shrines of Shiva.",
+   "rel": [
+    [
+     "located_in",
+     "place/india",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-1",
+     "loc": "line 1522 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/15255"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "1253405",
+     "url": "https://www.geonames.org/1253405"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    25.31668,
+    83.01041
+   ]
+  },
+  {
+   "id": "place/ayodhya",
+   "unfiled": "The article is read and cited, not copied: its line in the harvest names no version of the licence.",
+   "kind": "city",
+   "label": "Ayodhya",
+   "tie": "Most of the visitors of this city are pilgrims.",
+   "rel": [
+    [
+     "located_in",
+     "place/india",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/article-ayodhya-image",
+     "loc": "PDF p. 1",
+     "url": "https://doi.org/10.20896/saci.v5i3.305"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "1278094",
+     "url": "https://www.geonames.org/1278094"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    26.79909,
+    82.2047
+   ]
+  },
+  {
+   "id": "place/mathura",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "city",
+   "label": "Mathura",
+   "tie": "The early life of Krishna is told of this city.",
+   "rel": [
+    [
+     "located_in",
+     "place/india",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 6437 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "1263364",
+     "url": "https://www.geonames.org/1263364"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    27.5035,
+    77.67215
+   ]
+  },
+  {
+   "id": "place/vrindavan",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "town",
+   "label": "Vrindavan",
+   "tie": "The followers of Chaitanya sought out the old places of Krishna here.",
+   "rel": [
+    [
+     "located_in",
+     "place/india",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 10998 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "1253079",
+     "url": "https://www.geonames.org/1253079"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    27.58105,
+    77.69662
+   ]
+  },
+  {
+   "id": "place/prayagraj",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "city",
+   "label": "Prayagraj",
+   "tie": "Pilgrims bathe where the Ganges and the Yamuna meet.",
+   "rel": [
+    [
+     "located_in",
+     "place/india",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/crooke-popular-religion-1",
+     "loc": "line 1447 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/43681"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "1278994",
+     "url": "https://www.geonames.org/1278994"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    25.44478,
+    81.84322
+   ]
+  },
+  {
+   "id": "place/gaya",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "city",
+   "label": "Gaya",
+   "tie": "Pilgrims visit the hill Dharma Shila here.",
+   "rel": [
+    [
+     "located_in",
+     "place/india",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/crooke-popular-religion-1",
+     "loc": "line 2285 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/43681"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "1271439",
+     "url": "https://www.geonames.org/1271439"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    24.79686,
+    85.00385
+   ]
+  },
+  {
+   "id": "place/puri",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "city",
+   "label": "Puri",
+   "tie": "The temple of Jagannath stands here, built under Anantavarman Chodaganga.",
+   "rel": [
+    [
+     "located_in",
+     "place/india",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-1",
+     "loc": "line 4503 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/15255"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "1259184",
+     "url": "https://www.geonames.org/1259184"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    19.79825,
+    85.82494
+   ]
+  },
+  {
+   "id": "place/bhubaneswar",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "city",
+   "label": "Bhubaneswar",
+   "tie": "Its temples of the 10th and 11th centuries belong to Shiva.",
+   "rel": [
+    [
+     "located_in",
+     "place/india",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 4981 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "1275817",
+     "url": "https://www.geonames.org/1275817"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    20.27241,
+    85.83385
+   ]
+  },
+  {
+   "id": "place/konark",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "town",
+   "label": "Konark",
+   "tie": "The temple of the Sun stands here.",
+   "rel": [
+    [
+     "located_in",
+     "place/india",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 4984 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "1266220",
+     "url": "https://www.geonames.org/1266220"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    19.89021,
+    86.09761
+   ]
+  },
+  {
+   "id": "place/guwahati",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "city",
+   "label": "Guwahati",
+   "tie": "The temple of the goddess Kamakhya stands on a hill near this city.",
+   "rel": [
+    [
+     "located_in",
+     "place/india",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 12387 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "1271476",
+     "url": "https://www.geonames.org/1271476"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    26.1844,
+    91.7458
+   ]
+  },
+  {
+   "id": "place/barpeta",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "city",
+   "label": "Barpeta",
+   "tie": "The followers of Shankaradeva have their chief centre here, as Charles Eliot writes in 1921.",
+   "rel": [
+    [
+     "located_in",
+     "place/india",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 11163 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "1276867",
+     "url": "https://www.geonames.org/1276867"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    26.32293,
+    91.00632
+   ]
+  },
+  {
+   "id": "place/majuli",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "island",
+   "label": "Majuli",
+   "tie": "Many sattras, the monasteries of the Assamese Vaishnavas, stand on this river island.",
+   "rel": [
+    [
+     "located_in",
+     "place/india",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 11176 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "1264230",
+     "url": "https://www.geonames.org/1264230"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    26.96667,
+    94.23333
+   ]
+  },
+  {
+   "id": "place/kolkata",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "city",
+   "label": "Kolkata",
+   "tie": "The Kali temple of Kalighat stands here.",
+   "rel": [
+    [
+     "located_in",
+     "place/india",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 12344 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "1275004",
+     "url": "https://www.geonames.org/1275004"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    22.56263,
+    88.36304
+   ]
+  },
+  {
+   "id": "place/nabadwip",
+   "unfiled": "The article is read and cited, not copied: its line in the harvest names no version of the licence.",
+   "kind": "city",
+   "label": "Nabadwip",
+   "tie": "Pilgrims come here for the life of Chaitanya, who was born in this area.",
+   "rel": [
+    [
+     "located_in",
+     "place/india",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/article-krishna-valley",
+     "loc": "PDF p. 16",
+     "url": "https://doi.org/10.3390/rel17040477"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "1261669",
+     "url": "https://www.geonames.org/1261669"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    23.4067,
+    88.36861
+   ]
+  },
+  {
+   "id": "place/khajuraho",
+   "file": "articles/doaj/hindu-pilgrimage.jsonl",
+   "kind": "town",
+   "label": "Khajuraho",
+   "tie": "A group of twenty-two temples stands here.",
+   "rel": [
+    [
+     "located_in",
+     "place/india",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “The Sacred and the Sensual”, 2018",
+     "url": "https://doaj.org/article/370a21a9edef4e8e911b6ec295a215bb"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "1267154",
+     "url": "https://www.geonames.org/1267154"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    24.84809,
+    79.93351
+   ]
+  },
+  {
+   "id": "place/omkareshwar",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "town",
+   "label": "Omkareshwar",
+   "tie": "A temple of Shiva stands on the island Mandhata in the river Narmada.",
+   "rel": [
+    [
+     "located_in",
+     "place/india",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/russell-tribes-castes-2",
+     "loc": "line 11534 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/22010"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "11071412",
+     "url": "https://www.geonames.org/11071412"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    22.24245,
+    76.15044
+   ]
+  },
+  {
+   "id": "place/amarkantak",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "town",
+   "label": "Amarkantak",
+   "tie": "People come here to bathe at the source of the river Narmada.",
+   "rel": [
+    [
+     "located_in",
+     "place/india",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/russell-tribes-castes-2",
+     "loc": "line 20693 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/22010"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "1278905",
+     "url": "https://www.geonames.org/1278905"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    22.67486,
+    81.75908
+   ]
+  },
+  {
+   "id": "place/kathmandu",
+   "file": "articles/doaj/pashupatinath.jsonl",
+   "kind": "city",
+   "label": "Kathmandu",
+   "tie": "The temple of Pashupatinath stands in this city.",
+   "rel": [
+    [
+     "located_in",
+     "place/nepal",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “Gastrointestinal Parasites of Free-Ranging Rhesus Macaques (Macaca mulatta) in Kathmandu: A One Health Perspective on Shared Environmental Risks”, 2026",
+     "url": "https://doaj.org/article/84bcb11b6c3c4deabc232536109e0860"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "1283240",
+     "url": "https://www.geonames.org/1283240"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    27.70169,
+    85.3206
+   ]
+  },
+  {
+   "id": "place/bhaktapur",
+   "file": "articles/doaj/newar-religion.jsonl",
+   "kind": "city",
+   "label": "Bhaktapur",
+   "tie": "It is one of the three old cities of the Newar people.",
+   "rel": [
+    [
+     "located_in",
+     "place/nepal",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “El impacto de la religión y la cultura en la conservación del paisaje y la planificación urbana en las ciudades de Nepal”, 2018",
+     "url": "https://doaj.org/article/990968f07e8d4c01aa9b13ed71d01bc6"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "1283617",
+     "url": "https://www.geonames.org/1283617"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    27.67298,
+    85.43005
+   ]
+  },
+  {
+   "id": "place/patan",
+   "file": "articles/doaj/newar-religion.jsonl",
+   "kind": "city",
+   "label": "Patan",
+   "tie": "It is one of the three old cities of the Newar people.",
+   "rel": [
+    [
+     "located_in",
+     "place/nepal",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “El impacto de la religión y la cultura en la conservación del paisaje y la planificación urbana en las ciudades de Nepal”, 2018",
+     "url": "https://doaj.org/article/990968f07e8d4c01aa9b13ed71d01bc6"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "1282931",
+     "url": "https://www.geonames.org/1282931"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    27.67658,
+    85.31417
+   ]
+  },
+  {
+   "id": "place/jaffna",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "city",
+   "label": "Jaffna",
+   "names": [
+    {
+     "t": "யாழ்ப்பாணம்",
+     "lang": "ta",
+     "s": 1
+    }
+   ],
+   "tie": "It has long been a Tamil town.",
+   "rel": [
+    [
+     "located_in",
+     "place/sri-lanka",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-3",
+     "loc": "line 1068 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16847"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "1242833",
+     "url": "https://www.geonames.org/1242833"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    9.66845,
+    80.00742
+   ]
+  },
+  {
+   "id": "place/nallur",
+   "file": "articles/doaj/hindu-temple-united-states.jsonl",
+   "kind": "town",
+   "label": "Nallur",
+   "tie": "The temple of Nallur keeps a yearly feast here.",
+   "rel": [
+    [
+     "located_in",
+     "place/sri-lanka",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “Cutaneous larva migrans among devotees of the Nallur temple in Jaffna, Sri Lanka”, 2012",
+     "url": "https://doaj.org/article/21e3cce003f6422487878e9088cbd4d2"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "1233838",
+     "url": "https://www.geonames.org/1233838"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    9.66667,
+    80.03333
+   ]
+  },
+  {
+   "id": "place/kataragama",
+   "file": "articles/doaj/kataragama.jsonl",
+   "kind": "town",
+   "label": "Kataragama",
+   "tie": "People of several religions walk here together on the pilgrimage called Pada Yatra.",
+   "rel": [
+    [
+     "located_in",
+     "place/sri-lanka",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “Collective ritual as a way of transcending ethno-religious divide: the case of Kataragama Pāda Yātrā in Sri Lanka”, 2017",
+     "url": "https://doaj.org/article/605751cd82c549d7b59cc7e8e78e81b4"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "1241076",
+     "url": "https://www.geonames.org/1241076"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    6.4134,
+    81.3346
+   ]
+  },
+  {
+   "id": "place/bali",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "island",
+   "label": "Bali",
+   "tie": "Charles Eliot calls the religion of this island a distinct and national faith.",
+   "rel": [
+    [
+     "located_in",
+     "place/indonesia",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-3",
+     "loc": "line 7727 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16847"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "1650534",
+     "url": "https://www.geonames.org/1650534"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    -8.33333,
+    115.0
+   ]
+  },
+  {
+   "id": "place/besakih",
+   "file": "articles/doaj/balinese-hinduism.jsonl",
+   "kind": "site",
+   "label": "Besakih",
+   "tie": "A main temple of the Balinese Hindus stands here.",
+   "rel": [
+    [
+     "located_in",
+     "place/indonesia",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “Space and Worshipping: Space Syntax Analyses of a Mosque, a Basilica, a Buddhist Temple, and a Hindu Temple”, 2026",
+     "url": "https://doaj.org/article/f6296db2635545378f1c53ee8e2ec8e7"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "12024171",
+     "url": "https://www.geonames.org/12024171"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    -8.37381,
+    115.45233
+   ]
+  },
+  {
+   "id": "place/denpasar",
+   "unfiled": "The article is read and cited, not copied: its line in the harvest names no version of the licence.",
+   "kind": "city",
+   "label": "Denpasar",
+   "tie": "A council of the Balinese Hindus was founded here in 1959.",
+   "rel": [
+    [
+     "located_in",
+     "place/indonesia",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/article-fortress-bali",
+     "loc": "PDF p. 4",
+     "url": "https://doi.org/10.24071/ijhs.v8i2.8164"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "1645528",
+     "url": "https://www.geonames.org/1645528"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    -8.65,
+    115.21667
+   ]
+  },
+  {
+   "id": "place/prambanan",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "site",
+   "label": "Prambanan",
+   "tie": "One of the chief groups of temples of central Java stands here.",
+   "rel": [
+    [
+     "located_in",
+     "place/indonesia",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-3",
+     "loc": "line 7092 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16847"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "1630680",
+     "url": "https://www.geonames.org/1630680"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    -7.75199,
+    110.49152
+   ]
+  },
+  {
+   "id": "place/dieng",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "site",
+   "label": "Dieng",
+   "tie": "Hindu temples stand on this high plain; inscriptions of 809 and 840 were found here.",
+   "rel": [
+    [
+     "located_in",
+     "place/indonesia",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-3",
+     "loc": "line 6747 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16847"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "1645424",
+     "url": "https://www.geonames.org/1645424"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    -7.21667,
+    109.9
+   ]
+  },
+  {
+   "id": "place/angkor",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "ancient-city",
+   "label": "Angkor",
+   "tie": "Khmer kings built their capital and its temples here.",
+   "rel": [
+    [
+     "located_in",
+     "place/cambodia",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-3",
+     "loc": "line 4680 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16847"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "12509194",
+     "url": "https://www.geonames.org/12509194"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    13.42335,
+    103.86867
+   ]
+  },
+  {
+   "id": "place/my-son",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "ancient-city",
+   "label": "My Son",
+   "tie": "The first temple here was built under a king of Champa, about 400.",
+   "rel": [
+    [
+     "located_in",
+     "place/vietnam",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-3",
+     "loc": "line 6096 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16847"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "6694226",
+     "url": "https://www.geonames.org/6694226"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    15.76296,
+    108.12402
+   ]
+  },
+  {
+   "id": "place/bangkok",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "city",
+   "label": "Bangkok",
+   "tie": "Brahmans of the royal court lead some of the yearly rites here, as Charles Eliot writes in 1921.",
+   "rel": [
+    [
+     "located_in",
+     "place/thailand",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-3",
+     "loc": "line 3979 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16847"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "1609350",
+     "url": "https://www.geonames.org/1609350"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    13.75398,
+    100.50144
+   ]
+  },
+  {
+   "id": "place/hinglaj",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "site",
+   "label": "Hinglaj",
+   "tie": "Pilgrims come here to the goddess Hinglaj.",
+   "rel": [
+    [
+     "located_in",
+     "place/pakistan",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/folk-lore-notes-gujarat",
+     "loc": "line 3110 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/56144"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "1176895",
+     "url": "https://www.geonames.org/1176895"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    25.51322,
+    65.51799
+   ]
+  },
+  {
+   "id": "place/multan",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "city",
+   "label": "Multan",
+   "tie": "A temple of the Sun stood here, which the Chinese pilgrim Hsüan Chuang describes.",
+   "rel": [
+    [
+     "located_in",
+     "place/pakistan",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-3",
+     "loc": "line 19601 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16847"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "1169825",
+     "url": "https://www.geonames.org/1169825"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    30.19679,
+    71.47824
+   ]
+  },
+  {
+   "id": "place/lahore",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "city",
+   "label": "Lahore",
+   "tie": "An old temple of Bhairon stood near this city, as William Crooke writes in 1896.",
+   "rel": [
+    [
+     "located_in",
+     "place/pakistan",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/crooke-popular-religion-1",
+     "loc": "line 3790 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/43681"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "1172451",
+     "url": "https://www.geonames.org/1172451"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    31.558,
+    74.35071
+   ]
+  },
+  {
+   "id": "place/trinidad",
+   "file": "articles/doaj/hindu-trinidad.jsonl",
+   "kind": "island",
+   "label": "Trinidad",
+   "tie": "Tassa drums play here for Hindu and for Muslim occasions.",
+   "rel": [
+    [
+     "located_in",
+     "place/trinidad-and-tobago",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “Sweet Tassa: Music of the Indian Caribbean Diaspora”, 2022",
+     "url": "https://doaj.org/article/0a8a7aff78ec40a599e51753c53d2c24"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "3573592",
+     "url": "https://www.geonames.org/3573592"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    10.46114,
+    -61.25702
+   ]
+  },
+  {
+   "id": "place/grand-bassin",
+   "file": "docs/leads-2026-12-27/reading-matters-2023-goettingen.pdf",
+   "kind": "site",
+   "label": "Grand Bassin",
+   "tie": "Hindus of Mauritius walk to this lake at Shivaratri; they also call it Ganga Talao.",
+   "rel": [
+    [
+     "located_in",
+     "place/mauritius",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/article-grand-bassin",
+     "loc": "PDF p. 97",
+     "url": "https://univerlag.uni-goettingen.de/bitstream/handle/3/isbn-978-3-86395-584-7/ReadingMatters_bookVers2.pdf"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "934487",
+     "url": "https://www.geonames.org/934487"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    -20.41556,
+    57.48528
+   ]
+  },
+  {
+   "id": "place/durban",
+   "file": "articles/doaj/hindu-south-africa.jsonl",
+   "kind": "city",
+   "label": "Durban",
+   "tie": "A Hindu community lives in this city.",
+   "rel": [
+    [
+     "located_in",
+     "place/south-africa",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “Globalisation and its effects on Religious Practices: A Case Study of the Hindu Community in Durban, South Africa”, 2022",
+     "url": "https://doaj.org/article/9e6fcecbb2cd432d86e16cabadd83d59"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "1007311",
+     "url": "https://www.geonames.org/1007311"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    -29.8579,
+    31.0292
+   ]
+  },
+  {
+   "id": "place/chicago",
+   "unfiled": "The article is read and cited, not copied: its line in the harvest names no version of the licence.",
+   "kind": "city",
+   "label": "Chicago",
+   "tie": "Vivekananda spoke here in 1893, at the World’s Parliament of Religions.",
+   "rel": [
+    [
+     "located_in",
+     "place/united-states",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/article-vivekananda",
+     "loc": "PDF p. 1",
+     "url": "https://doi.org/10.3390/rel14081041"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "4887398",
+     "url": "https://www.geonames.org/4887398"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    41.85003,
+    -87.65005
+   ]
+  },
+  {
+   "id": "place/new-york",
+   "unfiled": "The article is read and cited, not copied: its line in the harvest names no version of the licence.",
+   "kind": "city",
+   "label": "New York City",
+   "tie": "A. C. Bhaktivedanta Prabhupada founded the International Society for Krishna Consciousness here.",
+   "rel": [
+    [
+     "located_in",
+     "place/united-states",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/article-kirtan",
+     "loc": "PDF p. 5",
+     "url": "https://doi.org/10.3390/rel12080600"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "5128581",
+     "url": "https://www.geonames.org/5128581"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    40.71427,
+    -74.00597
+   ]
+  },
+  {
+   "id": "place/toronto",
+   "file": "articles/doaj/hindu-temple-united-states.jsonl",
+   "kind": "city",
+   "label": "Toronto",
+   "tie": "Tamil families from Sri Lanka keep their temples and rites here.",
+   "rel": [
+    [
+     "located_in",
+     "place/canada",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “Caste, Space, and Retail Religiosity in Tamil Toronto”, 2025",
+     "url": "https://doaj.org/article/09834abdfdcb47d8a016f2435cc13f29"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "6167865",
+     "url": "https://www.geonames.org/6167865"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    43.65333,
+    -79.38389
+   ]
+  },
+  {
+   "id": "place/vicenza",
+   "unfiled": "The article is read and cited, not copied: its line in the harvest names no version of the licence.",
+   "kind": "city",
+   "label": "Vicenza",
+   "tie": "A temple of the Ravidassias opened here in 2004.",
+   "rel": [
+    [
+     "located_in",
+     "place/italy",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/article-ravidassia-italy",
+     "loc": "PDF p. 7",
+     "url": "https://doi.org/10.3390/rel16070922"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "3164419",
+     "url": "https://www.geonames.org/3164419"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    45.54672,
+    11.5475
+   ]
+  },
+  {
+   "id": "place/palermo",
+   "file": "articles/doaj/hindu-festival.jsonl",
+   "kind": "city",
+   "label": "Palermo",
+   "tie": "People from Mauritius keep the feast of Ganesha here.",
+   "rel": [
+    [
+     "located_in",
+     "place/italy",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "abstract of ““Ganpati Bappa Morya!” Lo spazio del sacro migrante nella festa di Ganesh a Palermo”, 2022",
+     "url": "https://doaj.org/article/7fe4c80a5c144c928a9f8b18313cb330"
+    },
+    {
+     "id": "source/geonames",
+     "loc": "2523920",
+     "url": "https://www.geonames.org/2523920"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0,
+     "geo": 1
+    }
+   },
+   "geo": [
+    38.1166,
+    13.3636
+   ]
+  }
+ ]
+}
