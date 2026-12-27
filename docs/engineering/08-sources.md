@@ -4,7 +4,7 @@ Written on 27 December 2026 by the ground-work session. **AI agents did this. No
 repository: books, scans, sound and pictures stay on the harvest drive. The museum takes a file only when a line of a harvest manifest
 names it; the last line for a path wins.
 
-**The harvest is not finished.** The counts were read from the manifests on 27 December 2026 at 14:13 UTC: 693 files, 1.32 GB.
+**The harvest is not finished.** The counts were read from the manifests on 27 December 2026 at 18:13 UTC: 742 recorded files, 1.80 GB. The archive.org books and Commons pictures are still in their queues.
 
 ## What is saved
 
@@ -13,17 +13,17 @@ names it; the last line for a path wins.
 | Wikisource | texts in Sanskrit, Kannada, Telugu, Balinese, Gujarati, Hindi, Malayalam, Marathi, Odia, Assamese, Javanese and Punjabi | 12 packs, one for each language | CC BY-SA |
 | Git repositories | Digital Corpus of Sanskrit (CC BY 4.0), SARIT (CC BY-SA), VedaWeb (mixed: read the note of each source), three calendar programs | 6 datasets | each its own |
 | ERC DHARMA | inscriptions of South and Southeast Asia; shared by the four museums | in the shared folder | CC BY 4.0 |
-| Zenodo | inscriptions, the Rigveda, temples in 3D | 51 files so far, still running | CC BY 4.0 |
+| Zenodo | inscriptions, the Rigveda, temples in 3D | 70 files | CC BY 4.0 |
 | Articles | thin traditions first | 112 files | CC BY and CC BY-SA |
 | [DOAJ](https://doaj.org/) | records of open articles with abstracts | 8,012 | CC0 for the records; the article's own licence is read before use |
-| Open books | cow care, yoga, song and performance, Bengal, the Muluki Ain of 1854 and others | 10 so far, still running | CC BY and CC BY-SA |
+| Wikidata | people, places, temples, texts and festivals | 6,075 records in 13 packed parts | CC0 |
+| Open books | cow care, yoga, song and performance, Bengal, the Muluki Ain of 1854 and others | 14 so far; one final pass waits | CC BY and CC BY-SA |
 | B. R. Ambedkar, Writings and Speeches | volumes 1 to 10 and 12 to 17 | 19 files | public domain in India by the author's death in 1956; the editors' notes are not |
 | Courts and government of India | Sabarimala 2018, Ayodhya 2019, a Supreme Court judgment of 2022, a judgment of the Karnataka High Court, the national calendar, the Travancore proclamation of 1936 | 7 files | cite only |
 | Project Gutenberg | older books | 1 pack | public domain in the USA; check other countries |
 | The Met, Cleveland, National Gallery of Art | pictures of objects | 297 looked at, 292 to use | CC0 |
 
-**Chosen and waiting for their turn:** 362 books of the Internet Archive (14.0 GB), 173 lists of pictures on Wikimedia Commons, lists of
-temples, people, texts and festivals from Wikidata (running).
+**Chosen and in the queues:** 362 books of the Internet Archive (14.0 GB) and 173 lists of pictures on Wikimedia Commons. The Wikidata harvest is finished.
 
 ## How a file was chosen
 
@@ -52,16 +52,15 @@ temples, people, texts and festivals from Wikidata (running).
 
 | Missing or thin | What was tried |
 |---|---|
-| the Republic of India since 1950; Hindus today; the great temple age; Theosophists | no title in any list so far |
+| the Republic of India since 1950; Hindus today; the great temple age; Theosophists | exact title words gave zero; a wider search of the saved DOAJ metadata found article leads for all four, not yet licence-checked or downloaded |
 | Nimbarka, Ramanandis, Pashupatas, Satnamis, Janakpur, temples built by communities abroad, food | one or two titles each, in all lists |
 | Partition | two records of articles |
 | Maharashtra, Karnataka and Andhra, the Ganges plain: histories of the region | one or two titles each; Wikisource adds texts in Marathi, Kannada and Telugu |
-| articles on Tamil, Vedanta Desika and Nammalvar | the sites close them to programs |
-| Bengali and Tamil texts | the Wikisource pass is still running |
+| six Tamil articles on Zenodo | Zenodo itself deleted them; this was not a robots closure |
+| Bengali and Tamil texts | the second Wikisource pass added scan-page text; proofreading is still needed |
 
 A zero means "no title has the word". It does not mean that nothing exists.
 
 ## What was checked
 
-The files named in the manifests are there. The pictures were looked at on contact sheets. **Not done yet:** opening every file, comparing
-checksums, screening the books' text. Nobody has read the books.
+At 15:50 UTC the checker opened 741 files then recorded: every PDF, pack and picture that it could test was sound; the only bad lines were 12 empty DOAJ search-result files. The PDF total then was 23,631 pages. Files saved later still need the same check. The pictures were looked at on contact sheets. Nobody has read the books.
