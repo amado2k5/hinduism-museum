@@ -62,6 +62,199 @@
    "lic": "pd",
    "url": "https://en.wikisource.org/w/index.php?oldid=14396955",
    "publisher": "Wikisource"
+  },
+  {
+   "id": "source/eliot-hinduism-buddhism-1",
+   "kind": "book",
+   "label": "Charles Eliot, Hinduism and Buddhism, volume 1, 1921",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/15255",
+   "publisher": "Project Gutenberg"
+  },
+  {
+   "id": "source/eliot-hinduism-buddhism-2",
+   "kind": "book",
+   "label": "Charles Eliot, Hinduism and Buddhism, volume 2, 1921",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/16546",
+   "publisher": "Project Gutenberg"
+  },
+  {
+   "id": "source/eliot-hinduism-buddhism-3",
+   "kind": "book",
+   "label": "Charles Eliot, Hinduism and Buddhism, volume 3, 1921",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/16847",
+   "publisher": "Project Gutenberg"
+  },
+  {
+   "id": "source/doaj",
+   "kind": "database",
+   "label": "Directory of Open Access Journals, article records",
+   "lic": "cc0",
+   "url": "https://doaj.org/",
+   "publisher": "DOAJ"
+  },
+  {
+   "id": "source/geonames",
+   "kind": "gazetteer",
+   "label": "GeoNames",
+   "desc": "A gazetteer of the places of the world. The museum takes points from it",
+   "lic": "cc-by",
+   "url": "https://www.geonames.org/",
+   "publisher": "GeoNames"
+  },
+  {
+   "id": "source/thurston-castes-4",
+   "kind": "book",
+   "label": "Edgar Thurston, Castes and Tribes of Southern India, volume 4, 1909",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/42994",
+   "publisher": "Project Gutenberg"
+  },
+  {
+   "id": "source/thurston-castes-5",
+   "kind": "book",
+   "label": "Edgar Thurston, Castes and Tribes of Southern India, volume 5, 1909",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/42995",
+   "publisher": "Project Gutenberg"
+  },
+  {
+   "id": "source/thurston-castes-7",
+   "kind": "book",
+   "label": "Edgar Thurston, Castes and Tribes of Southern India, volume 7, 1909",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/42997",
+   "publisher": "Project Gutenberg"
+  },
+  {
+   "id": "source/thurston-omens",
+   "kind": "book",
+   "label": "Edgar Thurston, Omens and Superstitions of Southern India, 1912",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/35690",
+   "publisher": "Project Gutenberg"
+  },
+  {
+   "id": "source/crooke-popular-religion-1",
+   "kind": "book",
+   "label": "William Crooke, The Popular Religion and Folk-Lore of Northern India, volume 1, 1896",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/43681",
+   "publisher": "Project Gutenberg"
+  },
+  {
+   "id": "source/folk-lore-notes-gujarat",
+   "kind": "book",
+   "label": "Folk Lore Notes, volume 1, Gujarat, 1914",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/56144",
+   "publisher": "Project Gutenberg"
+  },
+  {
+   "id": "source/russell-tribes-castes-2",
+   "kind": "book",
+   "label": "R. V. Russell, The Tribes and Castes of the Central Provinces of India, volume 2, 1916",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/22010",
+   "publisher": "Project Gutenberg"
+  },
+  {
+   "id": "source/russell-tribes-castes-3",
+   "kind": "book",
+   "label": "R. V. Russell, The Tribes and Castes of the Central Provinces of India, volume 3, 1916",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/41424",
+   "publisher": "Project Gutenberg"
+  },
+  {
+   "id": "source/article-tukaram",
+   "kind": "article",
+   "label": "J. E. Llewellyn, Saints, Hagiographers, and Religious Experience: The Case of Tukaram and Mahipati, 2019",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.3390/rel10020110",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/article-cowdung",
+   "kind": "article",
+   "label": "Catrien Notermans, Prayers of Cowdung: Women Sculpturing Fertile Environments in Rural Rajasthan (India), 2019",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.3390/rel10020071",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/article-krishna-valley",
+   "kind": "article",
+   "label": "Deborah D. C. de Koning, Producing Krishna’s Abode in Times of Climate Change: ISKCON-Ecological Imagination in Krishna Valley (Hungary), 2026",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.3390/rel17040477",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/article-kirtan",
+   "kind": "article",
+   "label": "Sara Black Brown, From Meditation to Bliss: Achieving the Heights of Progressive Spiritual Energy through Kirtan Singing in American Gaudiya Vaishnava Hinduism, 2021",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.3390/rel12080600",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/article-vivekananda",
+   "kind": "article",
+   "label": "Ruth Harris, Vivekananda: Indian Swami and Global Guru, 2023",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.3390/rel14081041",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/article-ravidassia-italy",
+   "kind": "article",
+   "label": "Annamaria Laudini, The Ravidassia in Italy: History, Geography, and Identity Politics of the Largest Punjabi Dalit Diaspora in the EU, 2025",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.3390/rel16070922",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/article-jvalamukhi",
+   "kind": "article",
+   "label": "Arik Moran and Alexander Zorin, The Goddess of the Flaming Mouth Between India and Tibet, 2025",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.3390/rel16081002",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/article-ayodhya-image",
+   "kind": "article",
+   "label": "Rana Pratap Bahadur Singh and Sarvesh Kumar, Ayodhya: The Imageability and Perceptions of Cultural Landscapes, 2018",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.20896/saci.v5i3.305",
+   "publisher": "Space and Culture, India"
+  },
+  {
+   "id": "source/article-fortress-bali",
+   "kind": "article",
+   "label": "Yohanes Babtista Lemuel Christandi, BETWEEN HINDU INDONESIA AND THE HARE KRISHNA MOVEMENT: A MINORITY PROBLEM, 2025",
+   "lic": "cc-by-sa",
+   "url": "https://doi.org/10.24071/ijhs.v8i2.8164",
+   "publisher": "International Journal of Humanity Studies (IJHS)"
+  },
+  {
+   "id": "source/article-grand-bassin",
+   "kind": "article",
+   "label": "Patrick Eisenlohr, Felt Connections Across the Indian Ocean, in Reading Matters, 2023",
+   "lic": "cc-by-sa",
+   "url": "https://univerlag.uni-goettingen.de/bitstream/handle/3/isbn-978-3-86395-584-7/ReadingMatters_bookVers2.pdf",
+   "publisher": "Universitätsverlag Göttingen"
+  },
+  {
+   "id": "source/thurston-castes-2",
+   "kind": "book",
+   "label": "Edgar Thurston, Castes and Tribes of Southern India, volume 2, 1909",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/42992",
+   "publisher": "Project Gutenberg"
   }
  ]
 }

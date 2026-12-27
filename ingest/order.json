@@ -7,6 +7,12 @@
    "stage": "base"
   },
   {
+   "name": "places",
+   "run": "selected",
+   "stage": "places",
+   "list": "places"
+  },
+  {
    "name": "first",
    "run": "selected",
    "stage": "objects",

@@ -18,7 +18,8 @@
   "sounds": "/sounds/",
   "about": "/about/",
   "method": "/about/method/",
-  "search": "/search/"
+  "search": "/search/",
+  "connections": "/web/india/i-located-in-place/"
  },
  "also": [
   "/about/support/"

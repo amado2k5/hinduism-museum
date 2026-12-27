@@ -487,77 +487,182 @@
   {
    "id": "axis/regions/tamil-country",
    "under": "Regions",
-   "name": "Tamil country"
+   "name": "Tamil country",
+   "has": [
+    "place/chidambaram",
+    "place/kanchipuram",
+    "place/madurai",
+    "place/palani",
+    "place/rameswaram",
+    "place/sirkazhi",
+    "place/srirangam",
+    "place/thanjavur",
+    "place/tiruvannamalai"
+   ]
   },
   {
    "id": "axis/regions/kerala",
    "under": "Regions",
-   "name": "Kerala"
+   "name": "Kerala",
+   "has": [
+    "place/guruvayur",
+    "place/kaladi",
+    "place/sabarimala",
+    "place/thiruvananthapuram"
+   ]
   },
   {
    "id": "axis/regions/karnataka-andhra-telangana",
    "under": "Regions",
-   "name": "Karnataka, Andhra, Telangana"
+   "name": "Karnataka, Andhra, Telangana",
+   "has": [
+    "place/hampi",
+    "place/sringeri",
+    "place/srisailam",
+    "place/tirupati",
+    "place/udupi"
+   ]
   },
   {
    "id": "axis/regions/maharashtra",
    "under": "Regions",
-   "name": "Maharashtra"
+   "name": "Maharashtra",
+   "has": [
+    "place/alandi",
+    "place/dehu",
+    "place/nashik",
+    "place/pandharpur"
+   ]
   },
   {
    "id": "axis/regions/gujarat-and-rajasthan",
    "under": "Regions",
-   "name": "Gujarat and Rajasthan"
+   "name": "Gujarat and Rajasthan",
+   "has": [
+    "place/dwarka",
+    "place/nathdwara",
+    "place/pushkar",
+    "place/somnath"
+   ]
   },
   {
    "id": "axis/regions/punjab-kashmir-himalaya",
    "under": "Regions",
-   "name": "Punjab, Kashmir, Himalaya"
+   "name": "Punjab, Kashmir, Himalaya",
+   "has": [
+    "place/badrinath",
+    "place/haridwar",
+    "place/jwalamukhi",
+    "place/kedarnath",
+    "place/kurukshetra"
+   ]
   },
   {
    "id": "axis/regions/the-ganges-plain",
    "under": "Regions",
-   "name": "the Ganges plain"
+   "name": "the Ganges plain",
+   "has": [
+    "place/ayodhya",
+    "place/gaya",
+    "place/mathura",
+    "place/prayagraj",
+    "place/varanasi",
+    "place/vrindavan"
+   ]
   },
   {
    "id": "axis/regions/bengal-assam-odisha",
    "under": "Regions",
-   "name": "Bengal, Assam, Odisha"
+   "name": "Bengal, Assam, Odisha",
+   "has": [
+    "place/barpeta",
+    "place/bhubaneswar",
+    "place/guwahati",
+    "place/kolkata",
+    "place/konark",
+    "place/majuli",
+    "place/nabadwip",
+    "place/puri"
+   ]
   },
   {
    "id": "axis/regions/central-india",
    "under": "Regions",
-   "name": "central India"
+   "name": "central India",
+   "has": [
+    "place/amarkantak",
+    "place/khajuraho",
+    "place/omkareshwar",
+    "place/ujjain"
+   ]
   },
   {
    "id": "axis/regions/nepal",
    "under": "Regions",
-   "name": "Nepal"
+   "name": "Nepal",
+   "has": [
+    "place/bhaktapur",
+    "place/kathmandu",
+    "place/patan"
+   ]
   },
   {
    "id": "axis/regions/sri-lanka",
    "under": "Regions",
-   "name": "Sri Lanka"
+   "name": "Sri Lanka",
+   "has": [
+    "place/jaffna",
+    "place/kataragama",
+    "place/nallur"
+   ]
   },
   {
    "id": "axis/regions/bali-java-cambodia-vietnam-thailand",
    "under": "Regions",
-   "name": "Bali, Java, Cambodia, Vietnam, Thailand"
+   "name": "Bali, Java, Cambodia, Vietnam, Thailand",
+   "has": [
+    "place/angkor",
+    "place/bali",
+    "place/bangkok",
+    "place/besakih",
+    "place/denpasar",
+    "place/dieng",
+    "place/my-son",
+    "place/prambanan"
+   ]
   },
   {
    "id": "axis/regions/pakistan-and-bangladesh",
    "under": "Regions",
-   "name": "Pakistan and Bangladesh"
+   "name": "Pakistan and Bangladesh",
+   "has": [
+    "place/hinglaj",
+    "place/lahore",
+    "place/multan"
+   ]
   },
   {
    "id": "axis/regions/the-caribbean-indian-ocean-pacific-africa",
    "under": "Regions",
-   "name": "the Caribbean, Indian Ocean, Pacific, Africa"
+   "name": "the Caribbean, Indian Ocean, Pacific, Africa",
+   "has": [
+    "place/durban",
+    "place/fiji",
+    "place/grand-bassin",
+    "place/trinidad"
+   ]
   },
   {
    "id": "axis/regions/europe-and-north-america",
    "under": "Regions",
-   "name": "Europe and North America"
+   "name": "Europe and North America",
+   "has": [
+    "place/chicago",
+    "place/new-york",
+    "place/palermo",
+    "place/toronto",
+    "place/vicenza"
+   ]
   },
   {
    "id": "axis/texts/the-four-vedas-brahmanas-aranyakas-upanishads-with",
