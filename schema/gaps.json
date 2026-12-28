@@ -1077,7 +1077,10 @@
   {
    "id": "axis/practice/puja-at-home-and-in-the-temple",
    "under": "Practice",
-   "name": "puja at home and in the temple, darshan, prasada, arati"
+   "name": "puja at home and in the temple, darshan, prasada, arati",
+   "has": [
+    "topic/govardhan-puja-in-rajasthan"
+   ]
   },
   {
    "id": "axis/practice/life-rites-samskara-from-birth-to-cremation",
@@ -1168,12 +1171,18 @@
   {
    "id": "axis/arts/carnatic-and-hindustani-music-kirtan-bhajan",
    "under": "Arts",
-   "name": "Carnatic and Hindustani music, kirtan, bhajan"
+   "name": "Carnatic and Hindustani music, kirtan, bhajan",
+   "has": [
+    "topic/carnatic-and-hindustani-music"
+   ]
   },
   {
    "id": "axis/arts/bharatanatyam-odissi-kathakali-kutiyattam-yakshagana-ram-lila",
    "under": "Arts",
-   "name": "Bharatanatyam, Odissi, Kathakali, Kutiyattam, Yakshagana, Ram Lila"
+   "name": "Bharatanatyam, Odissi, Kathakali, Kutiyattam, Yakshagana, Ram Lila",
+   "has": [
+    "topic/bharatanatyam-in-the-united-states"
+   ]
   },
   {
    "id": "axis/arts/film-and-television-epics",

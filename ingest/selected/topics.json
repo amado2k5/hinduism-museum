@@ -1,0 +1,107 @@
+{
+ "v": 1,
+ "about": "Subject entries based on journal abstracts. The statements are paraphrases. No person has checked them.",
+ "by": "Codex",
+ "model": "Codex",
+ "records": [
+  {
+   "id": "topic/bharatanatyam-in-the-united-states",
+   "file": "articles/doaj/bharatanatyam.jsonl",
+   "kind": "art-form",
+   "label": "Bharatanatyam in the United States",
+   "tie": "Bharatanatyam is a classical Indian dance practised in the Indian diaspora.",
+   "said": [
+    {
+     "k": "found",
+     "s": 0,
+     "t": "Manpreet Kaur Kang describes the dance as a way for Indian Americans to pass on their culture and express their identity."
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "place/united-states"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/doaj",
+     "url": "https://doaj.org/article/04c3d603263f4b8ab249b7b2c97c1983",
+     "loc": "Manpreet Kaur Kang, 2020, abstract of Bharatanatyam as a Transnational and Translocal Connection: A Study of Selected Indian and American Texts"
+    }
+   ]
+  },
+  {
+   "id": "topic/carnatic-and-hindustani-music",
+   "file": "articles/doaj/carnatic-music.jsonl",
+   "kind": "music",
+   "label": "Carnatic and Hindustani music",
+   "tie": "The Saraga collection brings together recordings from two Indian musical traditions.",
+   "said": [
+    {
+     "k": "found",
+     "s": 0,
+     "t": "Lara Pearson notes that the collection uses musical concepts from each tradition to label the recordings. She asks how well its examples represent the two styles."
+    },
+    {
+     "k": "found",
+     "s": 1,
+     "t": "The researchers who assembled Saraga describe recordings of vocal concerts in both traditions. They marked melody, rhythm and structure against the recordings."
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "place/india",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/doaj",
+     "url": "https://doaj.org/article/0f33d8bb39be449db6d1aee139678501",
+     "loc": "Lara Pearson, 2021, abstract of Cultural Specificities in Carnatic and Hindustani Music: Commentary on the Saraga Open Dataset"
+    },
+    {
+     "id": "source/doaj",
+     "url": "https://doaj.org/article/762add8696f34226ab549487d1e35217",
+     "loc": "Ajay Srinivasamurthy, 2021, abstract of Saraga: Open Datasets for Research on Indian Art Music"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0
+    }
+   }
+  },
+  {
+   "id": "topic/govardhan-puja-in-rajasthan",
+   "file": "articles/doaj/puja-ritual.jsonl",
+   "kind": "custom",
+   "label": "Govardhan puja in Rajasthan",
+   "tie": "Some Hindu women in villages near Udaipur make sculptures at their doorsteps for Govardhan puja during Diwali.",
+   "said": [
+    {
+     "k": "found",
+     "s": 0,
+     "t": "The study describes how the women shape cow dung into images that evoke Krishna and the landscape they share with their families and animals."
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "feast/diwali"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/doaj",
+     "url": "https://doaj.org/article/353ddd1baf24431ebb3d396242444d9c",
+     "loc": "Catrien Notermans, 2019, abstract of Prayers of Cowdung: Women Sculpturing Fertile Environments in Rural Rajasthan (India)"
+    }
+   ]
+  }
+ ]
+}
