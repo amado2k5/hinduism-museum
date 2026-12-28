@@ -4,9 +4,9 @@
   "weight": "400 700",
   "style": "normal",
   "subset": "latin",
-  "file": "text/castoro-var-latin-3a2cbf54d8.woff2",
-  "bytes": 28748,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00CD, U+00D3, U+00D6, U+00E1-00E2, U+00E4, U+00E9, U+00ED-00EE, U+00F1-00F3, U+00F6, U+00FA, U+00FC, U+0131, U+0325, U+2013-2014, U+2018-2019, U+201C-201D, U+2212",
+  "file": "text/castoro-var-latin-d3ad85bcdc.woff2",
+  "bytes": 28876,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00BC, U+00CD, U+00D3, U+00D6-00D7, U+00E1-00E2, U+00E4, U+00E8-00E9, U+00ED-00EE, U+00F1-00F3, U+00F6, U+00FA, U+00FC, U+0131, U+0325, U+2013-2014, U+2018-2019, U+201C-201D, U+2212",
   "scripts": [
    "latn"
   ],
@@ -34,9 +34,9 @@
   "weight": "400 700",
   "style": "italic",
   "subset": "latin",
-  "file": "text/castoro-var-italic-latin-a988358000.woff2",
-  "bytes": 29432,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00CD, U+00D3, U+00D6, U+00E1-00E2, U+00E4, U+00E9, U+00ED-00EE, U+00F1-00F3, U+00F6, U+00FA, U+00FC, U+0131, U+0325, U+2013-2014, U+2018-2019, U+201C-201D, U+2212",
+  "file": "text/castoro-var-italic-latin-4b683c4a59.woff2",
+  "bytes": 29568,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00BC, U+00CD, U+00D3, U+00D6-00D7, U+00E1-00E2, U+00E4, U+00E8-00E9, U+00ED-00EE, U+00F1-00F3, U+00F6, U+00FA, U+00FC, U+0131, U+0325, U+2013-2014, U+2018-2019, U+201C-201D, U+2212",
   "scripts": [
    "latn"
   ],
@@ -64,9 +64,9 @@
   "weight": "400 700",
   "style": "normal",
   "subset": "latin",
-  "file": "text/anek-latin-var-latin-afaa3e50fa.woff2",
-  "bytes": 27736,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00CD, U+00D3, U+00D6, U+00E1-00E2, U+00E4, U+00E9, U+00ED-00EE, U+00F1-00F3, U+00F6, U+00FA, U+00FC, U+0131, U+2013-2014, U+2018-2019, U+201C-201D, U+2212",
+  "file": "text/anek-latin-var-latin-b50df07a77.woff2",
+  "bytes": 27964,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00BC, U+00CD, U+00D3, U+00D6-00D7, U+00E1-00E2, U+00E4, U+00E8-00E9, U+00ED-00EE, U+00F1-00F3, U+00F6, U+00FA, U+00FC, U+0131, U+2013-2014, U+2018-2019, U+201C-201D, U+2212",
   "scripts": [
    "latn"
   ],

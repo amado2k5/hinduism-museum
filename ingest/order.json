@@ -35,6 +35,12 @@
    "run": "selected",
    "stage": "library",
    "list": "feasts"
+  },
+  {
+   "name": "objects",
+   "run": "selected",
+   "stage": "library",
+   "list": "objects"
   }
  ]
 }
