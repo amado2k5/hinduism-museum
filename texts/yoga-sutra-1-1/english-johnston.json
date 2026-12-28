@@ -1,0 +1,47 @@
+{
+ "v": 1,
+ "id": "english-johnston",
+ "lang": "en",
+ "dir": "ltr",
+ "edition": "The Yoga Sutras of Patanjali: The Book of the Spiritual Man; Project Gutenberg 2526",
+ "translator": "Charles Johnston",
+ "lic": "pd",
+ "terms": "Public domain in the USA (statement of Project Gutenberg)",
+ "source": "source/johnston-yoga-sutras",
+ "url": "https://www.gutenberg.org/ebooks/2526",
+ "from": {
+  "file": "texts/passages/yoga-sutra-1-1.json",
+  "version": 1
+ },
+ "hash": "6c06313c8dc53da659eb0563d6e88580c8320f22953009373eeccd1ca32f581d",
+ "lines": [
+  [
+   "1.1",
+   "OM: Here follows Instruction in Union."
+  ],
+  [
+   "1.2",
+   "Union, spiritual consciousness, is gained through control of the versatile psychic nature."
+  ],
+  [
+   "1.3",
+   "Then the Seer comes to consciousness in his proper nature."
+  ],
+  [
+   "1.4",
+   "Heretofore the Seer has been enmeshed in the activities of the psychic nature."
+  ],
+  [
+   "1.5",
+   "The psychic activities are five; they are either subject or not subject to the five hindrances (Book II, 3)."
+  ],
+  [
+   "1.6",
+   "These activities are: Sound intellection, unsound intellection, predication, sleep, memory."
+  ],
+  [
+   "1.7",
+   "The elements of sound intellection are: direct observation, inductive reason, and trustworthy testimony."
+  ]
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "v": 1,
+ "passage": "passage/mahadevi-without-fear",
+ "title": "A saying of Akka Mahadevi",
+ "system": "One saying",
+ "versions": [
+  "kannada-latin-letters",
+  "english-ben-herut"
+ ],
+ "aligned": [
+  {
+   "versions": [
+    "kannada-latin-letters",
+    "english-ben-herut"
+   ],
+   "why": "The article prints the Kannada and its English together, as one saying.",
+   "source": "source/ben-herut-early-vacanas"
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "id": "english-arnold",
+ "lang": "en",
+ "dir": "ltr",
+ "edition": "The Song Celestial, chapter XII; Project Gutenberg 2388",
+ "translator": "Edwin Arnold",
+ "lic": "pd",
+ "terms": "Public domain in the USA (statement of Project Gutenberg)",
+ "source": "source/arnold-song-celestial",
+ "url": "https://www.gutenberg.org/ebooks/2388",
+ "from": {
+  "file": "texts/passages/bhagavad-gita-12-13.json",
+  "version": 2
+ },
+ "hash": "30bc8f6e408be9a13ee84e02d26e413d3890924540ceac0825a5e9e2c32f9e00",
+ "lines": [
+  [
+   "12.13 to 12.20",
+   "Who hateth nought\nOf all which lives, living himself benign,\nCompassionate, from arrogance exempt,\nExempt from love of self, unchangeable\nBy good or ill; patient, contented, firm\nIn faith, mastering himself, true to his word,\nSeeking Me, heart and soul; vowed unto Me,--\nThat man I love! Who troubleth not his kind,\nAnd is not troubled by them; clear of wrath,\nLiving too high for gladness, grief, or fear,\nThat man I love! Who, dwelling quiet-eyed,\nStainless, serene, well-balanced, unperplexed,\nWorking with Me, yet from all works detached,\nThat man I love! Who, fixed in faith on Me,\nDotes upon none, scorns none; rejoices not,\nAnd grieves not, letting good or evil hap\nLight when it will, and when it will depart,\nThat man I love! Who, unto friend and foe\nKeeping an equal heart, with equal mind\nBears shame and glory; with an equal peace\nTakes heat and cold, pleasure and pain; abides\nQuit of desires, hears praise or calumny\nIn passionless restraint, unmoved by each;\nLinked by no ties to earth, steadfast in Me,\nThat man I love! But most of all I love\nThose happy ones to whom 'tis life to live\nIn single fervid faith and love unseeing,\nDrinking the blessed Amrit of my Being!"
+  ]
+ ]
+}

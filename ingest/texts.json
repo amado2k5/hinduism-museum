@@ -47,6 +47,316 @@
     "Griffith translated in the nineteenth century. His words are one reading, and an old one.",
     "The pages of Wikisource were not compared with a printed book."
    ]
+  },
+  {
+   "passage": "passage/tevaram-1-1",
+   "file": "texts/passages/tevaram-1-1.json",
+   "versions": [
+    {
+     "id": "tamil",
+     "version": 0,
+     "lic": "cc-by-sa",
+     "source": "source/tevaram-wikisource",
+     "note": "CC BY-SA 4.0 (Wikisource); the work itself is in the public domain"
+    },
+    {
+     "id": "tamil-words-separated",
+     "version": 1,
+     "lic": "cc-by-sa",
+     "source": "source/tevaram-wikisource",
+     "note": "CC BY-SA 4.0 (Wikisource); the work itself is in the public domain"
+    }
+   ],
+   "aligned": [
+    {
+     "versions": [
+      "tamil",
+      "tamil-words-separated"
+     ],
+     "why": "Both stand on one page, which counts them as the same three verses.",
+     "source": "source/tevaram-wikisource"
+    }
+   ],
+   "notes": [
+    "The page of Wikisource was not compared with a printed book.",
+    "The hymn has more verses. The museum has no open English translation yet."
+   ]
+  },
+  {
+   "passage": "passage/tiruppavai-1-3",
+   "file": "texts/passages/tiruppavai-1-3.json",
+   "versions": [
+    {
+     "id": "tamil",
+     "version": 0,
+     "lic": "cc-by-sa",
+     "source": "source/tiruppavai-wikisource",
+     "note": "CC BY-SA 4.0 (Wikisource); the work itself is in the public domain"
+    }
+   ],
+   "aligned": [],
+   "notes": [
+    "The page of Wikisource was not compared with a printed book.",
+    "The page explains some words in brackets. These notes are left out here.",
+    "The museum has no open English translation yet."
+   ]
+  },
+  {
+   "passage": "passage/bhagavad-gita-12-13",
+   "file": "texts/passages/bhagavad-gita-12-13.json",
+   "versions": [
+    {
+     "id": "sanskrit",
+     "version": 0,
+     "lic": "cc-by-sa",
+     "source": "source/bhagavad-gita-wikisource",
+     "note": "CC BY-SA 4.0 (Wikisource); the work itself is in the public domain"
+    },
+    {
+     "id": "english-ganguli",
+     "version": 1,
+     "lic": "pd",
+     "source": "source/ganguli-mahabharata-2",
+     "note": "Public domain in the USA (statement of Project Gutenberg)"
+    },
+    {
+     "id": "english-arnold",
+     "version": 2,
+     "lic": "pd",
+     "source": "source/arnold-song-celestial",
+     "note": "Public domain in the USA (statement of Project Gutenberg)"
+    }
+   ],
+   "aligned": [],
+   "notes": [
+    "The page of Wikisource was not compared with a printed book.",
+    "The two English editions do not number the verses, so they stand beside the Sanskrit and are not matched with it.",
+    "Arnold wrote English verse. He is freer than Ganguli."
+   ]
+  },
+  {
+   "passage": "passage/isha-upanishad",
+   "file": "texts/passages/isha-upanishad.json",
+   "versions": [
+    {
+     "id": "sanskrit",
+     "version": 0,
+     "lic": "cc-by-sa",
+     "source": "source/isha-upanishad-wikisource",
+     "note": "CC BY-SA 4.0 (Wikisource); the work itself is in the public domain"
+    },
+    {
+     "id": "english-paramananda",
+     "version": 1,
+     "lic": "pd",
+     "source": "source/paramananda-upanishads",
+     "note": "Public domain in the USA (statement of Project Gutenberg)"
+    }
+   ],
+   "aligned": [
+    {
+     "versions": [
+      "sanskrit",
+      "english-paramananda"
+     ],
+     "why": "Both editions number the same eighteen verses.",
+     "source": "source/isha-upanishad-wikisource"
+    }
+   ],
+   "notes": [
+    "The page of Wikisource was not compared with a printed book.",
+    "Swami Paramananda also prints a commentary. Only his translation stands here."
+   ]
+  },
+  {
+   "passage": "passage/yoga-sutra-1-1",
+   "file": "texts/passages/yoga-sutra-1-1.json",
+   "versions": [
+    {
+     "id": "sanskrit",
+     "version": 0,
+     "lic": "cc-by-sa",
+     "source": "source/yoga-sutra-wikisource",
+     "note": "CC BY-SA 4.0 (Wikisource); the work itself is in the public domain"
+    },
+    {
+     "id": "english-johnston",
+     "version": 1,
+     "lic": "pd",
+     "source": "source/johnston-yoga-sutras",
+     "note": "Public domain in the USA (statement of Project Gutenberg)"
+    }
+   ],
+   "aligned": [
+    {
+     "versions": [
+      "sanskrit",
+      "english-johnston"
+     ],
+     "why": "Both editions number the same fifty-one sentences in the first book.",
+     "source": "source/yoga-sutra-wikisource"
+    }
+   ],
+   "notes": [
+    "The page of Wikisource was not compared with a printed book.",
+    "Johnston translates very freely."
+   ]
+  },
+  {
+   "passage": "passage/hymn-to-durga",
+   "file": "texts/passages/hymn-to-durga.json",
+   "versions": [
+    {
+     "id": "english-ganguli",
+     "version": 0,
+     "lic": "pd",
+     "source": "source/ganguli-mahabharata-2",
+     "note": "Public domain in the USA (statement of Project Gutenberg)"
+    }
+   ],
+   "aligned": [],
+   "notes": [
+    "This English is old. It is one reading of the text.",
+    "In the poem King Yudhishthira speaks this hymn on his way to the city of Virata.",
+    "The numbers of the notes of the edition are left out."
+   ]
+  },
+  {
+   "passage": "passage/three-vachanas-of-basava",
+   "file": "texts/passages/three-vachanas-of-basava.json",
+   "versions": [
+    {
+     "id": "kannada",
+     "version": 0,
+     "lic": "cc-by-sa",
+     "source": "source/basava-vachanas-wikisource",
+     "note": "CC BY-SA 4.0 (Wikisource); the work itself is in the public domain"
+    }
+   ],
+   "aligned": [],
+   "notes": [
+    "The pages of Wikisource do not name the printed book that they come from.",
+    "The museum has no open English translation of these three yet."
+   ]
+  },
+  {
+   "passage": "passage/mahadevi-without-fear",
+   "file": "texts/passages/mahadevi-without-fear.json",
+   "versions": [
+    {
+     "id": "kannada-latin-letters",
+     "version": 0,
+     "lic": "cc-by",
+     "source": "source/ben-herut-early-vacanas",
+     "note": "CC BY 4.0"
+    },
+    {
+     "id": "english-ben-herut",
+     "version": 1,
+     "lic": "cc-by",
+     "source": "source/ben-herut-early-vacanas",
+     "note": "CC BY 4.0"
+    }
+   ],
+   "aligned": [
+    {
+     "versions": [
+      "kannada-latin-letters",
+      "english-ben-herut"
+     ],
+     "why": "The article prints the Kannada and its English together, as one saying.",
+     "source": "source/ben-herut-early-vacanas"
+    }
+   ]
+  },
+  {
+   "passage": "passage/tukaram-2",
+   "file": "texts/passages/tukaram-2.json",
+   "versions": [
+    {
+     "id": "marathi",
+     "version": 0,
+     "lic": "cc-by-sa",
+     "source": "source/tukaram-gatha-wikisource",
+     "note": "CC BY-SA 4.0 (Wikisource); the work itself is in the public domain"
+    }
+   ],
+   "aligned": [],
+   "notes": [
+    "The page of Wikisource was not compared with a printed book.",
+    "The museum has no open English translation yet."
+   ]
+  },
+  {
+   "passage": "passage/daiva-dasakam",
+   "file": "texts/passages/daiva-dasakam.json",
+   "versions": [
+    {
+     "id": "malayalam",
+     "version": 0,
+     "lic": "cc-by-sa",
+     "source": "source/daiva-dasakam-wikisource",
+     "note": "CC BY-SA 4.0 (Wikisource); the work itself is in the public domain"
+    }
+   ],
+   "aligned": [],
+   "notes": [
+    "The page of Wikisource was not compared with a printed book.",
+    "The museum has no open English translation yet."
+   ]
+  },
+  {
+   "passage": "passage/kabir-songs-1-2",
+   "file": "texts/passages/kabir-songs-1-2.json",
+   "versions": [
+    {
+     "id": "english-tagore",
+     "version": 0,
+     "lic": "pd",
+     "source": "source/songs-of-kabir",
+     "note": "Public domain in the USA (statement of Project Gutenberg)"
+    }
+   ],
+   "aligned": [],
+   "notes": [
+    "The songs are read here in English only."
+   ]
+  },
+  {
+   "passage": "passage/ravidas-what-shall-i-offer",
+   "file": "texts/passages/ravidas-what-shall-i-offer.json",
+   "versions": [
+    {
+     "id": "hindi",
+     "version": 0,
+     "lic": "cc-by-sa",
+     "source": "source/kavita-kaumudi-ravidas",
+     "note": "CC BY-SA 4.0 (Wikisource); the work itself is in the public domain"
+    }
+   ],
+   "aligned": [],
+   "notes": [
+    "A volunteer of Wikisource read this page against the printed book.",
+    "The museum has no open English translation yet."
+   ]
+  },
+  {
+   "passage": "passage/mirabai-dwell-in-my-eyes",
+   "file": "texts/passages/mirabai-dwell-in-my-eyes.json",
+   "versions": [
+    {
+     "id": "hindi",
+     "version": 0,
+     "lic": "cc-by-sa",
+     "source": "source/kavita-kaumudi-mirabai",
+     "note": "CC BY-SA 4.0 (Wikisource); the work itself is in the public domain"
+    }
+   ],
+   "aligned": [],
+   "notes": [
+    "A volunteer of Wikisource read this page against the printed book.",
+    "The museum has no open English translation yet."
+   ]
   }
  ]
 }

@@ -1,0 +1,1345 @@
+{
+ "v": 1,
+ "about": "The texts of the museum: works, and the passages that a visitor can read here. The words of a passage are cut out by tools/ingest/passages-cut.py.",
+ "by": "The session religions-build, an AI. No person has checked it.",
+ "model": "claude-opus-5-6",
+ "records": [
+  {
+   "id": "work/mahabharata",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "poem",
+   "label": "Mahabharata",
+   "desc": "A great poem in Sanskrit. Charles Eliot calls it the scripture of the warrior caste. The Bhagavad Gita and a hymn to Durga stand in it.",
+   "tie": "Hindus read the Bhagavad Gita, a part of this poem.",
+   "said": [
+    {
+     "k": "found",
+     "t": "Charles Eliot holds that the poem probably received its last form in the time of the Gupta kings.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/hinduism",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-1",
+     "loc": "line 3073 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/15255"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-1",
+     "loc": "line 1262 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/15255"
+    },
+    {
+     "id": "source/ganguli-mahabharata-2",
+     "loc": "line 26363 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/15475"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0,
+     "tie": 0
+    }
+   }
+  },
+  {
+   "id": "work/bhagavad-gita",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "poem",
+   "label": "Bhagavad Gita",
+   "desc": "A part of the Mahabharata, in which Krishna speaks to Arjuna. It teaches action without a wish for reward.",
+   "tie": "For most worshippers of Vishnu it is the beginning of sacred literature.",
+   "said": [
+    {
+     "k": "found",
+     "t": "Charles Eliot says that it is as complete a statement of devotion to one god as any later text.",
+     "s": 3
+    }
+   ],
+   "rel": [
+    [
+     "part_of",
+     "work/mahabharata",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "related_to",
+     "tradition/hinduism",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 3141 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-1",
+     "loc": "line 2503 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/15255"
+    },
+    {
+     "id": "source/ganguli-mahabharata-2",
+     "loc": "line 26363 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/15475"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 7599 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0,
+     "tie": 0
+    }
+   }
+  },
+  {
+   "id": "work/ramayana",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "poem",
+   "label": "Ramayana",
+   "desc": "The story of Rama. It is known from Kashmir to Cape Comorin, and from Bombay to Java and Indochina, where artists often show it.",
+   "tie": "People of all classes in India recite it, and play parts of it as plays.",
+   "said": [
+    {
+     "k": "found",
+     "t": "Poems with the names Bharata and Ramayana were well known early in the first centuries of our era.",
+     "s": 1
+    },
+    {
+     "k": "view",
+     "by": "person/ambedkar",
+     "t": "In the story Rama kills Shambuka, a Shudra who wanted to be a Brahmin. This shows that the order of four castes needs punishment to last.",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/hinduism",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "person/tulsidas",
+     {
+      "s": 3
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 6345 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 7824 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/ambedkar-writings-1",
+     "loc": "PDF p. 76",
+     "url": "https://www.mea.gov.in/images/CPV/Volume1.pdf"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 8146 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0,
+     "tie": 0
+    }
+   }
+  },
+  {
+   "id": "work/puranas",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "text",
+   "label": "Puranas",
+   "desc": "Eighteen great books in Sanskrit and many others tell of the gods. The Bhagavata Purana, on Krishna, has the greatest influence.",
+   "tie": "They are read aloud at temple services.",
+   "said": [
+    {
+     "k": "found",
+     "t": "Charles Eliot dates the Bhagavata Purana to the eighth or ninth century, and the older Puranas to the time of the Gupta kings.",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/hinduism",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "lines 8041 to 8053 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 8046 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0,
+     "tie": 0
+    }
+   }
+  },
+  {
+   "id": "work/devi-mahatmya",
+   "file": "articles/doaj/kali-goddess.jsonl",
+   "kind": "text",
+   "label": "Devi Mahatmya",
+   "desc": "A Sanskrit text on the Goddess. A study of 2023 says that here, for the first time in India, a goddess is the highest reality.",
+   "tie": "It carries the main ideas of the story of the Goddess.",
+   "rel": [
+    [
+     "related_to",
+     "tradition/shakta-traditions",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “Two Faces of the Hindu Great Goddess”, 2023",
+     "url": "https://doaj.org/article/7ff1f2eae9434f65af795e3f089966db"
+    }
+   ]
+  },
+  {
+   "id": "work/upanishads",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "text",
+   "label": "Upanishads",
+   "desc": "Texts in which teachers and pupils speak of the self and of Brahman. Swami Paramananda sums up their teaching: “That thou art”.",
+   "tie": "They belong to the Vedas.",
+   "said": [
+    {
+     "k": "found",
+     "t": "The older Upanishads existed by 500 BCE, as most scholars hold, writes Charles Eliot.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/hinduism",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "person/ram-mohan-roy",
+     {
+      "s": 3
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/paramananda-upanishads",
+     "loc": "line 191 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/3283"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-1",
+     "loc": "line 5214 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/15255"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-1",
+     "loc": "line 2439 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/15255"
+    },
+    {
+     "id": "source/paramananda-upanishads",
+     "loc": "line 240 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/3283"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0,
+     "tie": 0
+    }
+   }
+  },
+  {
+   "id": "work/isha-upanishad",
+   "file": "texts/passages/isha-upanishad.json",
+   "kind": "text",
+   "label": "Isha Upanishad",
+   "desc": "A short Upanishad of eighteen verses. It speaks of the oneness of the soul and God, and of faith and works.",
+   "tie": "It is one of the Upanishads.",
+   "rel": [
+    [
+     "part_of",
+     "work/upanishads",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "person/aurobindo",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/paramananda-upanishads",
+     "loc": "line 302 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/3283"
+    },
+    {
+     "id": "source/isha-upanishad-wikisource",
+     "loc": "the whole text",
+     "url": "https://sa.wikisource.org/w/index.php?oldid=37761"
+    },
+    {
+     "id": "source/article-aurobindo-isha",
+     "loc": "PDF p. 1",
+     "url": "https://doi.org/10.3390/rel12070484"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0,
+     "tie": 0
+    }
+   },
+   "lic": "cc-by-sa",
+   "note": "CC BY-SA 4.0 (Wikisource); the work itself is in the public domain"
+  },
+  {
+   "id": "work/yoga-sutra",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "text",
+   "label": "Yoga Sutra",
+   "desc": "A handbook of Yoga in short sentences. It teaches how the mind comes to rest, and it speaks of God as one help on the way.",
+   "tie": "It is the most methodical account of Yoga.",
+   "said": [
+    {
+     "k": "told",
+     "by": "tradition/hinduism",
+     "t": "Patanjali wrote it.",
+     "s": 2
+    },
+    {
+     "k": "found",
+     "t": "Some scholars think that it is not older than the year 450.",
+     "s": 3
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/hinduism",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-1",
+     "loc": "line 13490 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/15255"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-1",
+     "loc": "line 13520 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/15255"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-1",
+     "loc": "line 13458 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/15255"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 13271 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0,
+     "tie": 0
+    }
+   }
+  },
+  {
+   "id": "work/vedanta-sutras",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "text",
+   "label": "Vedanta Sutras",
+   "desc": "Short sentences on Brahman, also called the Brahma Sutras. Shankara and Ramanuja each wrote a commentary on them.",
+   "tie": "Each school builds its teaching on a commentary on this book.",
+   "rel": [
+    [
+     "related_to",
+     "person/shankara",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "related_to",
+     "person/ramanuja",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "related_to",
+     "tradition/smarta-tradition",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "related_to",
+     "tradition/sri-vaishnavism",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-1",
+     "loc": "line 2505 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/15255"
+    },
+    {
+     "id": "source/shankara-commentary",
+     "loc": "line 11 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16295"
+    },
+    {
+     "id": "source/ramanuja-sribhashya",
+     "loc": "line 11 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/7297"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0,
+     "tie": 0
+    }
+   }
+  },
+  {
+   "id": "work/agamas",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "text",
+   "label": "Agamas of the worshippers of Shiva",
+   "desc": "Sanskrit books on the worship of Shiva, twenty-eight by the old count. Fragments of twenty survive, most of them on ritual.",
+   "tie": "Shaivas of the Tamil country hold them to come from Shiva.",
+   "said": [
+    {
+     "k": "told",
+     "by": "tradition/shaiva-siddhanta",
+     "t": "The Agamas come straight from Shiva and are equal to the Veda.",
+     "s": 0
+    },
+    {
+     "k": "found",
+     "t": "Charles Eliot finds that people read them little in his time.",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/shaiva-siddhanta",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "lines 8559 to 8582 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    }
+   ]
+  },
+  {
+   "id": "work/laws-of-manu",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "text",
+   "label": "Laws of Manu",
+   "desc": "A law book in verse. It stands with the other books of tradition, beside the Veda. B. R. Ambedkar wrote that no code of laws is more infamous.",
+   "tie": "Its rules on caste are at the centre of the dispute on caste.",
+   "said": [
+    {
+     "k": "view",
+     "by": "person/ambedkar",
+     "t": "He writes that this book orders heavy punishment for a Shudra who recites or hears the Veda.",
+     "s": 2
+    },
+    {
+     "k": "found",
+     "t": "A study of 2017 traces the oppression of Dalits back to this book, which gave it a legal and religious ground.",
+     "s": 3
+    },
+    {
+     "k": "found",
+     "t": "Charles Eliot holds that it probably received its last form in the time of the Gupta kings.",
+     "s": 4
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "person/ambedkar",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "related_to",
+     "tradition/hinduism",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 8036 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/ambedkar-writings-1",
+     "loc": "PDF p. 78",
+     "url": "https://www.mea.gov.in/images/CPV/Volume1.pdf"
+    },
+    {
+     "id": "source/ambedkar-writings-1",
+     "loc": "PDF p. 76",
+     "url": "https://www.mea.gov.in/images/CPV/Volume1.pdf"
+    },
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “BASES PSÍQUICAS DE LA EXPLOTACIÓN DE LOS DALITS EN LA INDIA”, 2017",
+     "url": "https://doaj.org/article/f92370f8da824e80a9bd96aed3dddff3"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-1",
+     "loc": "line 1262 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/15255"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0,
+     "tie": 0
+    }
+   }
+  },
+  {
+   "id": "work/tevaram",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "book",
+   "label": "Tevaram",
+   "desc": "Tamil hymns to Shiva by Sambandar, Appar and Sundarar. They are sung in temples.",
+   "tie": "The Tamil worshippers of Shiva hold it to be equal to the Veda.",
+   "rel": [
+    [
+     "related_to",
+     "tradition/nayanars",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "related_to",
+     "tradition/shaiva-siddhanta",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 8143 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 9274 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0,
+     "tie": 0
+    }
+   }
+  },
+  {
+   "id": "work/nalayira-prabandham",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "book",
+   "label": "Nalayira Prabandham",
+   "desc": "Tamil hymns to Vishnu by the Alvars, 4000 verses in four parts. Some are used in daily worship.",
+   "tie": "The Sri Vaishnavas recite it in their temples.",
+   "rel": [
+    [
+     "related_to",
+     "tradition/alvars",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "tradition/sri-vaishnavism",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 10046 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    },
+    {
+     "id": "source/eliot-hinduism-buddhism-2",
+     "loc": "line 8143 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0,
+     "tie": 0
+    }
+   }
+  },
+  {
+   "id": "work/tiruppavai",
+   "file": "articles/doaj/vaishnavism.jsonl",
+   "kind": "poem",
+   "label": "Tiruppavai",
+   "desc": "Thirty verses in Tamil by Andal, on a fast that young women keep. The first verse calls them to bathe in the month of Margazhi.",
+   "tie": "Andal, the only woman among the Alvars, wrote it.",
+   "rel": [
+    [
+     "written_by",
+     "person/andal",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "tradition/sri-vaishnavism",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “The Amorous Longings in the Hymns of Andal”, 2022",
+     "url": "https://doaj.org/article/72db12fbca1146e8a20121401e483236"
+    },
+    {
+     "id": "source/tiruppavai-wikisource",
+     "loc": "verse 1",
+     "url": "https://ta.wikisource.org/w/index.php?oldid=1526476"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0,
+     "tie": 0
+    }
+   }
+  },
+  {
+   "id": "work/vachanas",
+   "file": "docs/leads-2026-12-27/ben-herut-early-traces-2024.pdf",
+   "kind": "poem",
+   "label": "Vachanas",
+   "desc": "Short poems of devotion in Kannada. Poets began to make them in the twelfth century.",
+   "tie": "They are central to the Lingayats.",
+   "said": [
+    {
+     "k": "found",
+     "t": "Written collections appear only in the fifteenth century, so some scholars doubt that the poems are as old as the poets. A study of 2024 finds vachanas already in a text from about 1200.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/lingayats",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "person/basava",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/ben-herut-early-vacanas",
+     "loc": "PDF p. 3",
+     "url": "https://nesarjournal.org/articles/ben-herut-early-traces/ben-herut-early-traces.pdf"
+    },
+    {
+     "id": "source/ben-herut-early-vacanas",
+     "loc": "PDF p. 3",
+     "url": "https://nesarjournal.org/articles/ben-herut-early-traces/ben-herut-early-traces.pdf"
+    },
+    {
+     "id": "source/ben-herut-early-vacanas",
+     "loc": "PDF p. 21",
+     "url": "https://nesarjournal.org/articles/ben-herut-early-traces/ben-herut-early-traces.pdf"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0,
+     "tie": 0
+    }
+   }
+  },
+  {
+   "id": "work/gatha-of-tukaram",
+   "unfiled": "The article is read and cited, not copied: its line in the harvest names no version of the licence.",
+   "kind": "book",
+   "label": "Gatha of Tukaram",
+   "desc": "The collected poems of Tukaram, in Marathi. Pilgrims sing them on the way to Pandharpur.",
+   "tie": "Tukaram is one of the four great poets of the Varkari.",
+   "said": [
+    {
+     "k": "found",
+     "t": "The number of poems under his name has grown much over time, says his translator Dilip Chitre. An old manuscript in Dehu held about 700.",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "written_by",
+     "person/tukaram",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "tradition/varkari",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/article-tukaram",
+     "loc": "PDF p. 2",
+     "url": "https://doi.org/10.3390/rel10020110"
+    },
+    {
+     "id": "source/article-tukaram",
+     "loc": "PDF p. 1",
+     "url": "https://doi.org/10.3390/rel10020110"
+    },
+    {
+     "id": "source/article-tukaram",
+     "loc": "PDF p. 6",
+     "url": "https://doi.org/10.3390/rel10020110"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0,
+     "tie": 0
+    }
+   }
+  },
+  {
+   "id": "work/daiva-dasakam",
+   "file": "texts/passages/daiva-dasakam.json",
+   "kind": "poem",
+   "label": "Daiva Dasakam",
+   "desc": "Ten verses in Malayalam by Narayana Guru, from 1914. He wrote them for the children of a Sanskrit school at Aluva.",
+   "tie": "It is one of the works in which he speaks of one religion for all.",
+   "start": {
+    "y": 1914,
+    "p": "year",
+    "s": 0
+   },
+   "rel": [
+    [
+     "written_by",
+     "person/narayana-guru",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/daiva-dasakam-wikisource",
+     "loc": "the note on the page",
+     "url": "https://ml.wikisource.org/w/index.php?oldid=215595"
+    },
+    {
+     "id": "source/article-narayana-guru",
+     "loc": "PDF p. 2",
+     "url": "https://doi.org/10.53989/jcp.v5i3.26.39"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0,
+     "tie": 1
+    }
+   },
+   "lic": "cc-by-sa",
+   "note": "CC BY-SA 4.0 (Wikisource); the work itself is in the public domain"
+  },
+  {
+   "id": "work/songs-of-kabir",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "book",
+   "label": "Songs of Kabir",
+   "desc": "Songs of Kabir in the English of Rabindranath Tagore, printed in 1915.",
+   "tie": "Kabir says in them that God is neither in temple nor in mosque.",
+   "rel": [
+    [
+     "written_by",
+     "person/kabir",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "tradition/kabir-panth",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/songs-of-kabir",
+     "loc": "line 637 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/6519"
+    }
+   ]
+  },
+  {
+   "id": "topic/dalit-autobiographies",
+   "file": "articles/doaj/dalit-religion.jsonl",
+   "kind": "social",
+   "label": "Dalit lives in their own books",
+   "desc": "Since the 1970s Dalit men and women have written books on their own lives, in Marathi, Hindi and Kannada. They tell of exclusion, of poverty and of work for change.",
+   "tie": "These writers challenge caste among Hindus. Not all of them are Hindus.",
+   "said": [
+    {
+     "k": "found",
+     "t": "Many of the writers took courage from the work of B. R. Ambedkar.",
+     "s": 0
+    },
+    {
+     "k": "found",
+     "t": "Tamil Dalit women wrote of oppression by caste and by men, and of their strength to resist.",
+     "s": 1
+    },
+    {
+     "k": "found",
+     "t": "Tamil Dalit women poets challenge the main ideas of Hinduism that treat castes and women unequally.",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "person/ambedkar",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "place/india",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “Reading Dalit Autobiographies in English: A Top Ten List”, 2021",
+     "url": "https://doaj.org/article/7171089b7d284ea3883886824360ed03"
+    },
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “Strength and Resilience in Tamil Dalit Literature: Examining Dalit Feminism through the Lens of Bama’s Works and Western Feminist Theory”, 2023",
+     "url": "https://doaj.org/article/adf43860492446988fa5b366e9dbe9ff"
+    },
+    {
+     "id": "source/doaj",
+     "loc": "abstract of “Contemporary Tamil Dalit Feminist Poetics”, 2020",
+     "url": "https://doaj.org/article/3138311a1f2b4e17bdf66fadfa52e02f"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0,
+     "tie": 0
+    }
+   }
+  },
+  {
+   "id": "passage/tevaram-1-1",
+   "file": "texts/passages/tevaram-1-1.json",
+   "kind": "hymn",
+   "label": "Tevaram 1.1, a hymn of Sambandar at Sirkazhi",
+   "rel": [
+    [
+     "passage_of",
+     "work/tevaram",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "place/sirkazhi",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "tradition/nayanars",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/tevaram-wikisource",
+     "loc": "1.1.1 to 1.1.3",
+     "url": "https://ta.wikisource.org/w/index.php?oldid=956194"
+    }
+   ],
+   "lic": "cc-by-sa",
+   "note": "CC BY-SA 4.0 (Wikisource); the work itself is in the public domain"
+  },
+  {
+   "id": "passage/tiruppavai-1-3",
+   "file": "texts/passages/tiruppavai-1-3.json",
+   "kind": "hymn",
+   "label": "Tiruppavai of Andal, verses 1 to 3",
+   "rel": [
+    [
+     "passage_of",
+     "work/tiruppavai",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/tiruppavai-wikisource",
+     "loc": "verses 1 to 3",
+     "url": "https://ta.wikisource.org/w/index.php?oldid=1526476"
+    }
+   ],
+   "lic": "cc-by-sa",
+   "note": "CC BY-SA 4.0 (Wikisource); the work itself is in the public domain"
+  },
+  {
+   "id": "passage/bhagavad-gita-12-13",
+   "file": "texts/passages/bhagavad-gita-12-13.json",
+   "kind": "verse",
+   "label": "Bhagavad Gita 12, who is dear to Krishna",
+   "rel": [
+    [
+     "passage_of",
+     "work/bhagavad-gita",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/bhagavad-gita-wikisource",
+     "loc": "12.13 to 12.20",
+     "url": "https://sa.wikisource.org/w/index.php?oldid=333675"
+    },
+    {
+     "id": "source/ganguli-mahabharata-2",
+     "loc": "line 26393 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/15475"
+    },
+    {
+     "id": "source/arnold-song-celestial",
+     "loc": "line 2274 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/2388"
+    }
+   ],
+   "lic": "cc-by-sa",
+   "note": "CC BY-SA 4.0 (Wikisource); the work itself is in the public domain"
+  },
+  {
+   "id": "passage/isha-upanishad",
+   "file": "texts/passages/isha-upanishad.json",
+   "kind": "verse",
+   "label": "Isha Upanishad",
+   "rel": [
+    [
+     "passage_of",
+     "work/isha-upanishad",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/isha-upanishad-wikisource",
+     "loc": "verses 1 to 18",
+     "url": "https://sa.wikisource.org/w/index.php?oldid=37761"
+    },
+    {
+     "id": "source/paramananda-upanishads",
+     "loc": "line 343 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/3283"
+    }
+   ],
+   "lic": "cc-by-sa",
+   "note": "CC BY-SA 4.0 (Wikisource); the work itself is in the public domain"
+  },
+  {
+   "id": "passage/yoga-sutra-1-1",
+   "file": "texts/passages/yoga-sutra-1-1.json",
+   "kind": "verse",
+   "label": "Yoga Sutra, the first sentences",
+   "rel": [
+    [
+     "passage_of",
+     "work/yoga-sutra",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/yoga-sutra-wikisource",
+     "loc": "1.1 to 1.7",
+     "url": "https://sa.wikisource.org/w/index.php?oldid=75719"
+    },
+    {
+     "id": "source/johnston-yoga-sutras",
+     "loc": "line 142 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/2526"
+    }
+   ],
+   "lic": "cc-by-sa",
+   "note": "CC BY-SA 4.0 (Wikisource); the work itself is in the public domain"
+  },
+  {
+   "id": "passage/hymn-to-durga",
+   "file": "texts/passages/hymn-to-durga.json",
+   "kind": "hymn",
+   "label": "Hymn to Durga in the Mahabharata",
+   "rel": [
+    [
+     "passage_of",
+     "work/mahabharata",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "tradition/shakta-traditions",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/ganguli-mahabharata-2",
+     "loc": "line 537 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/15475"
+    }
+   ],
+   "lic": "pd",
+   "note": "Public domain in the USA (statement of Project Gutenberg)"
+  },
+  {
+   "id": "passage/three-vachanas-of-basava",
+   "file": "texts/passages/three-vachanas-of-basava.json",
+   "kind": "verse",
+   "label": "Three vachanas of Basava",
+   "rel": [
+    [
+     "passage_of",
+     "work/vachanas",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "person/basava",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/basava-vachanas-wikisource",
+     "loc": "revisions 298514, 299154 and 299471",
+     "url": "https://kn.wikisource.org/w/index.php?oldid=298514"
+    }
+   ],
+   "lic": "cc-by-sa",
+   "note": "CC BY-SA 4.0 (Wikisource); the work itself is in the public domain"
+  },
+  {
+   "id": "passage/mahadevi-without-fear",
+   "file": "texts/passages/mahadevi-without-fear.json",
+   "kind": "verse",
+   "label": "Akka Mahadevi, “I have no fear”",
+   "said": [
+    {
+     "k": "told",
+     "by": "tradition/lingayats",
+     "t": "Mahadevi left the palace and her marriage, gave her jewels away and walked out naked. Then she spoke these words.",
+     "s": 1
+    },
+    {
+     "k": "found",
+     "t": "The words stand in a work on her life by Harihara. A scholar did not find them in the printed collection of vachanas.",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "passage_of",
+     "work/vachanas",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "tradition/lingayats",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/ben-herut-early-vacanas",
+     "loc": "PDF p. 30",
+     "url": "https://nesarjournal.org/articles/ben-herut-early-traces/ben-herut-early-traces.pdf"
+    },
+    {
+     "id": "source/ben-herut-early-vacanas",
+     "loc": "PDF p. 29",
+     "url": "https://nesarjournal.org/articles/ben-herut-early-traces/ben-herut-early-traces.pdf"
+    },
+    {
+     "id": "source/ben-herut-early-vacanas",
+     "loc": "PDF p. 30",
+     "url": "https://nesarjournal.org/articles/ben-herut-early-traces/ben-herut-early-traces.pdf"
+    }
+   ],
+   "lic": "cc-by",
+   "note": "CC BY 4.0"
+  },
+  {
+   "id": "passage/tukaram-2",
+   "file": "texts/passages/tukaram-2.json",
+   "kind": "hymn",
+   "label": "Tukaram, second poem of his Gatha",
+   "rel": [
+    [
+     "passage_of",
+     "work/gatha-of-tukaram",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/tukaram-gatha-wikisource",
+     "loc": "poem 2",
+     "url": "https://mr.wikisource.org/w/index.php?oldid=156752"
+    }
+   ],
+   "lic": "cc-by-sa",
+   "note": "CC BY-SA 4.0 (Wikisource); the work itself is in the public domain"
+  },
+  {
+   "id": "passage/daiva-dasakam",
+   "file": "texts/passages/daiva-dasakam.json",
+   "kind": "prayer",
+   "label": "Daiva Dasakam",
+   "rel": [
+    [
+     "passage_of",
+     "work/daiva-dasakam",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/daiva-dasakam-wikisource",
+     "loc": "the ten verses",
+     "url": "https://ml.wikisource.org/w/index.php?oldid=215595"
+    }
+   ],
+   "lic": "cc-by-sa",
+   "note": "CC BY-SA 4.0 (Wikisource); the work itself is in the public domain"
+  },
+  {
+   "id": "passage/kabir-songs-1-2",
+   "file": "texts/passages/kabir-songs-1-2.json",
+   "kind": "verse",
+   "label": "Kabir, “I am beside thee”",
+   "rel": [
+    [
+     "passage_of",
+     "work/songs-of-kabir",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/songs-of-kabir",
+     "loc": "line 637 of the text file",
+     "url": "https://www.gutenberg.org/ebooks/6519"
+    }
+   ],
+   "lic": "pd",
+   "note": "Public domain in the USA (statement of Project Gutenberg)"
+  },
+  {
+   "id": "passage/ravidas-what-shall-i-offer",
+   "file": "texts/passages/ravidas-what-shall-i-offer.json",
+   "kind": "hymn",
+   "label": "Ravidas, a song on worship",
+   "rel": [
+    [
+     "related_to",
+     "person/ravidas",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/kavita-kaumudi-ravidas",
+     "loc": "page 53, song 5",
+     "url": "https://hi.wikisource.org/w/index.php?oldid=632632"
+    }
+   ],
+   "lic": "cc-by-sa",
+   "note": "CC BY-SA 4.0 (Wikisource); the work itself is in the public domain"
+  },
+  {
+   "id": "passage/mirabai-dwell-in-my-eyes",
+   "file": "texts/passages/mirabai-dwell-in-my-eyes.json",
+   "kind": "hymn",
+   "label": "Mirabai, a song to Krishna",
+   "rel": [
+    [
+     "related_to",
+     "person/mirabai",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/kavita-kaumudi-mirabai",
+     "loc": "page 125, song 6",
+     "url": "https://hi.wikisource.org/w/index.php?oldid=633286"
+    }
+   ],
+   "lic": "cc-by-sa",
+   "note": "CC BY-SA 4.0 (Wikisource); the work itself is in the public domain"
+  }
+ ]
+}

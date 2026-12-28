@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "id": "english-ganguli",
+ "lang": "en",
+ "dir": "ltr",
+ "edition": "The Mahabharata, Bhishma Parva, section XXXVI; Project Gutenberg 15475",
+ "translator": "Kisari Mohan Ganguli",
+ "lic": "pd",
+ "terms": "Public domain in the USA (statement of Project Gutenberg)",
+ "source": "source/ganguli-mahabharata-2",
+ "url": "https://www.gutenberg.org/ebooks/15475",
+ "from": {
+  "file": "texts/passages/bhagavad-gita-12-13.json",
+  "version": 1
+ },
+ "hash": "470e0aea80af2d46970ad11e9ef11d0c603606a10db7cd219d67338bad59fa55",
+ "lines": [
+  [
+   "12.13 to 12.20",
+   "He who hath no hatred for any creature, who is friendly and compassionate also, who is free from egoism, who hath no vanity, attachment, who is alike in pleasure and pain, who is forgiving, contented, always devoted, of subdued soul, firm of purpose, with heart and understanding fixed on me, even he is dear to me. He through whom the world is not troubled, (and) who is not troubled by the world, who is free from joy, wrath, fear and anxieties, even he is dear to me. That devotee of mine who is unconcerned, pure, diligent, unconnected (with worldly objects), and free from distress (of mind), and who renounceth every action (for fruit), even he is dear to me. He who hath no joy, no aversion, who neither grieveth nor desireth, who renounceth both good and evil, (and) who is full of faith in me, even he is dear to me. He who is alike to friend and foe, as also in honour and dishonour, who is alike in cold and heat, (and pleasure and pain), who is free from attachment, to whom censure and praise are equal, who is taciturn, who is contented with anything that cometh (to him), who is homeless, of steady mind and full of faith, even that man is dear to me. They who resort to this righteousness (leading to) immortality which hath been (already) declared,--those devotees full of faith and regarding me as the highest object (of their acquisition) are the dearest to me."
+  ]
+ ]
+}

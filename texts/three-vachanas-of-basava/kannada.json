@@ -1,0 +1,31 @@
+{
+ "v": 1,
+ "id": "kannada",
+ "lang": "kn",
+ "dir": "ltr",
+ "edition": "Three vachanas of Basava, Kannada Wikisource, revisions 298514, 299154, 299471",
+ "translator": null,
+ "lic": "cc-by-sa",
+ "terms": "CC BY-SA 4.0 (Wikisource); the work itself is in the public domain",
+ "source": "source/basava-vachanas-wikisource",
+ "url": "https://kn.wikisource.org/w/index.php?oldid=298514",
+ "from": {
+  "file": "texts/passages/three-vachanas-of-basava.json",
+  "version": 0
+ },
+ "hash": "81581cb260c134e7e11b8677b30c0d2a8d7746a647fe9c8ee8fe08f85781c395",
+ "lines": [
+  [
+   "1",
+   "ದಯವಿಲ್ಲದ ಧರ್ಮವಾವುದಯ್ಯಾ ?\nದಯವೇ ಬೇಕು ಸಕಲ ಪ್ರಾಣಿಗಳಲ್ಲಿಯೂ\nದಯವೇ ಧರ್ಮದ ಮೂಲವಯ್ಯಾ\nಕೂಡಲಸಂಗಯ್ಯನಂತಲ್ಲದೊಲ್ಲನಯ್ಯಾ"
+  ],
+  [
+   "2",
+   "ಉಳ್ಳವರು ಶಿವಾಲಯ ಮಾಡಿಹರು, ನಾನೇನ ಮಾಡುವೆ ಬಡವನಯ್ಯಾ. ಎನ್ನ ಕಾಲೇ ಕಂಬ, ದೇಹವೇ ದೇಗುಲ, ಶಿರ ಹೊನ್ನ ಕಲಶವಯ್ಯಾ. ಕೂಡಲಸಂಗಮದೇವಾ, ಕೇಳಯ್ಯಾ ಸ್ಥಾವರಕ್ಕಳಿವುಂಟು, ಜಂಗಮಕ್ಕಳಿವಿಲ್ಲ."
+  ],
+  [
+   "3",
+   "ಕಳಬೇಡ\nಕೊಲಬೇಡ\nಹುಸಿಯ ನುಡಿಯಲು ಬೇಡ\nಮುನಿಯಬೇಡ\nಅನ್ಯರಿಗೆ ಅಸಹ್ಯಪಡಬೇಡ\nತನ್ನ ಬಣ್ಣಿಸಬೇಡ\nಇದಿರ ಹಳಿಯಲು ಬೇಡ. ಇದೇ ಅಂತರಂಗಶುದ್ಧಿ\nಇದೇ ಬಹಿರಂಗಶುದ್ಧಿ ಇದೇ ನಮ್ಮ ಕೂಡಲಸಂಗಮದೇವರನೊಲಿಸುವ ಪರಿ."
+  ]
+ ]
+}

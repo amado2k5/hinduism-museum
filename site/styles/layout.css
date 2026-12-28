@@ -30,6 +30,8 @@ p, li { max-width: var(--measure); }
 :lang(sa) { font-family: "Tiro Devanagari Sanskrit", "Castoro", serif; line-height: 1.75; }
 [lang$="-Latn"] { font-family: var(--read); line-height: 1.6; }
 :lang(ta) { font-family: "Tiro Tamil", "Castoro", serif; line-height: 1.7; }
+:lang(kn) { font-family: "Noto Serif Kannada", "Castoro", serif; line-height: 1.7; }
+:lang(ml) { font-family: "Noto Serif Malayalam", "Castoro", serif; line-height: 1.7; }
 [lang$="-Latn"] { font-family: var(--read); line-height: 1.6; }
 
 /* ---- the head: one broad band, with the name, the field and the parts ---- */

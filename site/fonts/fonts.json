@@ -4,9 +4,9 @@
   "weight": "400 700",
   "style": "normal",
   "subset": "latin",
-  "file": "text/castoro-var-latin-0b2af4cd90.woff2",
-  "bytes": 28676,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00D6, U+00E1-00E2, U+00E4, U+00E9, U+00ED, U+00F1-00F3, U+00F6, U+00FA, U+00FC, U+0131, U+0325, U+2013-2014, U+2018-2019, U+201C-201D, U+2212",
+  "file": "text/castoro-var-latin-3a2cbf54d8.woff2",
+  "bytes": 28748,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00CD, U+00D3, U+00D6, U+00E1-00E2, U+00E4, U+00E9, U+00ED-00EE, U+00F1-00F3, U+00F6, U+00FA, U+00FC, U+0131, U+0325, U+2013-2014, U+2018-2019, U+201C-201D, U+2212",
   "scripts": [
    "latn"
   ],
@@ -19,9 +19,9 @@
   "weight": "400 700",
   "style": "normal",
   "subset": "latin-ext",
-  "file": "text/castoro-var-latin-ext-9a550c90ce.woff2",
-  "bytes": 7752,
-  "range": "U+0100-0101, U+0113, U+011F, U+012B, U+0130, U+0155, U+015A-015B, U+015E, U+016B, U+0301, U+0325, U+1E25, U+1E37, U+1E43, U+1E45, U+1E47, U+1E63, U+1E6D",
+  "file": "text/castoro-var-latin-ext-7b57ffe680.woff2",
+  "bytes": 7820,
+  "range": "U+0100-0101, U+0113, U+011F, U+012B, U+0130, U+0155, U+015A-015B, U+015E, U+016B, U+0301, U+0325, U+1E25, U+1E37, U+1E41, U+1E43, U+1E45, U+1E47, U+1E63, U+1E6D",
   "scripts": [
    "latn"
   ],
@@ -34,9 +34,9 @@
   "weight": "400 700",
   "style": "italic",
   "subset": "latin",
-  "file": "text/castoro-var-italic-latin-fb28b43c60.woff2",
-  "bytes": 29308,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00D6, U+00E1-00E2, U+00E4, U+00E9, U+00ED, U+00F1-00F3, U+00F6, U+00FA, U+00FC, U+0131, U+0325, U+2013-2014, U+2018-2019, U+201C-201D, U+2212",
+  "file": "text/castoro-var-italic-latin-a988358000.woff2",
+  "bytes": 29432,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00CD, U+00D3, U+00D6, U+00E1-00E2, U+00E4, U+00E9, U+00ED-00EE, U+00F1-00F3, U+00F6, U+00FA, U+00FC, U+0131, U+0325, U+2013-2014, U+2018-2019, U+201C-201D, U+2212",
   "scripts": [
    "latn"
   ],
@@ -49,9 +49,9 @@
   "weight": "400 700",
   "style": "italic",
   "subset": "latin-ext",
-  "file": "text/castoro-var-italic-latin-ext-d0f0d312d8.woff2",
-  "bytes": 8104,
-  "range": "U+0100-0101, U+0113, U+011F, U+012B, U+0130, U+0155, U+015A-015B, U+015E, U+016B, U+0301, U+0325, U+1E25, U+1E37, U+1E43, U+1E45, U+1E47, U+1E63, U+1E6D",
+  "file": "text/castoro-var-italic-latin-ext-94fb8f4bdc.woff2",
+  "bytes": 8184,
+  "range": "U+0100-0101, U+0113, U+011F, U+012B, U+0130, U+0155, U+015A-015B, U+015E, U+016B, U+0301, U+0325, U+1E25, U+1E37, U+1E41, U+1E43, U+1E45, U+1E47, U+1E63, U+1E6D",
   "scripts": [
    "latn"
   ],
@@ -64,9 +64,9 @@
   "weight": "400 700",
   "style": "normal",
   "subset": "latin",
-  "file": "text/anek-latin-var-latin-f8cca114b4.woff2",
-  "bytes": 27556,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00D6, U+00E1-00E2, U+00E4, U+00E9, U+00ED, U+00F1-00F3, U+00F6, U+00FA, U+00FC, U+0131, U+2013-2014, U+2018-2019, U+201C-201D, U+2212",
+  "file": "text/anek-latin-var-latin-afaa3e50fa.woff2",
+  "bytes": 27736,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00CD, U+00D3, U+00D6, U+00E1-00E2, U+00E4, U+00E9, U+00ED-00EE, U+00F1-00F3, U+00F6, U+00FA, U+00FC, U+0131, U+2013-2014, U+2018-2019, U+201C-201D, U+2212",
   "scripts": [
    "latn"
   ],
@@ -93,10 +93,26 @@
   "family": "Tiro Devanagari Sanskrit",
   "weight": "400",
   "style": "normal",
+  "subset": "latin",
+  "file": "text/tiro-devanagari-sanskrit-regular-latin-712d09dba7.woff2",
+  "bytes": 2816,
+  "range": "U+0020, U+002D",
+  "scripts": [
+   "arab",
+   "deva"
+  ],
+  "source": "de9cf4bd2bf8a592",
+  "licence": "text/OFL-tirodevanagarisanskrit.txt",
+  "copyright": "Copyright 2020 The Indigo Project Authors (https://github.com/TiroTypeworks/Indigo)"
+ },
+ {
+  "family": "Tiro Devanagari Sanskrit",
+  "weight": "400",
+  "style": "normal",
   "subset": "deva",
-  "file": "text/tiro-devanagari-sanskrit-regular-deva-edf6fb297c.woff2",
-  "bytes": 109024,
-  "range": "U+0020, U+0902-0903, U+0905-0907, U+0915, U+0917, U+0919-091C, U+091F, U+0924-0928, U+092A, U+092C-0930, U+0932-0933, U+0935-0939, U+093D-0943, U+0947-0948, U+094B, U+094D, U+0951-0952, U+0964, U+0969, U+200C-200D",
+  "file": "text/tiro-devanagari-sanskrit-regular-deva-663dcfd051.woff2",
+  "bytes": 145420,
+  "range": "U+0901-0903, U+0905-090A, U+090F, U+0915-0928, U+092A-0930, U+0932-0933, U+0935-0939, U+093C-0943, U+0947-0948, U+094B-094D, U+0950-0952, U+0964-0965, U+0969, U+200C-200D",
   "script": "deva",
   "scripts": [
    "arab",
@@ -110,10 +126,26 @@
   "family": "Tiro Tamil",
   "weight": "400",
   "style": "normal",
+  "subset": "latin",
+  "file": "text/tiro-tamil-regular-latin-094445bf93.woff2",
+  "bytes": 3004,
+  "range": "U+0020-0021, U+002C, U+003B",
+  "scripts": [
+   "arab",
+   "taml"
+  ],
+  "source": "9b3bbf0f4e1b4593",
+  "licence": "text/OFL-tirotamil.txt",
+  "copyright": "Copyright 2020 The Indigo Project Authors (https://github.com/TiroTypeworks/Indigo)"
+ },
+ {
+  "family": "Tiro Tamil",
+  "weight": "400",
+  "style": "normal",
   "subset": "taml",
-  "file": "text/tiro-tamil-regular-taml-d746409f7d.woff2",
-  "bytes": 19624,
-  "range": "U+0020, U+0B85-0B87, U+0B95, U+0B99-0B9A, U+0B9E-0B9F, U+0BA3-0BA4, U+0BA8-0BAA, U+0BAE-0BB0, U+0BB2-0BB5, U+0BB8, U+0BBE-0BC2, U+0BC6-0BC8, U+0BCA-0BCB, U+0BCD, U+200C-200D",
+  "file": "text/tiro-tamil-regular-taml-2d83f800a8.woff2",
+  "bytes": 21552,
+  "range": "U+0B85-0B87, U+0B89-0B8A, U+0B8E-0B90, U+0B93, U+0B95, U+0B99-0B9A, U+0B9E-0B9F, U+0BA3-0BA4, U+0BA8-0BAA, U+0BAE-0BB5, U+0BB8, U+0BBE-0BC2, U+0BC6-0BC8, U+0BCA-0BCB, U+0BCD, U+200C-200D",
   "script": "taml",
   "scripts": [
    "arab",
@@ -122,5 +154,67 @@
   "source": "9b3bbf0f4e1b4593",
   "licence": "text/OFL-tirotamil.txt",
   "copyright": "Copyright 2020 The Indigo Project Authors (https://github.com/TiroTypeworks/Indigo)"
+ },
+ {
+  "family": "Noto Serif Kannada",
+  "weight": "400",
+  "style": "normal",
+  "subset": "latin",
+  "file": "text/noto-serif-kannada-regular-latin-f0e2bd07ab.woff2",
+  "bytes": 928,
+  "range": "U+0020, U+002C, U+002E, U+003F",
+  "scripts": [
+   "knda"
+  ],
+  "source": "7f4fee82706256c9",
+  "licence": "text/OFL-notoserifkannada.txt",
+  "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/kannada)"
+ },
+ {
+  "family": "Noto Serif Kannada",
+  "weight": "400",
+  "style": "normal",
+  "subset": "knda",
+  "file": "text/noto-serif-kannada-regular-knda-489503611e.woff2",
+  "bytes": 15056,
+  "range": "U+0C82, U+0C85, U+0C87, U+0C89, U+0C8E, U+0C95, U+0C97, U+0C9C, U+0C9F, U+0CA1, U+0CA3-0CA8, U+0CAA, U+0CAC, U+0CAE-0CB0, U+0CB2-0CB3, U+0CB5-0CB6, U+0CB8-0CB9, U+0CBE-0CBF, U+0CC1-0CC2, U+0CC6-0CC7, U+0CCA, U+0CCD, U+0CD5, U+200C-200D",
+  "script": "knda",
+  "scripts": [
+   "knda"
+  ],
+  "source": "7f4fee82706256c9",
+  "licence": "text/OFL-notoserifkannada.txt",
+  "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/kannada)"
+ },
+ {
+  "family": "Noto Serif Malayalam",
+  "weight": "400",
+  "style": "normal",
+  "subset": "latin",
+  "file": "text/noto-serif-malayalam-regular-latin-61e60279e0.woff2",
+  "bytes": 824,
+  "range": "U+0020-0021, U+002C-002E, U+003B",
+  "scripts": [
+   "mlym"
+  ],
+  "source": "f9549050f9169094",
+  "licence": "text/OFL-notoserifmalayalam.txt",
+  "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/malayalam)"
+ },
+ {
+  "family": "Noto Serif Malayalam",
+  "weight": "400",
+  "style": "normal",
+  "subset": "mlym",
+  "file": "text/noto-serif-malayalam-regular-mlym-9a98b0c803.woff2",
+  "bytes": 11496,
+  "range": "U+0D02, U+0D05-0D06, U+0D12, U+0D15-0D17, U+0D19-0D1A, U+0D1C, U+0D1E-0D1F, U+0D23-0D24, U+0D26-0D28, U+0D2A, U+0D2C-0D35, U+0D37-0D39, U+0D3E-0D43, U+0D46-0D48, U+0D4A-0D4B, U+0D4D, U+0D7B-0D7E, U+200C-200D",
+  "script": "mlym",
+  "scripts": [
+   "mlym"
+  ],
+  "source": "f9549050f9169094",
+  "licence": "text/OFL-notoserifmalayalam.txt",
+  "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/malayalam)"
  }
 ]

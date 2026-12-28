@@ -82,6 +82,38 @@
     "taml"
    ],
    "licence": "OFL-tirotamil.txt"
+  },
+  {
+   "family": "Noto Serif Kannada",
+   "file": "NotoSerifKannada[wght].ttf",
+   "weight": "400",
+   "style": "normal",
+   "axes": {
+    "wght": 400
+   },
+   "regular": {
+    "wght": 400
+   },
+   "subsets": [
+    "knda"
+   ],
+   "licence": "OFL-notoserifkannada.txt"
+  },
+  {
+   "family": "Noto Serif Malayalam",
+   "file": "NotoSerifMalayalam[wght].ttf",
+   "weight": "400",
+   "style": "normal",
+   "axes": {
+    "wght": 400
+   },
+   "regular": {
+    "wght": 400
+   },
+   "subsets": [
+    "mlym"
+   ],
+   "licence": "OFL-notoserifmalayalam.txt"
   }
  ]
 }

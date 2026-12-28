@@ -35,12 +35,12 @@
    "no_second_source": 1
   },
   "passage": {
-   "records": 1,
-   "no_date": 1,
-   "no_place": 1,
-   "no_picture": 1,
+   "records": 14,
+   "no_date": 14,
+   "no_place": 13,
+   "no_picture": 14,
    "no_licence": 0,
-   "no_second_source": 1
+   "no_second_source": 11
   },
   "person": {
    "records": 36,
@@ -67,36 +67,36 @@
    "no_second_source": 0
   },
   "source": {
-   "records": 65,
-   "no_date": 65,
-   "no_place": 65,
-   "no_picture": 65,
+   "records": 82,
+   "no_date": 82,
+   "no_place": 82,
+   "no_picture": 82,
    "no_licence": 0,
-   "no_second_source": 65
+   "no_second_source": 82
   },
   "topic": {
-   "records": 3,
-   "no_date": 3,
+   "records": 4,
+   "no_date": 4,
    "no_place": 0,
-   "no_picture": 3,
+   "no_picture": 4,
    "no_licence": 0,
-   "no_second_source": 1
+   "no_second_source": 2
   },
   "tradition": {
    "records": 62,
    "no_date": 59,
-   "no_place": 9,
+   "no_place": 11,
    "no_picture": 62,
    "no_licence": 0,
    "no_second_source": 22
   },
   "work": {
-   "records": 1,
-   "no_date": 1,
-   "no_place": 1,
-   "no_picture": 1,
+   "records": 19,
+   "no_date": 18,
+   "no_place": 19,
+   "no_picture": 19,
    "no_licence": 0,
-   "no_second_source": 1
+   "no_second_source": 9
   }
  }
 }

@@ -1,0 +1,47 @@
+{
+ "v": 1,
+ "id": "sanskrit",
+ "lang": "sa",
+ "dir": "ltr",
+ "edition": "Yoga Sutra, book 1, Sanskrit Wikisource, revision 75719",
+ "translator": null,
+ "lic": "cc-by-sa",
+ "terms": "CC BY-SA 4.0 (Wikisource); the work itself is in the public domain",
+ "source": "source/yoga-sutra-wikisource",
+ "url": "https://sa.wikisource.org/w/index.php?oldid=75719",
+ "from": {
+  "file": "texts/passages/yoga-sutra-1-1.json",
+  "version": 0
+ },
+ "hash": "0ca3c0c46fac2f3ae4f0f92d18e3e97d35b74710ad4a6daf123fc86cd788ea0e",
+ "lines": [
+  [
+   "1.1",
+   "अथ योगानुशासनम्"
+  ],
+  [
+   "1.2",
+   "योगश्चित्तवृत्तिनिरोधः"
+  ],
+  [
+   "1.3",
+   "तदा द्रष्टुः स्वरूपेऽवस्थानम्"
+  ],
+  [
+   "1.4",
+   "वृत्तिसारूप्यं इतरत्र"
+  ],
+  [
+   "1.5",
+   "वृत्तयः पञ्चतय्यः क्लिष्टा अक्लिष्टाः"
+  ],
+  [
+   "1.6",
+   "प्रमाणविपर्ययविकल्पनिद्रास्मृतयः"
+  ],
+  [
+   "1.7",
+   "प्रत्यक्षानुमानागमाः प्रमाणानि"
+  ]
+ ]
+}

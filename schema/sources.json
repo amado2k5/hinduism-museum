@@ -545,6 +545,161 @@
    "label": "Kumaree Ramtahal and Marilyn Kumar, on Ramleela in Trinidad, 2016",
    "lic": "link-only",
    "url": "https://journals.sta.uwi.edu/ojs/index.php/clj/article/download/8861/7283/14110"
+  },
+  {
+   "id": "source/judgment-chandrakanth-2022",
+   "kind": "document",
+   "label": "Supreme Court of India, judgment in M. V. Chandrakanth v. Sangappa, 29 July 2022",
+   "lic": "link-only",
+   "url": "https://api.sci.gov.in/supremecourt/2021/12141/12141_2021_6_1502_36919_Judgement_29-Jul-2022.pdf"
+  },
+  {
+   "id": "source/ganguli-mahabharata-2",
+   "kind": "scripture",
+   "label": "The Mahabharata, books 4 to 7, translated by Kisari Mohan Ganguli",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/15475",
+   "publisher": "Project Gutenberg"
+  },
+  {
+   "id": "source/arnold-song-celestial",
+   "kind": "scripture",
+   "label": "The Song Celestial, or Bhagavad-Gita, translated by Edwin Arnold",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/2388",
+   "publisher": "Project Gutenberg"
+  },
+  {
+   "id": "source/paramananda-upanishads",
+   "kind": "scripture",
+   "label": "The Upanishads, translated by Swami Paramananda",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/3283",
+   "publisher": "Project Gutenberg"
+  },
+  {
+   "id": "source/johnston-yoga-sutras",
+   "kind": "scripture",
+   "label": "The Yoga Sutras of Patanjali, translated by Charles Johnston",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/2526",
+   "publisher": "Project Gutenberg"
+  },
+  {
+   "id": "source/ben-herut-early-vacanas",
+   "kind": "article",
+   "label": "Gil Ben-Herut, Early Traces of Vacanas in Kannada Literature, 2024",
+   "lic": "cc-by",
+   "url": "https://nesarjournal.org/articles/ben-herut-early-traces/ben-herut-early-traces.pdf",
+   "publisher": "New Explorations in South Asia Research"
+  },
+  {
+   "id": "source/ambedkar-writings-1",
+   "kind": "document",
+   "label": "B. R. Ambedkar, volume 1 of the Writings and Speeches",
+   "lic": "link-only",
+   "url": "https://www.mea.gov.in/images/CPV/Volume1.pdf"
+  },
+  {
+   "id": "source/tevaram-wikisource",
+   "kind": "scripture",
+   "label": "Tevaram 1.1, Tamil Wikisource",
+   "lic": "cc-by-sa",
+   "url": "https://ta.wikisource.org/w/index.php?oldid=956194",
+   "inside": [
+    "tradition/shaiva-siddhanta"
+   ],
+   "publisher": "Wikisource"
+  },
+  {
+   "id": "source/tiruppavai-wikisource",
+   "kind": "scripture",
+   "label": "Tiruppavai of Andal, Tamil Wikisource",
+   "lic": "cc-by-sa",
+   "url": "https://ta.wikisource.org/w/index.php?oldid=1526476",
+   "inside": [
+    "tradition/sri-vaishnavism"
+   ],
+   "publisher": "Wikisource"
+  },
+  {
+   "id": "source/bhagavad-gita-wikisource",
+   "kind": "scripture",
+   "label": "Bhagavad Gita, chapter of devotion, Sanskrit Wikisource",
+   "lic": "cc-by-sa",
+   "url": "https://sa.wikisource.org/w/index.php?oldid=333675",
+   "inside": [
+    "tradition/hinduism"
+   ],
+   "publisher": "Wikisource"
+  },
+  {
+   "id": "source/isha-upanishad-wikisource",
+   "kind": "scripture",
+   "label": "Isha Upanishad, Sanskrit Wikisource",
+   "lic": "cc-by-sa",
+   "url": "https://sa.wikisource.org/w/index.php?oldid=37761",
+   "inside": [
+    "tradition/hinduism"
+   ],
+   "publisher": "Wikisource"
+  },
+  {
+   "id": "source/yoga-sutra-wikisource",
+   "kind": "scripture",
+   "label": "Yoga Sutra, first book, Sanskrit Wikisource",
+   "lic": "cc-by-sa",
+   "url": "https://sa.wikisource.org/w/index.php?oldid=75719",
+   "inside": [
+    "tradition/hinduism"
+   ],
+   "publisher": "Wikisource"
+  },
+  {
+   "id": "source/basava-vachanas-wikisource",
+   "kind": "scripture",
+   "label": "Vachanas of Basava, Kannada Wikisource",
+   "lic": "cc-by-sa",
+   "url": "https://kn.wikisource.org/w/index.php?oldid=298514",
+   "inside": [
+    "tradition/lingayats"
+   ],
+   "publisher": "Wikisource"
+  },
+  {
+   "id": "source/tukaram-gatha-wikisource",
+   "kind": "scripture",
+   "label": "Gatha of Tukaram, Marathi Wikisource",
+   "lic": "cc-by-sa",
+   "url": "https://mr.wikisource.org/w/index.php?oldid=156752",
+   "inside": [
+    "tradition/varkari"
+   ],
+   "publisher": "Wikisource"
+  },
+  {
+   "id": "source/daiva-dasakam-wikisource",
+   "kind": "scripture",
+   "label": "Daiva Dasakam of Narayana Guru, Malayalam Wikisource",
+   "lic": "cc-by-sa",
+   "url": "https://ml.wikisource.org/w/index.php?oldid=215595",
+   "publisher": "Wikisource"
+  },
+  {
+   "id": "source/kavita-kaumudi-ravidas",
+   "kind": "scripture",
+   "label": "Kavita Kaumudi, part one, songs of Ravidas, Hindi Wikisource",
+   "lic": "cc-by-sa",
+   "url": "https://hi.wikisource.org/w/index.php?oldid=632632",
+   "publisher": "Wikisource"
+  },
+  {
+   "id": "source/kavita-kaumudi-mirabai",
+   "kind": "scripture",
+   "label": "Kavita Kaumudi, part one, songs of Mirabai, Hindi Wikisource",
+   "lic": "cc-by-sa",
+   "url": "https://hi.wikisource.org/w/index.php?oldid=633286",
+   "publisher": "Wikisource"
   }
  ]
 }

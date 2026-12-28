@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "id": "hindi",
+ "lang": "hi",
+ "dir": "ltr",
+ "edition": "Kavita Kaumudi, part 1, page read against the print, Hindi Wikisource, revision 633286",
+ "translator": null,
+ "lic": "cc-by-sa",
+ "terms": "CC BY-SA 4.0 (Wikisource); the work itself is in the public domain",
+ "source": "source/kavita-kaumudi-mirabai",
+ "url": "https://hi.wikisource.org/w/index.php?oldid=633286",
+ "from": {
+  "file": "texts/passages/mirabai-dwell-in-my-eyes.json",
+  "version": 0
+ },
+ "hash": "8d3ff8e8df693053e511af2ba5a09fbc231c386cb930334cb2eb11bffb45c2db",
+ "lines": [
+  [
+   "6",
+   "बसो मेरे नैनन में नन्दलाल।\nमोहनी मूरति साँवरि सूरति नैना बने बिसाल।\nअधर सुधा रस मुरली राजित उर बैजन्ती माल॥\nछुद्र घंटिका कटि तदि सोभित नूपुर सब्द रसाल।\nमीरा प्रभु संतन सुखदाई भक्त बछल गोपाल॥"
+  ]
+ ]
+}

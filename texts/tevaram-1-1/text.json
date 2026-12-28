@@ -1,0 +1,24 @@
+{
+ "v": 1,
+ "passage": "passage/tevaram-1-1",
+ "title": "Tevaram 1.1, verses 1 to 3",
+ "system": "book.hymn.verse",
+ "versions": [
+  "tamil",
+  "tamil-words-separated"
+ ],
+ "aligned": [
+  {
+   "versions": [
+    "tamil",
+    "tamil-words-separated"
+   ],
+   "why": "Both stand on one page, which counts them as the same three verses.",
+   "source": "source/tevaram-wikisource"
+  }
+ ],
+ "notes": [
+  "The page of Wikisource was not compared with a printed book.",
+  "The hymn has more verses. The museum has no open English translation yet."
+ ]
+}

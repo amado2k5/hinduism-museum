@@ -1,0 +1,24 @@
+{
+ "v": 1,
+ "passage": "passage/isha-upanishad",
+ "title": "Isha Upanishad",
+ "system": "The eighteen verses",
+ "versions": [
+  "sanskrit",
+  "english-paramananda"
+ ],
+ "aligned": [
+  {
+   "versions": [
+    "sanskrit",
+    "english-paramananda"
+   ],
+   "why": "Both editions number the same eighteen verses.",
+   "source": "source/isha-upanishad-wikisource"
+  }
+ ],
+ "notes": [
+  "The page of Wikisource was not compared with a printed book.",
+  "Swami Paramananda also prints a commentary. Only his translation stands here."
+ ]
+}
