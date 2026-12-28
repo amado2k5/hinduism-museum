@@ -76,3 +76,9 @@ The second reading covered the metadata in the passage packets. Codex checked th
 The three Kannada poems in the Basava passage each have a Wikisource revision. The first link used to stand for all three. I opened the three pages and compared the titles to the list used by the extract script. Each poem now has its own reference. [First](https://kn.wikisource.org/w/index.php?oldid=298514) [Second](https://kn.wikisource.org/w/index.php?oldid=299154) [Third](https://kn.wikisource.org/w/index.php?oldid=299471)
 
 The Daiva Dasakam and the Isha Upanishad each have a work and a passage. These have different IDs and different purposes. The source table names the terms of each edition. The version settings keep the public-domain texts apart from those under CC BY-SA. The article about Narayana Guru is a separate source. DOAJ provides catalogue data. The metadata licence does not cover the individual articles. Links to Ambedkar’s writings are references. Repeated source IDs with separate locators point to different places within an edition.
+
+## Subject entries · Gemini, 28 December 2026
+
+Gemini read the new entries against the attached abstracts and raised questions about the links. Codex compared the claims to the catalogue records and added sources where needed. The entries give examples from the studies. No person has checked them.
+
+The dance entry concerns Indian Americans. The study of Govardhan puja concerns villages near Udaipur. The article by the Saraga team supports its link to Indian music. The commentary by Pearson raises a different question about how representative the collection is.

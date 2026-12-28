@@ -8,7 +8,8 @@
   "selected-first": "first",
   "selected-objects": "objects",
   "selected-passages": "passages",
-  "selected-places": "places"
+  "selected-places": "places",
+  "selected-topics": "topics"
  },
  "heirs": {},
  "open": {}
