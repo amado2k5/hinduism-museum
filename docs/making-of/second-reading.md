@@ -68,3 +68,11 @@ Gemini checked nine packets against their internal source metadata. Codex compar
 The records for the Krishna sculpture, the earrings and the Ramayana pages give a parent accession and separately numbered parts. The parts now link to the larger object. The Met box and Cleveland stele have different holders and accessions. The three Harivamsa folios have individual accession numbers 28.63.1 to 28.63.3.
 
 The date wording for the linga 38246, stele 38143, lintel 38302, tambura 500758 and painting 37856 supports centuries, which now take priority over the catalogue’s numerical limits. The importer retains alternatives such as 1600s or 1700s in the date field. Uncertain names and places remain as the holder states them. The account of a transfer to Cleveland leaves the earlier history open where the catalogue does.
+
+## R-05 · Gemini, 28 December 2026
+
+The second reading covered the metadata in the passage packets. Codex checked the edition details and source locations.
+
+The three Kannada poems in the Basava passage each have a Wikisource revision. The first link used to stand for all three. I opened the three pages and compared the titles to the list used by the extract script. Each poem now has its own reference. [First](https://kn.wikisource.org/w/index.php?oldid=298514) [Second](https://kn.wikisource.org/w/index.php?oldid=299154) [Third](https://kn.wikisource.org/w/index.php?oldid=299471)
+
+The Daiva Dasakam and the Isha Upanishad each have a work and a passage. These have different IDs and different purposes. The source table names the terms of each edition. The version settings keep the public-domain texts apart from those under CC BY-SA. The article about Narayana Guru is a separate source. DOAJ provides catalogue data. The metadata licence does not cover the individual articles. Links to Ambedkar’s writings are references. Repeated source IDs with separate locators point to different places within an edition.

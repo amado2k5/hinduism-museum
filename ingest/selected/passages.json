@@ -1160,8 +1160,18 @@
    "src": [
     {
      "id": "source/basava-vachanas-wikisource",
-     "loc": "revisions 298514, 299154 and 299471",
+     "loc": "vachana 1, revision 298514",
      "url": "https://kn.wikisource.org/w/index.php?oldid=298514"
+    },
+    {
+     "id": "source/basava-vachanas-wikisource",
+     "loc": "vachana 2, revision 299154",
+     "url": "https://kn.wikisource.org/w/index.php?oldid=299154"
+    },
+    {
+     "id": "source/basava-vachanas-wikisource",
+     "loc": "vachana 3, revision 299471",
+     "url": "https://kn.wikisource.org/w/index.php?oldid=299471"
     }
    ],
    "lic": "cc-by-sa",
