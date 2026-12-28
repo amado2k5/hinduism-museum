@@ -102,6 +102,60 @@
      "loc": "Catrien Notermans, 2019, abstract of Prayers of Cowdung: Women Sculpturing Fertile Environments in Rural Rajasthan (India)"
     }
    ]
+  },
+  {
+   "id": "topic/small-temples-of-varanasi",
+   "label": "Small temples of Varanasi",
+   "kind": "history",
+   "file": "articles/doaj/hindu-pilgrimage.jsonl",
+   "tie": "Varanasi has many small public temples alongside its major pilgrimage sites.",
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "Christian Haskett, 2018, abstract of On Varanasi’s Tiny Temples",
+     "url": "https://doaj.org/article/0b171c8e36824ff48ec3b2ca11930436"
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "place/varanasi"
+    ]
+   ],
+   "said": [
+    {
+     "k": "found",
+     "t": "Christian Haskett surveyed the public temples of the city. He argues that attention to major pilgrimage sites has obscured the number and spread of very small temples.",
+     "s": 0
+    }
+   ]
+  },
+  {
+   "id": "topic/women-and-asceticism",
+   "label": "Women and asceticism in India",
+   "kind": "social",
+   "file": "articles/doaj/hindu-women-ascetics.jsonl",
+   "tie": "Women in India have followed paths of renunciation in the face of social barriers.",
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "Daniela Bevilacqua, 2017, abstract of Are women entitled to become ascetics? An historical and ethnographic glimpse on female asceticism in Hindu religions",
+     "url": "https://doaj.org/article/a9334b48165b424a84791f3ba32cadde"
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "place/india"
+    ]
+   ],
+   "said": [
+    {
+     "k": "found",
+     "t": "Daniela Bevilacqua compares attitudes in Brahmanic texts with historical and ethnographic examples. She describes women who practised in private and others who challenged social expectations openly.",
+     "s": 0
+    }
+   ]
   }
  ]
 }

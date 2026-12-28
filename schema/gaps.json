@@ -1112,7 +1112,10 @@
   {
    "id": "axis/practice/pilgrimage-varanasi-the-kumbh-mela-char-dham",
    "under": "Practice",
-   "name": "pilgrimage: Varanasi, the Kumbh Mela, Char Dham, Tirupati, Sabarimala, Pandharpur, Vaishno Devi"
+   "name": "pilgrimage: Varanasi, the Kumbh Mela, Char Dham, Tirupati, Sabarimala, Pandharpur, Vaishno Devi",
+   "has": [
+    "topic/small-temples-of-varanasi"
+   ]
   },
   {
    "id": "axis/practice/vows-and-fasting",
@@ -1125,7 +1128,10 @@
   {
    "id": "axis/practice/renunciation-women-ascetics",
    "under": "Practice",
-   "name": "renunciation, women ascetics"
+   "name": "renunciation, women ascetics",
+   "has": [
+    "topic/women-and-asceticism"
+   ]
   },
   {
    "id": "axis/practice/food-vegetarian-and-not",

@@ -82,3 +82,7 @@ The Daiva Dasakam and the Isha Upanishad each have a work and a passage. These h
 Gemini read the new entries against the attached abstracts and raised questions about the links. Codex compared the claims to the catalogue records and added sources where needed. The entries give examples from the studies. No person has checked them.
 
 The dance entry concerns Indian Americans. The study of Govardhan puja concerns villages near Udaipur. The article by the Saraga team supports its link to Indian music. The commentary by Pearson raises a different question about how representative the collection is.
+
+## Further subjects · Gemini, 28 December 2026
+
+The survey concerns Varanasi. The study of asceticism concerns India. The two place links use the places that the authors explicitly name.
