@@ -1085,7 +1085,10 @@
   {
    "id": "axis/practice/life-rites-samskara-from-birth-to-cremation",
    "under": "Practice",
-   "name": "life rites (samskara) from birth to cremation and after"
+   "name": "life rites (samskara) from birth to cremation and after",
+   "has": [
+    "topic/weddings-in-pokhara"
+   ]
   },
   {
    "id": "axis/practice/festivals-diwali-holi-navaratri-and-durga-puja",
@@ -1149,12 +1152,18 @@
   {
    "id": "axis/practice/kolam-and-rangoli",
    "under": "Practice",
-   "name": "kolam and rangoli"
+   "name": "kolam and rangoli",
+   "has": [
+    "topic/drawing-a-kolam"
+   ]
   },
   {
    "id": "axis/arts/temples-nagara-dravida-vesara-kerala-himalayan-balinese",
    "under": "Arts",
-   "name": "temples: Nagara, Dravida, Vesara, Kerala, Himalayan, Balinese, Khmer and modern"
+   "name": "temples: Nagara, Dravida, Vesara, Kerala, Himalayan, Balinese, Khmer and modern",
+   "has": [
+    "topic/temple-sound-at-hampi"
+   ]
   },
   {
    "id": "axis/arts/stone-and-bronze-images-from-chola-bronzes",
