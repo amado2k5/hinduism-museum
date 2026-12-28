@@ -11,13 +11,19 @@
   "terms": "Dates and calendar facts only. The almanac is cited."
  },
  "tested": [
-  "Five days compared with the Telugu lunar calendar in Apple Foundation at noon in India. All five lunar days agreed."
+  "Eight of ten dates agreed with the Telugu lunar calendar in Apple Foundation at noon in Asia/Kolkata. Two differed."
  ],
  "limits": [
   "These dates are for the places and communities named in the almanac. Other regions may count differently.",
-  "The other festival dates await an independent comparison."
+  "Ganesha Chaturthi and Diwali are omitted because the two sources gave different lunar days at noon. The table ends Durga Puja at Mahanavami. The almanac lists Vijaya Dasami separately for Bengal and Kerala."
  ],
  "days": [
+  {
+   "feast": "feast/onam",
+   "on": "2026-08-26",
+   "local": "Sravana Sukla Trayodasi",
+   "where": "India"
+  },
   {
    "feast": "feast/janmashtami",
    "on": "2026-09-04",
@@ -47,6 +53,18 @@
    "on": "2026-10-20",
    "local": "Asvina Sukla Navami",
    "where": "Bengal"
+  },
+  {
+   "feast": "feast/shivaratri",
+   "on": "2027-03-06",
+   "local": "Magha Krishna Trayodasi",
+   "where": "India"
+  },
+  {
+   "feast": "feast/holi",
+   "on": "2027-03-23",
+   "local": "Phalguna Krishna Pratipad",
+   "where": "India"
   }
  ]
 }

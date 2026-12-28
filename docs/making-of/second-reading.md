@@ -39,3 +39,24 @@ Gemini saw the packets, which did not print every line that carries a sentence. 
 | c13 | swaminarayan-tradition | Kept: Eliot has the birth, Ahmedabad and Wartal in the lines just before. The place now names all these lines. |
 | c14, c15 | varkari | Corrected: Dehu and Alandi now rest on the article on Tukaram, pages 6 and 2 of the pdf. |
 | c16 | village-goddesses | Corrected: the abstract speaks of the body as a field, not of the goddess and the fields. That part is gone. |
+
+
+## R-06, first packet
+
+Gemini reviewed the nine festival records and the supplied calendar on 27 December 2026. The report appeared in the chat. These notes record its questions and the checks that followed.
+
+The comparison used the published Rashtriya Panchang for Saka 1948 and the Telugu calendar in Apple Foundation, at 12 noon in the Asia/Kolkata time zone. I checked the festival rows and the daily lunar entries in the official PDF. The first table gave five dates. The comparison now covers ten dates, of which eight agreed.
+
+| Festival | Result |
+|---|---|
+| Janmashtami | Entry 37 gives 4 September 2026. The noon comparison gives lunar day 23 of month 5. |
+| Ganesha Chaturthi | Entry 41 gives 14 September. The almanac gives Tritiya until 07:07. The noon comparison still gives day 3. The date stays out of the table. |
+| Durga Puja | Entries 48–50 give 18–20 October. The noon comparison gives days 7–9 of month 7. The almanac names Bengal at the beginning and at Mahanavami. Entry 51 names Vijaya Dasami separately. |
+| Diwali | Entry 55 gives 8 November. The almanac gives Chaturdasi until 11:28. The noon comparison still gives day 29. The date stays out of the table. |
+| Onam | Entry 33 gives 26 August. The daily table names Kerala. The noon comparison agrees on day 13 of month 5. Added the date. |
+| Maha Shivaratri | Entry 81 gives 6 March 2027. The almanac gives Trayodasi until 12:04. The noon comparison agrees on day 28 of month 11. Added the date. |
+| Holi | Entry 86 gives 23 March 2027. The almanac gives Pratipad until 14:29. The noon comparison agrees on day 16 of month 12. Added the date. |
+| Navaratri | The daily entry for 11 October names the opening of the observance. The comparison gives day 1 of month 7. |
+| Nyepi | The Indonesian tourism ministry names the Balinese New Year and explains the day of silence. The Indian calendar does not cover it. |
+
+All four tradition links resolve. Each identifies an example of observance. The almanac and ministry pages are cited for facts. Further accounts of the festivals require sources from the communities that keep them.
