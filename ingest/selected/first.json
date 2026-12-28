@@ -199,7 +199,8 @@
    "names": [
     {
      "t": "பொங்கல்",
-     "lang": "ta"
+     "lang": "ta",
+     "s": 0
     }
    ],
    "src": [
@@ -207,6 +208,11 @@
      "id": "source/wikidata",
      "loc": "Q29271, revision 2579346201",
      "url": "https://www.wikidata.org/w/index.php?title=Q29271&oldid=2579346201"
+    },
+    {
+     "id": "source/rashtriya-panchang-2026-27",
+     "url": "https://packolkata.imd.gov.in/download.php?file=EnglishRP2627.zip",
+     "loc": "Principal festivals and anniversaries, entry 68"
     }
    ]
   },

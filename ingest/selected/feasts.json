@@ -1,0 +1,156 @@
+{
+ "v": 1,
+ "about": "Festival names and days, with their sources.",
+ "by": "Museum of Hinduism",
+ "model": "Codex",
+ "records": [
+  {
+   "id": "feast/janmashtami",
+   "kind": "feast",
+   "label": "Janmashtami",
+   "src": [
+    {
+     "id": "source/rashtriya-panchang-2026-27",
+     "url": "https://packolkata.imd.gov.in/download.php?file=EnglishRP2627.zip",
+     "loc": "Principal festivals and anniversaries, entry 37"
+    }
+   ],
+   "unfiled": "The almanac is cited for festival names and dates only."
+  },
+  {
+   "id": "feast/ganesha-chaturthi",
+   "kind": "feast",
+   "label": "Ganesha Chaturthi",
+   "src": [
+    {
+     "id": "source/rashtriya-panchang-2026-27",
+     "url": "https://packolkata.imd.gov.in/download.php?file=EnglishRP2627.zip",
+     "loc": "Principal festivals and anniversaries, entry 41"
+    }
+   ],
+   "unfiled": "The almanac is cited for festival names and dates only.",
+   "rel": [
+    [
+     "related_to",
+     "tradition/ganesha-worship-in-maharashtra"
+    ]
+   ]
+  },
+  {
+   "id": "feast/durga-puja",
+   "kind": "feast",
+   "label": "Durga Puja",
+   "src": [
+    {
+     "id": "source/rashtriya-panchang-2026-27",
+     "url": "https://packolkata.imd.gov.in/download.php?file=EnglishRP2627.zip",
+     "loc": "Principal festivals and anniversaries, entry 48 through 50"
+    }
+   ],
+   "unfiled": "The almanac is cited for festival names and dates only.",
+   "rel": [
+    [
+     "related_to",
+     "tradition/shaktas-of-bengal"
+    ]
+   ]
+  },
+  {
+   "id": "feast/diwali",
+   "kind": "feast",
+   "label": "Diwali",
+   "src": [
+    {
+     "id": "source/rashtriya-panchang-2026-27",
+     "url": "https://packolkata.imd.gov.in/download.php?file=EnglishRP2627.zip",
+     "loc": "Principal festivals and anniversaries, entry 55"
+    }
+   ],
+   "unfiled": "The almanac is cited for festival names and dates only."
+  },
+  {
+   "id": "feast/onam",
+   "kind": "feast",
+   "label": "Onam",
+   "src": [
+    {
+     "id": "source/rashtriya-panchang-2026-27",
+     "url": "https://packolkata.imd.gov.in/download.php?file=EnglishRP2627.zip",
+     "loc": "Principal festivals and anniversaries, entry 33"
+    }
+   ],
+   "unfiled": "The almanac is cited for festival names and dates only."
+  },
+  {
+   "id": "feast/shivaratri",
+   "kind": "feast",
+   "label": "Maha Shivaratri",
+   "src": [
+    {
+     "id": "source/rashtriya-panchang-2026-27",
+     "url": "https://packolkata.imd.gov.in/download.php?file=EnglishRP2627.zip",
+     "loc": "Principal festivals and anniversaries, entry 81"
+    }
+   ],
+   "unfiled": "The almanac is cited for festival names and dates only.",
+   "rel": [
+    [
+     "related_to",
+     "tradition/natha-yogis"
+    ]
+   ]
+  },
+  {
+   "id": "feast/holi",
+   "kind": "feast",
+   "label": "Holi",
+   "src": [
+    {
+     "id": "source/rashtriya-panchang-2026-27",
+     "url": "https://packolkata.imd.gov.in/download.php?file=EnglishRP2627.zip",
+     "loc": "Principal festivals and anniversaries, entry 86"
+    }
+   ],
+   "unfiled": "The almanac is cited for festival names and dates only."
+  },
+  {
+   "id": "feast/navaratri",
+   "kind": "feast",
+   "label": "Navaratri",
+   "src": [
+    {
+     "id": "source/rashtriya-panchang-2026-27",
+     "url": "https://packolkata.imd.gov.in/download.php?file=EnglishRP2627.zip",
+     "loc": "Daily table, 11 October 2026, Saradiya Navaratrambha"
+    }
+   ],
+   "unfiled": "The almanac is cited for festival names and dates only."
+  },
+  {
+   "id": "feast/nyepi",
+   "kind": "feast",
+   "label": "Nyepi",
+   "unfiled": "The ministry page is cited for the name and meaning of the day.",
+   "src": [
+    {
+     "id": "source/indonesia-travel-nyepi",
+     "url": "https://www.indonesia.travel/gb/en/travel-ideas/culture/nyepi-balis-new-years-day-of-complete-silence",
+     "loc": "Opening paragraph, on the Balinese Saka calendar"
+    }
+   ],
+   "said": [
+    {
+     "k": "record",
+     "s": 0,
+     "t": "Indonesia’s Ministry of Tourism describes Nyepi as the Balinese New Year, a day set aside for silence and meditation."
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/balinese-hinduism"
+    ]
+   ]
+  }
+ ]
+}
