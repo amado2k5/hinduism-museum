@@ -1,0 +1,1790 @@
+{
+ "v": 1,
+ "about": "Catalogue photographs with alt text from visual inspection. No person has checked these records.",
+ "by": "Codex",
+ "model": "Codex",
+ "records": [
+  {
+   "id": "media/cleveland-111811",
+   "kind": "photograph",
+   "label": "Nataraja, Shiva as the Lord of Dance",
+   "file": "images/museums/cleveland/111811.jpg",
+   "page": "https://clevelandart.org/art/1930.331",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1930.331",
+     "loc": "object 111811"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-113024",
+   "kind": "photograph",
+   "label": "Vasudeva - Vishnu - Narayana as Shridhara, one of the 24 forms of Vishnu",
+   "file": "images/museums/cleveland/113024.jpg",
+   "page": "https://clevelandart.org/art/1932.116",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1932.116",
+     "loc": "object 113024"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-114251",
+   "kind": "photograph",
+   "label": "Pages from Ramayana",
+   "file": "images/museums/cleveland/114251.jpg",
+   "page": "https://clevelandart.org/art/1933.492",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1933.492",
+     "loc": "object 114251"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/cleveland-114252",
+   "kind": "photograph",
+   "label": "Page from Ramayana",
+   "file": "images/museums/cleveland/114252.jpg",
+   "page": "https://clevelandart.org/art/1933.492.1",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1933.492.1",
+     "loc": "object 114252"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/cleveland-115988",
+   "kind": "photograph",
+   "label": "Krishna Awaiting Radha",
+   "file": "images/museums/cleveland/115988.jpg",
+   "page": "https://clevelandart.org/art/1936.685",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1936.685",
+     "loc": "object 115988"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-119692",
+   "kind": "photograph",
+   "label": "Head of Shiva",
+   "file": "images/museums/cleveland/119692.jpg",
+   "page": "https://clevelandart.org/art/1940.53",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1940.53",
+     "loc": "object 119692"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-120411",
+   "kind": "photograph",
+   "label": "Shiva",
+   "file": "images/museums/cleveland/120411.jpg",
+   "page": "https://clevelandart.org/art/1941.25",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1941.25",
+     "loc": "object 120411"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-122253",
+   "kind": "photograph",
+   "label": "Vishnu",
+   "file": "images/museums/cleveland/122253.jpg",
+   "page": "https://clevelandart.org/art/1942.562",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1942.562",
+     "loc": "object 122253"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-124773",
+   "kind": "photograph",
+   "label": "Pendant: Krishna as Shri Nathji",
+   "file": "images/museums/cleveland/124773.jpg",
+   "page": "https://clevelandart.org/art/1946.257",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1946.257",
+     "loc": "object 124773"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-130218",
+   "kind": "photograph",
+   "label": "Shiva and Devi on Gajasura's hide",
+   "file": "images/museums/cleveland/130218.jpg",
+   "page": "https://clevelandart.org/art/1952.587",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1952.587",
+     "loc": "object 130218"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-135272",
+   "kind": "photograph",
+   "label": "Eight Armed Shiva Dancing Between Two Pillars",
+   "file": "images/museums/cleveland/135272.jpg",
+   "page": "https://clevelandart.org/art/1958.288",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1958.288",
+     "loc": "object 135272"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-135713",
+   "kind": "photograph",
+   "label": "Ganesha",
+   "file": "images/museums/cleveland/135713.jpg",
+   "page": "https://clevelandart.org/art/1959.253",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1959.253",
+     "loc": "object 135713"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-135716",
+   "kind": "photograph",
+   "label": "Vishnu and Shri Supported by Garuda",
+   "file": "images/museums/cleveland/135716.jpg",
+   "page": "https://clevelandart.org/art/1959.256",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1959.256",
+     "loc": "object 135716"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-135942",
+   "kind": "photograph",
+   "label": "(Parvati) Devi",
+   "file": "images/museums/cleveland/135942.jpg",
+   "page": "https://clevelandart.org/art/1959.44",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1959.44",
+     "loc": "object 135942"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-137023",
+   "kind": "photograph",
+   "label": "Vishnu Riding on Garuda",
+   "file": "images/museums/cleveland/137023.jpg",
+   "page": "https://clevelandart.org/art/1961.46",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1961.46",
+     "loc": "object 137023"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-137128",
+   "kind": "photograph",
+   "label": "Dancing Ganesha",
+   "file": "images/museums/cleveland/137128.jpg",
+   "page": "https://clevelandart.org/art/1961.93",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1961.93",
+     "loc": "object 137128"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-138690",
+   "kind": "photograph",
+   "label": "Vishnu with Shri and Bhu",
+   "file": "images/museums/cleveland/138690.jpg",
+   "page": "https://clevelandart.org/art/1963.104",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1963.104",
+     "loc": "object 138690"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-141219",
+   "kind": "photograph",
+   "label": "Vishnu Attended by Chakrapurusa and Shankhapurusa",
+   "file": "images/museums/cleveland/141219.jpg",
+   "page": "https://clevelandart.org/art/1964.453",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1964.453",
+     "loc": "object 141219"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-141270",
+   "kind": "photograph",
+   "label": "Shiva and Parvati",
+   "file": "images/museums/cleveland/141270.jpg",
+   "page": "https://clevelandart.org/art/1964.50",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1964.50",
+     "loc": "object 141270"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-144279",
+   "kind": "photograph",
+   "label": "Trident with Shiva as Half-Woman (Ardhanarishvara)",
+   "file": "images/museums/cleveland/144279.jpg",
+   "page": "https://clevelandart.org/art/1969.117",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1969.117",
+     "loc": "object 144279"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-146973",
+   "kind": "photograph",
+   "label": "Maheshvara (Shiva) Standing on a Bull",
+   "file": "images/museums/cleveland/146973.jpg",
+   "page": "https://clevelandart.org/art/1972.363",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1972.363",
+     "loc": "object 146973"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-147166",
+   "kind": "photograph",
+   "label": "Krishna Lifting Mount Govardhan",
+   "file": "images/museums/cleveland/147166.jpg",
+   "page": "https://clevelandart.org/art/1973.106",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1973.106",
+     "loc": "object 147166"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-147449",
+   "kind": "photograph",
+   "label": "Yoga Narashimha, Vishnu in his Man-Lion Avatar",
+   "file": "images/museums/cleveland/147449.jpg",
+   "page": "https://clevelandart.org/art/1973.187",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1973.187",
+     "loc": "object 147449"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-147575",
+   "kind": "photograph",
+   "label": "One-Faced Linga (Ekamukhalinga)",
+   "file": "images/museums/cleveland/147575.jpg",
+   "page": "https://clevelandart.org/art/1973.73",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1973.73",
+     "loc": "object 147575"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-147577",
+   "kind": "photograph",
+   "label": "Plaque with Vishnu",
+   "file": "images/museums/cleveland/147577.jpg",
+   "page": "https://clevelandart.org/art/1973.75",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1973.75",
+     "loc": "object 147577"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-150996",
+   "kind": "photograph",
+   "label": "Durga Destroying the Buffalo Demon",
+   "file": "images/museums/cleveland/150996.jpg",
+   "page": "https://clevelandart.org/art/1982.45",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1982.45",
+     "loc": "object 150996"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-153386",
+   "kind": "photograph",
+   "label": "Male Fertility Divinity, Possibly Shiva",
+   "file": "images/museums/cleveland/153386.jpg",
+   "page": "https://clevelandart.org/art/1986.71",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1986.71",
+     "loc": "object 153386"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-153636",
+   "kind": "photograph",
+   "label": "Hindu God Krishna Talking to Elders",
+   "file": "images/museums/cleveland/153636.jpg",
+   "page": "https://clevelandart.org/art/1987.161",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1987.161",
+     "loc": "object 153636"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-153739",
+   "kind": "photograph",
+   "label": "Flying Hanuman",
+   "file": "images/museums/cleveland/153739.jpg",
+   "page": "https://clevelandart.org/art/1987.43",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1987.43",
+     "loc": "object 153739"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-153993",
+   "kind": "photograph",
+   "label": "Illustration of the Mahabharata",
+   "file": "images/museums/cleveland/153993.jpg",
+   "page": "https://clevelandart.org/art/1988.121",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1988.121",
+     "loc": "object 153993"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-154792",
+   "kind": "photograph",
+   "label": "Standing Vishnu with Attendants",
+   "file": "images/museums/cleveland/154792.jpg",
+   "page": "https://clevelandart.org/art/1989.368",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1989.368",
+     "loc": "object 154792"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-155866",
+   "kind": "photograph",
+   "label": "Hanuman",
+   "file": "images/museums/cleveland/155866.jpg",
+   "page": "https://clevelandart.org/art/1991.169",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1991.169",
+     "loc": "object 155866"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-159635",
+   "kind": "photograph",
+   "label": "Rumal with Rama and Krishna scenes",
+   "file": "images/museums/cleveland/159635.jpg",
+   "page": "https://clevelandart.org/art/1996.349",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1996.349",
+     "loc": "object 159635"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-162426",
+   "kind": "photograph",
+   "label": "Matsya, Fish Avatara of Vishnu",
+   "file": "images/museums/cleveland/162426.jpg",
+   "page": "https://clevelandart.org/art/2003.102",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/2003.102",
+     "loc": "object 162426"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-162857",
+   "kind": "photograph",
+   "label": "Krishna and Gopis",
+   "file": "images/museums/cleveland/162857.jpg",
+   "page": "https://clevelandart.org/art/2003.343",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/2003.343",
+     "loc": "object 162857"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-164467",
+   "kind": "photograph",
+   "label": "Shiva and Nandi",
+   "file": "images/museums/cleveland/164467.jpg",
+   "page": "https://clevelandart.org/art/2005.87",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/2005.87",
+     "loc": "object 164467"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-169268",
+   "kind": "photograph",
+   "label": "Varaha, Boar Incarnation of Vishnu",
+   "file": "images/museums/cleveland/169268.jpg",
+   "page": "https://clevelandart.org/art/2011.148",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/2011.148",
+     "loc": "object 169268"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-170075",
+   "kind": "photograph",
+   "label": "Head of a Follower of Shiva",
+   "file": "images/museums/cleveland/170075.jpg",
+   "page": "https://clevelandart.org/art/2012.294",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/2012.294",
+     "loc": "object 170075"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-170893",
+   "kind": "photograph",
+   "label": "Radha and Krishna meet in the forest during a storm",
+   "file": "images/museums/cleveland/170893.jpg",
+   "page": "https://clevelandart.org/art/2013.352",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/2013.352",
+     "loc": "object 170893"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-447779",
+   "kind": "photograph",
+   "label": "Shiva and His Followers Return to Mount Kailash (verso), from a Romance of Chandrabhanu and Lavanyavati of Upendra Bhanja (1670–1740)",
+   "file": "images/museums/cleveland/447779.jpg",
+   "page": "https://clevelandart.org/art/2018.175.b",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/2018.175.b",
+     "loc": "object 447779"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-454739",
+   "kind": "photograph",
+   "label": "Upper stele with hand for Krishna Lifting Mount Govardhan",
+   "file": "images/museums/cleveland/454739.jpg",
+   "page": "https://clevelandart.org/art/1973.106.b",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1973.106.b",
+     "loc": "object 454739"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-94681",
+   "kind": "photograph",
+   "label": "Pair of Deity Earrings with Vishnu on Garuda (front) and chepu (monster mask) (back)",
+   "file": "images/museums/cleveland/94681.jpg",
+   "page": "https://clevelandart.org/art/1915.338",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1915.338",
+     "loc": "object 94681"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-94682",
+   "kind": "photograph",
+   "label": "Deity Earring with Vishnu on Garuda (front) and chepu (monster mask) (back)",
+   "file": "images/museums/cleveland/94682.jpg",
+   "page": "https://clevelandart.org/art/1915.338.1",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1915.338.1",
+     "loc": "object 94682"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-94773",
+   "kind": "photograph",
+   "label": "Pendant with Four-armed Green Vishnu on a lotus with Nagas",
+   "file": "images/museums/cleveland/94773.jpg",
+   "page": "https://clevelandart.org/art/1915.340",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1915.340",
+     "loc": "object 94773"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-95449",
+   "kind": "photograph",
+   "label": "Pendant with Matsya (fish incarnation of Vishnu) defeating Hayagriva",
+   "file": "images/museums/cleveland/95449.jpg",
+   "page": "https://clevelandart.org/art/1916.119",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1916.119",
+     "loc": "object 95449"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-95470",
+   "kind": "photograph",
+   "label": "Rumal with Vishnu temple and subsidiary shrines",
+   "file": "images/museums/cleveland/95470.jpg",
+   "page": "https://clevelandart.org/art/1916.1208",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1916.1208",
+     "loc": "object 95470"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-96665",
+   "kind": "photograph",
+   "label": "Amulet in the Shape of a Pipal Leaf (Ficus religiosa) with Four-armed Dancing Shiva",
+   "file": "images/museums/cleveland/96665.jpg",
+   "page": "https://clevelandart.org/art/1916.396",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1916.396",
+     "loc": "object 96665"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-264539",
+   "kind": "photograph",
+   "label": "Four Hindu Women, One Seated in a Chair, Outdoors",
+   "file": "images/museums/met/264539.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/264539",
+   "credit": "Unknown — The Metropolitan Museum of Art — Gift of Matthew Dontzin, 1985",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/264539",
+     "loc": "object 264539"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-264550",
+   "kind": "photograph",
+   "label": "Two Hindu Women in Elaborate Jewelry, Before Studio Backdrop with Palm Trees",
+   "file": "images/museums/met/264550.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/264550",
+   "credit": "Unknown — The Metropolitan Museum of Art — Gift of Matthew Dontzin, 1985",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/264550",
+     "loc": "object 264550"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-266095",
+   "kind": "photograph",
+   "label": "Juggernaut Car, Madras",
+   "file": "images/museums/met/266095.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/266095",
+   "credit": "Frederick Fiebig — The Metropolitan Museum of Art — Purchase, Cynthia Hazen Polsky Gift and The Horace W. Goldsmith Foundation Gift through Joyce and Robert Menschel, 1989",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/266095",
+     "loc": "object 266095"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-327831",
+   "kind": "photograph",
+   "label": "Panel with the god Shiva/Oesho and worshiper",
+   "file": "images/museums/met/327831.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/327831",
+   "credit": "The Metropolitan Museum of Art — Purchase, Raymond and Beverly Sackler Gift, 2000",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/327831",
+     "loc": "object 327831"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-327832",
+   "kind": "photograph",
+   "label": "Panel fragment with the god Shiva/Oesho",
+   "file": "images/museums/met/327832.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/327832",
+   "credit": "The Metropolitan Museum of Art — Gift of Isao Kurita, 2000",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/327832",
+     "loc": "object 327832"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-37427",
+   "kind": "photograph",
+   "label": "Garuda finial",
+   "file": "images/museums/met/37427.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/37427",
+   "credit": "The Metropolitan Museum of Art — Gift of Evelyn Kossak, The Kronos Collections, 1986",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/37427",
+     "loc": "object 37427"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-37797",
+   "kind": "photograph",
+   "label": "Manuscript cover",
+   "file": "images/museums/met/37797.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/37797",
+   "credit": "The Metropolitan Museum of Art — Gift of Richard and Peggy Danziger, 1986",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/37797",
+     "loc": "object 37797"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-37815",
+   "kind": "photograph",
+   "label": "Page",
+   "file": "images/museums/met/37815.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/37815",
+   "credit": "The Metropolitan Museum of Art — Purchase, Cynthia Hazen Polsky Fund, 1990",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/37815",
+     "loc": "object 37815"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-37856",
+   "kind": "photograph",
+   "label": "Painting",
+   "file": "images/museums/met/37856.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/37856",
+   "credit": "The Metropolitan Museum of Art — Bequest of Cora Timken Burnett, 1956",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/37856",
+     "loc": "object 37856"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-37862",
+   "kind": "photograph",
+   "label": "Folio",
+   "file": "images/museums/met/37862.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/37862",
+   "credit": "The Metropolitan Museum of Art — Gift of Mr. and Mrs. Peter Findlay, 1977",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/37862",
+     "loc": "object 37862"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-38131",
+   "kind": "photograph",
+   "label": "Conch",
+   "file": "images/museums/met/38131.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/38131",
+   "credit": "The Metropolitan Museum of Art — Gift of Evelyn Kossak, The Kronos Collections, 1986",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/38131",
+     "loc": "object 38131"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-38136",
+   "kind": "photograph",
+   "label": "Figures",
+   "file": "images/museums/met/38136.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/38136",
+   "credit": "The Metropolitan Museum of Art — Gift of Doris Wiener, 1986",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/38136",
+     "loc": "object 38136"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-38137",
+   "kind": "photograph",
+   "label": "Carved pillar",
+   "file": "images/museums/met/38137.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/38137",
+   "credit": "The Metropolitan Museum of Art — Fletcher Fund, 1962",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/38137",
+     "loc": "object 38137"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-38143",
+   "kind": "photograph",
+   "label": "Stele",
+   "file": "images/museums/met/38143.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/38143",
+   "credit": "The Metropolitan Museum of Art — Bequest of Cora Timken Burnett, 1956",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/38143",
+     "loc": "object 38143"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-38174",
+   "kind": "photograph",
+   "label": "Statue",
+   "file": "images/museums/met/38174.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/38174",
+   "credit": "The Metropolitan Museum of Art — Gift of Evelyn Kossak, The Kronos Collections, 1994",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/38174",
+     "loc": "object 38174"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-38180",
+   "kind": "photograph",
+   "label": "Exercise weight",
+   "file": "images/museums/met/38180.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/38180",
+   "credit": "The Metropolitan Museum of Art — Samuel Eilenberg Collection, Gift of Samuel Eilenberg, 1987",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/38180",
+     "loc": "object 38180"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-38246",
+   "kind": "photograph",
+   "label": "Linga",
+   "file": "images/museums/met/38246.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/38246",
+   "credit": "The Metropolitan Museum of Art — Rogers Fund, 1980",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/38246",
+     "loc": "object 38246"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-38251",
+   "kind": "photograph",
+   "label": "Sculpture",
+   "file": "images/museums/met/38251.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/38251",
+   "credit": "The Metropolitan Museum of Art — Gift of Cynthia Hazen Polsky, 1986",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/38251",
+     "loc": "object 38251"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-38254",
+   "kind": "photograph",
+   "label": "Portable linga section",
+   "file": "images/museums/met/38254.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/38254",
+   "credit": "The Metropolitan Museum of Art — Samuel Eilenberg Collection, Gift of Samuel Eilenberg, 1987",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/38254",
+     "loc": "object 38254"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-38271",
+   "kind": "photograph",
+   "label": "Headless figure",
+   "file": "images/museums/met/38271.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/38271",
+   "credit": "The Metropolitan Museum of Art — Gift of Anita and Stanley Eisenberg, 1984",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/38271",
+     "loc": "object 38271"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-38302",
+   "kind": "photograph",
+   "label": "Lintel",
+   "file": "images/museums/met/38302.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/38302",
+   "credit": "The Metropolitan Museum of Art — Gift of Mr. and Mrs. Earl Morse, 1972",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/38302",
+     "loc": "object 38302"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-38532",
+   "kind": "photograph",
+   "label": "Water spout",
+   "file": "images/museums/met/38532.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/38532",
+   "credit": "The Metropolitan Museum of Art — Gift of Evelyn Kossak, The Kronos Collections, 1991",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/38532",
+     "loc": "object 38532"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-38538",
+   "kind": "photograph",
+   "label": "Head fragment",
+   "file": "images/museums/met/38538.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/38538",
+   "credit": "The Metropolitan Museum of Art — Gift of Cynthia Hazen Polsky, 1991",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/38538",
+     "loc": "object 38538"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-38539",
+   "kind": "photograph",
+   "label": "Plaque",
+   "file": "images/museums/met/38539.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/38539",
+   "credit": "The Metropolitan Museum of Art — Gift of Cynthia Hazen Polsky, 1991",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/38539",
+     "loc": "object 38539"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-38593",
+   "kind": "photograph",
+   "label": "Head",
+   "file": "images/museums/met/38593.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/38593",
+   "credit": "The Metropolitan Museum of Art — Purchase, Friends of Asian Art Gifts, 1993",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/38593",
+     "loc": "object 38593"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-38620",
+   "kind": "photograph",
+   "label": "Bust",
+   "file": "images/museums/met/38620.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/38620",
+   "credit": "The Metropolitan Museum of Art — Gift of Enid A. Haupt, 1993",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/38620",
+     "loc": "object 38620"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-38650",
+   "kind": "photograph",
+   "label": "Mold and impressions",
+   "file": "images/museums/met/38650.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/38650",
+   "credit": "The Metropolitan Museum of Art — Samuel Eilenberg Collection, Gift of Samuel Eilenberg, 1987",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/38650",
+     "loc": "object 38650"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-38800",
+   "kind": "photograph",
+   "label": "Relief",
+   "file": "images/museums/met/38800.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/38800",
+   "credit": "The Metropolitan Museum of Art — Rogers Fund, 1913",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/38800",
+     "loc": "object 38800"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-38905",
+   "kind": "photograph",
+   "label": "Ornament",
+   "file": "images/museums/met/38905.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/38905",
+   "credit": "The Metropolitan Museum of Art — Purchase, Friends of Asian Art Gifts, 1996",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/38905",
+     "loc": "object 38905"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-38930",
+   "kind": "photograph",
+   "label": "Statuette",
+   "file": "images/museums/met/38930.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/38930",
+   "credit": "The Metropolitan Museum of Art — Rogers Fund, 1978",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/38930",
+     "loc": "object 38930"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-39003",
+   "kind": "photograph",
+   "label": "Figurine",
+   "file": "images/museums/met/39003.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/39003",
+   "credit": "The Metropolitan Museum of Art — Samuel Eilenberg Collection, Gift of Samuel Eilenberg, 1987",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/39003",
+     "loc": "object 39003"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-39083",
+   "kind": "photograph",
+   "label": "Bell handle",
+   "file": "images/museums/met/39083.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/39083",
+   "credit": "The Metropolitan Museum of Art — Samuel Eilenberg Collection, Gift of Samuel Eilenberg, 1987",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/39083",
+     "loc": "object 39083"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-39170",
+   "kind": "photograph",
+   "label": "Group",
+   "file": "images/museums/met/39170.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/39170",
+   "credit": "The Metropolitan Museum of Art — Gift of Sherry and Lawrence Phillips, 1991",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/39170",
+     "loc": "object 39170"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-39325",
+   "kind": "photograph",
+   "label": "Figure",
+   "file": "images/museums/met/39325.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/39325",
+   "credit": "The Metropolitan Museum of Art — Bequest of Cora Timken Burnett, 1956",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/39325",
+     "loc": "object 39325"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-39359",
+   "kind": "photograph",
+   "label": "Linga cover",
+   "file": "images/museums/met/39359.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/39359",
+   "credit": "The Metropolitan Museum of Art — Anonymous Gift, 1986",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/39359",
+     "loc": "object 39359"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-39361",
+   "kind": "photograph",
+   "label": "Sword handle",
+   "file": "images/museums/met/39361.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/39361",
+   "credit": "The Metropolitan Museum of Art — Gift of Mr. and Mrs. Uzi Zucker, 1982",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/39361",
+     "loc": "object 39361"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-39365",
+   "kind": "photograph",
+   "label": "Relief plaque",
+   "file": "images/museums/met/39365.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/39365",
+   "credit": "The Metropolitan Museum of Art — Gift of Marie-Hélène and Guy Weill, 1986",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/39365",
+     "loc": "object 39365"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-39601",
+   "kind": "photograph",
+   "label": "Finial",
+   "file": "images/museums/met/39601.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/39601",
+   "credit": "The Metropolitan Museum of Art — Samuel Eilenberg Collection, Gift of Samuel Eilenberg, 1996",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/39601",
+     "loc": "object 39601"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-448183",
+   "kind": "photograph",
+   "label": "\"Krishna Holds Up Mount Govardhan to Shelter the Villagers of Braj\", Folio from a Harivamsa (The Legend of Hari (Krishna))",
+   "file": "images/museums/met/448183.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/448183",
+   "credit": "The Metropolitan Museum of Art — Purchase, Edward C. Moore Jr. Gift, 1928",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/448183",
+     "loc": "object 448183"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-448184",
+   "kind": "photograph",
+   "label": "\"Balarama and Krishna Fighting the Enemy\", Folio from a Harivamsa (The Legend of Hari (Krishna))",
+   "file": "images/museums/met/448184.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/448184",
+   "credit": "The Metropolitan Museum of Art — Purchase, Edward C. Moore Jr. Gift, 1928",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/448184",
+     "loc": "object 448184"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-448185",
+   "kind": "photograph",
+   "label": "\"Krishna and Balarma Fighting the Enemy\", Folio from a Harivamsa (The Legend of Hari (Krishna))",
+   "file": "images/museums/met/448185.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/448185",
+   "credit": "The Metropolitan Museum of Art — Purchase, Edward C. Moore Jr. Gift, 1928",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/448185",
+     "loc": "object 448185"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-451316",
+   "kind": "photograph",
+   "label": "\"Bhima Defeates Duryodhana\", Folio from a Razmnama",
+   "file": "images/museums/met/451316.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/451316",
+   "credit": "'Abd al-Rahim ibn Muhammad Bairam Khan Khan-i Khanan — The Metropolitan Museum of Art — Rogers Fund, 1955",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/451316",
+     "loc": "object 451316"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-451960",
+   "kind": "photograph",
+   "label": "\"King Sal Visits Kala Yavana\", Folio from a Harivamsa (Legend of Hari (Krishna))",
+   "file": "images/museums/met/451960.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/451960",
+   "credit": "The Metropolitan Museum of Art — Louis V. Bell Fund, 1967",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/451960",
+     "loc": "object 451960"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-454739",
+   "kind": "photograph",
+   "label": "Box",
+   "file": "images/museums/met/454739.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/454739",
+   "credit": "The Metropolitan Museum of Art — John Stewart Kennedy Fund, 1915",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/454739",
+     "loc": "object 454739"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-49738",
+   "kind": "photograph",
+   "label": "Rod Finial Clip",
+   "file": "images/museums/met/49738.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/49738",
+   "credit": "The Metropolitan Museum of Art — The Samuel Eilenberg-Jonathan P. Rosen Collection of Indonesian Gold, Bequest of Samuel Eilenberg and Gift of Jonathan P. Rosen, 1998",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/49738",
+     "loc": "object 49738"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-49739",
+   "kind": "photograph",
+   "label": "Finial Clip",
+   "file": "images/museums/met/49739.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/49739",
+   "credit": "The Metropolitan Museum of Art — The Samuel Eilenberg-Jonathan P. Rosen Collection of Indonesian Gold, Bequest of Samuel Eilenberg and Gift of Jonathan P. Rosen, 1998",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/49739",
+     "loc": "object 49739"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-49755",
+   "kind": "photograph",
+   "label": "Ear Ornament",
+   "file": "images/museums/met/49755.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/49755",
+   "credit": "The Metropolitan Museum of Art — The Samuel Eilenberg-Jonathan P. Rosen Collection of Indonesian Gold, Bequest of Samuel Eilenberg and Gift of Jonathan P. Rosen, 1998",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/49755",
+     "loc": "object 49755"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-500758",
+   "kind": "photograph",
+   "label": "Tambura",
+   "file": "images/museums/met/500758.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/500758",
+   "credit": "The Metropolitan Museum of Art — The Crosby Brown Collection of Musical Instruments, 1889",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/500758",
+     "loc": "object 500758"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-54489",
+   "kind": "photograph",
+   "label": "Mask",
+   "file": "images/museums/met/54489.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/54489",
+   "credit": "The Metropolitan Museum of Art — Gift of Donald and Polly Bruckmann, 2004",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/54489",
+     "loc": "object 54489"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-688471",
+   "kind": "photograph",
+   "label": "Print",
+   "file": "images/museums/met/688471.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/688471",
+   "credit": "The Metropolitan Museum of Art — Purchase, David E. Stutzman and John D. Lamb Gift, 2015",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/688471",
+     "loc": "object 688471"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-72701",
+   "kind": "photograph",
+   "label": "Book cover",
+   "file": "images/museums/met/72701.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/72701",
+   "credit": "The Metropolitan Museum of Art — Gift of Nancy Wiener Hamill, 2004",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/72701",
+     "loc": "object 72701"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-78257",
+   "kind": "photograph",
+   "label": "Chromolithograph",
+   "file": "images/museums/met/78257.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/78257",
+   "credit": "The Metropolitan Museum of Art — Purchase, Anonymous Gift, 2013",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/78257",
+     "loc": "object 78257"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  }
+ ]
+}
