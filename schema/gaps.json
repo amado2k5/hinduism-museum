@@ -810,7 +810,11 @@
   {
    "id": "axis/time/today",
    "under": "Time",
-   "name": "today"
+   "name": "today",
+   "has": [
+    "topic/prayer-languages-in-malaysia",
+    "topic/selfless-action-in-south-africa"
+   ]
   },
   {
    "id": "axis/regions/tamil-country",

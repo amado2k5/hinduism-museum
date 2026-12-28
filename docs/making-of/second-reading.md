@@ -106,3 +106,7 @@ Gemini distinguished a poet’s account from the campaign and a festival from th
 ## Calculating the panchanga · 28 December 2026
 
 Gemini examined the introduction and the daily entries in the Rashtriya Panchang. The first reading stopped at PDF page 91. Gemini read the rest of the text in sections through the closing matter, with the last three files resubmitted separately. The text extraction omits chart graphics. The account now specifies the sidereal longitudes and that the almanac gives ending times in Indian Standard Time. The calculation rules on pages v–vi are the basis for the entry.
+
+## today · 28 December 2026
+
+Gemini confirmed the interview sample and distinguished the South African authors’ philosophical proposal from observations in Malaysia. The entries preserve the limits of these two studies.

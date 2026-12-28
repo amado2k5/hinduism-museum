@@ -1,6 +1,6 @@
 {
  "v": 1,
- "about": "Subject entries based on journal abstracts. The statements are paraphrases. No person has checked them.",
+ "about": "Subject entries based on journal articles and their abstracts. The statements are paraphrases. No person has checked them.",
  "by": "Codex",
  "model": "Codex",
  "records": [
@@ -388,6 +388,48 @@
     }
    ],
    "unfiled": "The almanac is cited for its calculation rules. No table or wording is reproduced."
+  },
+  {
+   "id": "topic/prayer-languages-in-malaysia",
+   "label": "Languages of prayer among Sindhi Hindus in Malaysia",
+   "kind": "history",
+   "tie": "Maya Khemlani David and Ameer Ali examined the languages of prayer in interviews with eight Sindhi Hindu women in Malaysia.",
+   "src": [
+    {
+     "id": "source/article-5400daecfe00",
+     "loc": "method and discussion, pages 11 and 18–19",
+     "url": "https://doi.org/10.58921/sjl.v4i1.128"
+    }
+   ],
+   "said": [
+    {
+     "k": "found",
+     "t": "Older participants described using Sindhi and Hindi in group and household prayers. Younger participants often used English in private devotion. The authors also describe a combination of reading Sindhi scripture and keeping a journal in English.",
+     "s": 0
+    }
+   ],
+   "unfiled": "The study is cited by its DOI and section. No words or tables are copied."
+  },
+  {
+   "id": "topic/selfless-action-in-south-africa",
+   "label": "Selfless action and civic life in South Africa",
+   "kind": "history",
+   "tie": "Mathias Y. Shunmugam and Maniraj Sukdaven consider what Hindu teachings on action might contribute to civic life in South Africa.",
+   "src": [
+    {
+     "id": "source/article-3a3112649007",
+     "loc": "Conclusion, discussion of Nishkama Karma",
+     "url": "https://doi.org/10.4102/tv.v48i1.245"
+    }
+   ],
+   "said": [
+    {
+     "k": "found",
+     "t": "Drawing on three commentators on the Bhagavad Gita, the authors describe Nishkama Karma as acting for the good of others without seeking personal gain. They propose discussing this ideal in gatherings across religious communities as a way to encourage reflection on the effects of one’s actions.",
+     "s": 0
+    }
+   ],
+   "unfiled": "The study is cited by its DOI and section. No words or tables are copied."
   }
  ]
 }
