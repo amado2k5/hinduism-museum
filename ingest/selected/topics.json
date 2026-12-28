@@ -320,6 +320,48 @@
      "s": 0
     }
    ]
+  },
+  {
+   "id": "topic/acyutaraya-in-the-south",
+   "label": "A Vijayanagara campaign as pilgrimage",
+   "kind": "history",
+   "file": "articles/doaj/hindu-pilgrimage.jsonl",
+   "tie": "A poet’s account of the southern campaign of the Vijayanagara ruler Acyutarāya describes a route through sacred places.",
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "Lidia Sudyka, 2013, abstract of A War Expedition or a Pilgrimage? Acyutarāya’s Southern Campaign as Depicted in the Acyutarāyābhyudaya",
+     "url": "https://doaj.org/article/4aed8d06c2e34cfc9f79c8a84028c621"
+    }
+   ],
+   "said": [
+    {
+     "k": "found",
+     "t": "Lidia Sudyka reads Rājanātha Ḍiṇḍima’s account as a pilgrimage. She notes that literature and inscriptions record visits to temples before battles and offerings after victories. In this account the reader follows the ruler through the sacred geography of southern India while the battles recede from view.",
+     "s": 0
+    }
+   ]
+  },
+  {
+   "id": "topic/shivaji-jayanti-in-pune",
+   "label": "The 2020 Shivaji festival in Pune",
+   "kind": "history",
+   "file": "articles/doaj/hindu-nationalism.jsonl",
+   "tie": "A public festival in Pune in 2020 celebrated the Maratha ruler Shivaji.",
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "Borayin Larios, 2021, abstract of Birthday Party in Saffron – Pune’s Śivājī Jayantī  Celebration in 2020",
+     "url": "https://doaj.org/article/00786b5755ca4a898a888f2e0c44eaf2"
+    }
+   ],
+   "said": [
+    {
+     "k": "found",
+     "t": "In a photo essay, Borayin Larios examines how participants used public spaces and symbols to express Hindu identity. He considers how photographs frame a moment and how the circulation of images shapes the way participants understand their identity. Larios argues that the pride expressed at the festival can encourage collective action and sometimes violence.",
+     "s": 0
+    }
+   ]
   }
  ]
 }
