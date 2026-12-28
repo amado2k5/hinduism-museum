@@ -765,7 +765,11 @@
   {
    "id": "axis/time/the-marathas-and-vijayanagara",
    "under": "Time",
-   "name": "the Marathas and Vijayanagara"
+   "name": "the Marathas and Vijayanagara",
+   "has": [
+    "topic/acyutaraya-in-the-south",
+    "topic/shivaji-jayanti-in-pune"
+   ]
   },
   {
    "id": "axis/time/colonial-rule-census-and-law",

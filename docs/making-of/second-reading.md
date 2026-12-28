@@ -98,3 +98,7 @@ The note on Urdu distinguishes the experiences of scholars on the two sides of P
 ## The Rig Veda and the Indus cities · 28 December 2026
 
 Gemini flagged the broad attribution to archaeologists and readers. The entry now names Bhan and the claim he disputes.
+
+## The Marathas and Vijayanagara · 28 December 2026
+
+Gemini distinguished a poet’s account from the campaign and a festival from the reign of Shivaji. The entries now specify the 2020 festival and attribute the interpretation of collective action to the photographer.
