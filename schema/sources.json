@@ -700,6 +700,22 @@
    "lic": "cc-by-sa",
    "url": "https://hi.wikisource.org/w/index.php?oldid=633286",
    "publisher": "Wikisource"
+  },
+  {
+   "id": "source/rashtriya-panchang-2026-27",
+   "kind": "document",
+   "label": "Rashtriya Panchang, Saka year 1948, festival tables",
+   "lic": "link-only",
+   "url": "https://packolkata.imd.gov.in/download.php?file=EnglishRP2627.zip",
+   "publisher": "Positional Astronomy Centre, India Meteorological Department"
+  },
+  {
+   "id": "source/indonesia-travel-nyepi",
+   "kind": "web-page",
+   "label": "Nyepi, the Balinese New Year",
+   "lic": "link-only",
+   "url": "https://www.indonesia.travel/gb/en/travel-ideas/culture/nyepi-balis-new-years-day-of-complete-silence",
+   "publisher": "Ministry of Tourism, Republic of Indonesia"
   }
  ]
 }

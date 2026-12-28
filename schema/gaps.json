@@ -1082,7 +1082,19 @@
   {
    "id": "axis/practice/festivals-diwali-holi-navaratri-and-durga-puja",
    "under": "Practice",
-   "name": "festivals: Diwali, Holi, Navaratri and Durga Puja, Ganesh Chaturthi, Pongal, Onam, Shivaratri, Janmashtami, Nyepi"
+   "name": "festivals: Diwali, Holi, Navaratri and Durga Puja, Ganesh Chaturthi, Pongal, Onam, Shivaratri, Janmashtami, Nyepi",
+   "has": [
+    "feast/janmashtami",
+    "feast/ganesha-chaturthi",
+    "feast/durga-puja",
+    "feast/diwali",
+    "feast/onam",
+    "feast/shivaratri",
+    "feast/holi",
+    "feast/navaratri",
+    "feast/nyepi",
+    "feast/pongal"
+   ]
   },
   {
    "id": "axis/practice/the-calendars-panchanga-and-their-computation",

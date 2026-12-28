@@ -4,6 +4,7 @@
  "shards": {
   "schema": "base",
   "selected-communities": "communities",
+  "selected-feasts": "feasts",
   "selected-first": "first",
   "selected-passages": "passages",
   "selected-places": "places"

@@ -1,0 +1,52 @@
+{
+ "v": 1,
+ "id": "rashtriya-panchang",
+ "calendar": "shaka",
+ "title": "Festival days in the 1948 Saka year",
+ "source": "source/rashtriya-panchang-2026-27",
+ "rule": "The dates follow the published festival entries and the lunar day in the daily table of the Rashtriya Panchang.",
+ "maker": {
+  "name": "Positional Astronomy Centre, India Meteorological Department",
+  "url": "https://packolkata.imd.gov.in/download.php?file=EnglishRP2627.zip",
+  "terms": "Dates and calendar facts only. The almanac is cited."
+ },
+ "tested": [
+  "Five days compared with the Telugu lunar calendar in Apple Foundation at noon in India. All five lunar days agreed."
+ ],
+ "limits": [
+  "These dates are for the places and communities named in the almanac. Other regions may count differently.",
+  "The other festival dates await an independent comparison."
+ ],
+ "days": [
+  {
+   "feast": "feast/janmashtami",
+   "on": "2026-09-04",
+   "local": "Sravana Krishna Ashtami",
+   "where": "India"
+  },
+  {
+   "feast": "feast/navaratri",
+   "on": "2026-10-11",
+   "local": "Asvina Sukla Pratipad",
+   "where": "India"
+  },
+  {
+   "feast": "feast/durga-puja",
+   "on": "2026-10-18",
+   "local": "Asvina Sukla Saptami",
+   "where": "Bengal"
+  },
+  {
+   "feast": "feast/durga-puja",
+   "on": "2026-10-19",
+   "local": "Asvina Sukla Ashtami",
+   "where": "Bengal"
+  },
+  {
+   "feast": "feast/durga-puja",
+   "on": "2026-10-20",
+   "local": "Asvina Sukla Navami",
+   "where": "Bengal"
+  }
+ ]
+}

@@ -29,6 +29,12 @@
    "run": "selected",
    "stage": "library",
    "list": "passages"
+  },
+  {
+   "name": "feasts",
+   "run": "selected",
+   "stage": "library",
+   "list": "feasts"
   }
  ]
 }

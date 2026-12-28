@@ -1,7 +1,7 @@
 {
  "about": "Written by \"museum graph:plan\": what of the records goes into the graph database, in the order of schema/graph.json, and what is left out (docs/engineering/05-graph.md).",
  "museum": "hinduism",
- "rev": "2ae3e83712725d09",
+ "rev": "0efac4d160294c59",
  "limits": {
   "nodes": 200000,
   "relationships": 400000,
@@ -11,16 +11,16 @@
   "nodes": 170000,
   "relationships": 340000
  },
- "records": 312,
- "nodes": 229,
- "relationships": 318,
+ "records": 323,
+ "nodes": 238,
+ "relationships": 322,
  "used_percent": {
-  "nodes": 0.11,
+  "nodes": 0.12,
   "relationships": 0.08
  },
  "labels": {
   "Event": 1,
-  "Feast": 1,
+  "Feast": 10,
   "Object": 1,
   "Passage": 14,
   "Person": 36,
@@ -44,7 +44,7 @@
   "PARTED_FROM": 2,
   "PART_OF": 8,
   "PASSAGE_OF": 12,
-  "RELATED_TO": 109,
+  "RELATED_TO": 113,
   "SEAT_AT": 15,
   "STUDENT_OF": 2,
   "TEACHER_OF": 1,
@@ -55,8 +55,8 @@
  "steps": [
   {
    "name": "traditions, texts and feasts",
-   "records": 97,
-   "loaded": 97,
+   "records": 106,
+   "loaded": 106,
    "left_out": 0
   },
   {
@@ -80,7 +80,7 @@
  ],
  "left_out": {
   "never": {
-   "source": 82
+   "source": 84
   },
   "no_step": 1,
   "cut": 0,
