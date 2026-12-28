@@ -742,6 +742,22 @@
    "lic": "link-only",
    "url": "https://doi.org/10.4102/tv.v48i1.245",
    "publisher": "Theologia Viatorum"
+  },
+  {
+   "id": "source/unesco-moenjodaro",
+   "kind": "reference",
+   "label": "Archaeological Ruins at Moenjodaro",
+   "url": "https://whc.unesco.org/en/list/138/",
+   "lic": "read-only",
+   "publisher": "UNESCO World Heritage Centre"
+  },
+  {
+   "id": "source/unesco-dholavira",
+   "kind": "reference",
+   "label": "Dholavira, a Harappan City",
+   "url": "https://whc.unesco.org/en/list/1645/",
+   "lic": "read-only",
+   "publisher": "UNESCO World Heritage Centre"
   }
  ]
 }

@@ -430,6 +430,42 @@
     }
    ],
    "unfiled": "The study is cited by its DOI and section. No words or tables are copied."
+  },
+  {
+   "id": "topic/the-indus-cities",
+   "label": "Two cities of the Indus civilisation",
+   "kind": "history",
+   "unfiled": "The two World Heritage listings are cited by section. The museum uses its own words.",
+   "tie": "These cities are part of the archaeological record used in debates about the early history of Hindu traditions.",
+   "x": {
+    "s": {
+     "tie": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/unesco-moenjodaro",
+     "loc": "Outstanding Universal Value, brief synthesis",
+     "url": "https://whc.unesco.org/en/list/138/"
+    },
+    {
+     "id": "source/unesco-dholavira",
+     "loc": "Outstanding Universal Value, brief synthesis",
+     "url": "https://whc.unesco.org/en/list/1645/"
+    }
+   ],
+   "said": [
+    {
+     "k": "found",
+     "s": 0,
+     "t": "The lower city of Moenjodaro had streets crossing at right angles and a drainage system. A Buddhist stupa stood above the older ruins in the western citadel."
+    },
+    {
+     "k": "found",
+     "s": 1,
+     "t": "Dholavira had reservoirs, bead workshops and a cemetery west of the city. The surviving structures do not by themselves establish which rites the inhabitants practised."
+    }
+   ]
   }
  ]
 }

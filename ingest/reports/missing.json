@@ -75,18 +75,18 @@
    "no_second_source": 0
   },
   "source": {
-   "records": 87,
-   "no_date": 87,
-   "no_place": 87,
-   "no_picture": 87,
+   "records": 89,
+   "no_date": 89,
+   "no_place": 89,
+   "no_picture": 89,
    "no_licence": 0,
-   "no_second_source": 87
+   "no_second_source": 89
   },
   "topic": {
-   "records": 20,
-   "no_date": 20,
-   "no_place": 7,
-   "no_picture": 20,
+   "records": 21,
+   "no_date": 21,
+   "no_place": 8,
+   "no_picture": 21,
    "no_licence": 0,
    "no_second_source": 18
   },

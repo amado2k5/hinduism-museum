@@ -110,3 +110,7 @@ Gemini examined the introduction and the daily entries in the Rashtriya Panchang
 ## today · 28 December 2026
 
 Gemini confirmed the interview sample and distinguished the South African authors’ philosophical proposal from observations in Malaysia. The entries preserve the limits of these two studies.
+
+## The Indus cities · 28 December 2026
+
+Gemini read the two complete UNESCO listings. It flagged the conflicting descriptions of fired and unfired bricks at Moenjodaro and the interpretation of the memorials at Dholavira. I kept the later stupa separate from the early settlement and attributed the interpretation of the cemetery to the listing.
