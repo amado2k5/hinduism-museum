@@ -64,21 +64,27 @@ records.append({'id':'feast/nyepi','kind':'feast','label':'Nyepi','unfiled':'The
 # The published day must agree with the independent month and lunar day.
 # For Navaratri, the opening day comes from the daily entry, not the summary.
 checks = [
+    ('onam',days[33]['date'],'1948-5-13','Sravana Sukla Trayodasi'),
     ('janmashtami',days[37]['date'],'1948-5-23','Sravana Krishna Ashtami'),
     ('navaratri','2026-10-11','1948-7-1','Asvina Sukla Pratipad'),
     ('durga-puja',days[48]['date'],'1948-7-7','Asvina Sukla Saptami'),
     ('durga-puja',days[49]['date'],'1948-7-8','Asvina Sukla Ashtami'),
     ('durga-puja',days[50]['date'],'1948-7-9','Asvina Sukla Navami'),
+    ('shivaratri',days[81]['date'],'1948-11-28','Magha Krishna Trayodasi'),
+    ('holi',days[86]['date'],'1948-12-16','Phalguna Krishna Pratipad'),
 ]
 for _,date,expected,_ in checks:
     if comparison[date]!=expected:
         raise ValueError(date)
+for index, expected in [(41, '1948-6-4'), (55, '1948-7-30')]:
+    if comparison[days[index]['date']] == expected:
+        raise ValueError('Recheck the omitted date and the comparison count')
 table = {'v':1,'id':'rashtriya-panchang','calendar':'shaka','title':'Festival days in the 1948 Saka year',
          'source':book,'rule':'The dates follow the published festival entries and the lunar day in the daily table of the Rashtriya Panchang.',
          'maker':{'name':'Positional Astronomy Centre, India Meteorological Department','url':url,'terms':'Dates and calendar facts only. The almanac is cited.'},
-         'tested':['Five days compared with the Telugu lunar calendar in Apple Foundation at noon in India. All five lunar days agreed.'],
+         'tested':['Eight of ten dates agreed with the Telugu lunar calendar in Apple Foundation at noon in Asia/Kolkata. Two differed.'],
          'limits':['These dates are for the places and communities named in the almanac. Other regions may count differently.',
-                   'The other festival dates await an independent comparison.'],
+                   'Ganesha Chaturthi and Diwali are omitted because the two sources gave different lunar days at noon. The table ends Durga Puja at Mahanavami. The almanac lists Vijaya Dasami separately for Bengal and Kerala.'],
          'days':[{'feast':'feast/'+slug,'on':date,'local':local,'where':'Bengal' if slug=='durga-puja' else 'India'} for slug,date,_,local in checks]}
 (ROOT/'calendars').mkdir(exist_ok=True)
 update(ROOT/'calendars/rashtriya-panchang.json',table)
