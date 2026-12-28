@@ -716,6 +716,14 @@
    "lic": "link-only",
    "url": "https://www.indonesia.travel/gb/en/travel-ideas/culture/nyepi-balis-new-years-day-of-complete-silence",
    "publisher": "Ministry of Tourism, Republic of Indonesia"
+  },
+  {
+   "id": "source/met-open-access",
+   "kind": "museum-collection",
+   "label": "The Metropolitan Museum of Art, Open Access data",
+   "lic": "cc0",
+   "url": "https://github.com/metmuseum/openaccess",
+   "publisher": "The Metropolitan Museum of Art"
   }
  ]
 }

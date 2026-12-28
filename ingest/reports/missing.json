@@ -19,20 +19,20 @@
    "no_second_source": 9
   },
   "holder": {
-   "records": 1,
-   "no_date": 1,
-   "no_place": 1,
-   "no_picture": 1,
+   "records": 2,
+   "no_date": 2,
+   "no_place": 2,
+   "no_picture": 2,
    "no_licence": 0,
-   "no_second_source": 1
+   "no_second_source": 2
   },
   "object": {
-   "records": 1,
+   "records": 101,
    "no_date": 0,
-   "no_place": 1,
-   "no_picture": 1,
+   "no_place": 101,
+   "no_picture": 101,
    "no_licence": 0,
-   "no_second_source": 1
+   "no_second_source": 101
   },
   "passage": {
    "records": 14,
@@ -67,12 +67,12 @@
    "no_second_source": 0
   },
   "source": {
-   "records": 84,
-   "no_date": 84,
-   "no_place": 84,
-   "no_picture": 84,
+   "records": 85,
+   "no_date": 85,
+   "no_place": 85,
+   "no_picture": 85,
    "no_licence": 0,
-   "no_second_source": 84
+   "no_second_source": 85
   },
   "topic": {
    "records": 4,
