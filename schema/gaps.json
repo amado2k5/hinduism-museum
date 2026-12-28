@@ -703,7 +703,10 @@
   {
    "id": "axis/time/the-indus-cities-what-is-known-and",
    "under": "Time",
-   "name": "the Indus cities (what is known and what is only guessed)"
+   "name": "the Indus cities (what is known and what is only guessed)",
+   "has": [
+    "topic/the-indus-cities"
+   ]
   },
   {
    "id": "axis/time/the-vedic-age-with-the-debates-about",
