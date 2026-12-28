@@ -708,7 +708,10 @@
   {
    "id": "axis/time/the-vedic-age-with-the-debates-about",
    "under": "Time",
-   "name": "the Vedic age, with the debates about origins labelled"
+   "name": "the Vedic age, with the debates about origins labelled",
+   "has": [
+    "topic/the-rig-veda-and-the-indus-cities"
+   ]
   },
   {
    "id": "axis/time/the-upanishads-and-the-renouncers",
