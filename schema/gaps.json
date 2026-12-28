@@ -790,7 +790,10 @@
   {
    "id": "axis/time/partition",
    "under": "Time",
-   "name": "Partition"
+   "name": "Partition",
+   "has": [
+    "topic/urdu-studies-after-partition"
+   ]
   },
   {
    "id": "axis/time/the-republic",
@@ -1139,7 +1142,10 @@
   {
    "id": "axis/practice/food-vegetarian-and-not",
    "under": "Practice",
-   "name": "food, vegetarian and not"
+   "name": "food, vegetarian and not",
+   "has": [
+    "topic/food-and-delivery-in-india"
+   ]
   },
   {
    "id": "axis/practice/yoga-and-meditation",

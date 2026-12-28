@@ -1,7 +1,7 @@
 {
  "about": "Written by \"museum graph:plan\": what of the records goes into the graph database, in the order of schema/graph.json, and what is left out (docs/engineering/05-graph.md).",
  "museum": "hinduism",
- "rev": "f8a7a40ff242abc7",
+ "rev": "0bc3ad2d9c801d26",
  "limits": {
   "nodes": 200000,
   "relationships": 400000,
@@ -11,9 +11,9 @@
   "nodes": 170000,
   "relationships": 340000
  },
- "records": 532,
- "nodes": 346,
- "relationships": 335,
+ "records": 534,
+ "nodes": 348,
+ "relationships": 337,
  "used_percent": {
   "nodes": 0.17,
   "relationships": 0.08
@@ -26,7 +26,7 @@
   "Person": 36,
   "Place": 90,
   "Practice": 1,
-  "Topic": 12,
+  "Topic": 14,
   "Tradition": 62,
   "Work": 19
  },
@@ -44,7 +44,7 @@
   "PARTED_FROM": 2,
   "PART_OF": 11,
   "PASSAGE_OF": 12,
-  "RELATED_TO": 123,
+  "RELATED_TO": 125,
   "SEAT_AT": 15,
   "STUDENT_OF": 2,
   "TEACHER_OF": 1,
@@ -61,8 +61,8 @@
   },
   {
    "name": "people and events",
-   "records": 49,
-   "loaded": 49,
+   "records": 51,
+   "loaded": 51,
    "left_out": 0
   },
   {
