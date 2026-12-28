@@ -721,7 +721,12 @@
   {
    "id": "axis/time/epics-and-early-temples",
    "under": "Time",
-   "name": "epics and early temples"
+   "name": "epics and early temples",
+   "has": [
+    "work/ramayana",
+    "place/thanjavur",
+    "object/cleveland-114251"
+   ]
   },
   {
    "id": "axis/time/the-gupta-age-and-the-puranas",
@@ -1145,12 +1150,20 @@
   {
    "id": "axis/arts/stone-and-bronze-images-from-chola-bronzes",
    "under": "Arts",
-   "name": "stone and bronze images, from Chola bronzes to clay images made for one festival"
+   "name": "stone and bronze images, from Chola bronzes to clay images made for one festival",
+   "has": [
+    "object/cleveland-111811",
+    "object/cleveland-135942"
+   ]
   },
   {
    "id": "axis/arts/painting-pahari-tanjore-pattachitra-madhubani-kalighat-calendar",
    "under": "Arts",
-   "name": "painting: Pahari, Tanjore, Pattachitra, Madhubani, Kalighat, calendar prints"
+   "name": "painting: Pahari, Tanjore, Pattachitra, Madhubani, Kalighat, calendar prints",
+   "has": [
+    "object/cleveland-115988",
+    "object/cleveland-162426"
+   ]
   },
   {
    "id": "axis/arts/carnatic-and-hindustani-music-kirtan-bhajan",
@@ -1170,7 +1183,12 @@
   {
    "id": "axis/life/women-and-children-caste-and-its-opponents",
    "under": "Life",
-   "name": "women and children, caste and its opponents, priests and potters, work, widows, hijra communities, migration, Hindus who do not believe"
+   "name": "women and children, caste and its opponents, priests and potters, work, widows, hijra communities, migration, Hindus who do not believe",
+   "has": [
+    "object/met-264550",
+    "place/thanjavur",
+    "topic/dalit-autobiographies"
+   ]
   },
   {
    "id": "axis/hard-subjects/caste-untouchability-and-the-law",

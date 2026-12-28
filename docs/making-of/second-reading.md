@@ -60,3 +60,11 @@ The comparison used the published Rashtriya Panchang for Saka 1948 and the Telug
 | Nyepi | The Indonesian tourism ministry names the Balinese New Year and explains the day of silence. The Indian calendar does not cover it. |
 
 All four tradition links resolve. Each identifies an example of observance. The almanac and ministry pages are cited for facts. Further accounts of the festivals require sources from the communities that keep them.
+
+## R-07 · Gemini, 28 December 2026
+
+Gemini checked nine packets against their internal source metadata. Codex compared the questions with the catalogues. No person has checked the entries.
+
+The records for the Krishna sculpture, the earrings and the Ramayana pages give a parent accession and separately numbered parts. The parts now link to the larger object. The Met box and Cleveland stele have different holders and accessions. The three Harivamsa folios have individual accession numbers 28.63.1 to 28.63.3.
+
+The date wording for the linga 38246, stele 38143, lintel 38302, tambura 500758 and painting 37856 supports centuries, which now take priority over the catalogue’s numerical limits. The importer retains alternatives such as 1600s or 1700s in the date field. Uncertain names and places remain as the holder states them. The account of a transfer to Cleveland leaves the earlier history open where the catalogue does.
