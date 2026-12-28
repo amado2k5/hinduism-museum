@@ -299,6 +299,27 @@
      "place/india"
     ]
    ]
+  },
+  {
+   "id": "topic/the-rig-veda-and-the-indus-cities",
+   "label": "The Rig Veda and the Indus cities",
+   "kind": "history",
+   "file": "articles/doaj/vedic-ritual.jsonl",
+   "tie": "Suraj Bhan disputes the identification of the Indus civilization with the culture of the Rig Veda.",
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "Suraj Bhan, 2006, abstract of North Indian Protohistory and Vedic Aryans",
+     "url": "https://doaj.org/article/dc2255cac7ad426ab16611807ee909ec"
+    }
+   ],
+   "said": [
+    {
+     "k": "found",
+     "t": "Suraj Bhan describes an argument that the Rig Veda dates to the third millennium BCE and that the Harappan sites show evidence of Vedic rites. He argues that it relies on selected passages and untested interpretations of archaeological finds. He proposes comparing the wider literature and archaeology by date, place and culture.",
+     "s": 0
+    }
+   ]
   }
  ]
 }

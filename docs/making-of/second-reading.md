@@ -94,3 +94,7 @@ The acoustics entry names both temples and limits the findings to the measuremen
 ## Further topics · Gemini, 28 December 2026
 
 The note on Urdu distinguishes the experiences of scholars on the two sides of Partition. The note on food gives the three measures used in the survey and limits the findings to those respondents.
+
+## The Rig Veda and the Indus cities · 28 December 2026
+
+Gemini flagged the broad attribution to archaeologists and readers. The entry now names Bhan and the claim he disputes.
