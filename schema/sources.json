@@ -724,6 +724,24 @@
    "lic": "cc0",
    "url": "https://github.com/metmuseum/openaccess",
    "publisher": "The Metropolitan Museum of Art"
+  },
+  {
+   "id": "source/article-5400daecfe00",
+   "kind": "article",
+   "label": "Multilingual Prayer Practices among Sindhi Hindus in Malaysia: Negotiating Heritage, Identity, and Change",
+   "desc": "Maya Khemlani David, Ameer Ali. Sindh Journal of Linguistics, 2026",
+   "lic": "link-only",
+   "url": "https://doi.org/10.58921/sjl.v4i1.128",
+   "publisher": "Sindh Journal of Linguistics"
+  },
+  {
+   "id": "source/article-3a3112649007",
+   "kind": "article",
+   "label": "For the greater good: Hinduism, selflessness, and social cohesion in South Africa",
+   "desc": "Mathias Y. Shunmugam, Maniraj Sukdaven. Theologia Viatorum, 2024",
+   "lic": "link-only",
+   "url": "https://doi.org/10.4102/tv.v48i1.245",
+   "publisher": "Theologia Viatorum"
   }
  ]
 }
