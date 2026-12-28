@@ -102,3 +102,7 @@ Gemini flagged the broad attribution to archaeologists and readers. The entry no
 ## The Marathas and Vijayanagara · 28 December 2026
 
 Gemini distinguished a poet’s account from the campaign and a festival from the reign of Shivaji. The entries now specify the 2020 festival and attribute the interpretation of collective action to the photographer.
+
+## Calculating the panchanga · 28 December 2026
+
+Gemini examined the introduction and the daily entries in the Rashtriya Panchang. The first reading stopped at PDF page 91. Gemini read the rest of the text in sections through the closing matter, with the last three files resubmitted separately. The text extraction omits chart graphics. The account now specifies the sidereal longitudes and that the almanac gives ending times in Indian Standard Time. The calculation rules on pages v–vi are the basis for the entry.

@@ -1120,7 +1120,10 @@
   {
    "id": "axis/practice/the-calendars-panchanga-and-their-computation",
    "under": "Practice",
-   "name": "the calendars (panchanga) and their computation"
+   "name": "the calendars (panchanga) and their computation",
+   "has": [
+    "topic/reading-the-panchanga"
+   ]
   },
   {
    "id": "axis/practice/pilgrimage-varanasi-the-kumbh-mela-char-dham",
