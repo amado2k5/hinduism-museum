@@ -86,3 +86,7 @@ The dance entry concerns Indian Americans. The study of Govardhan puja concerns 
 ## Further subjects · Gemini, 28 December 2026
 
 The survey concerns Varanasi. The study of asceticism concerns India. The two place links use the places that the authors explicitly name.
+
+## Further topics · Gemini, 28 December 2026
+
+The acoustics entry names both temples and limits the findings to the measurements the authors report. The kolam entry distinguishes the threshold practice from its use in public spaces. The marriage entry describes patterns in the rituals that the study observed in Pokhara.

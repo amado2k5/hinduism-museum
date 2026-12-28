@@ -156,6 +156,95 @@
      "s": 0
     }
    ]
+  },
+  {
+   "id": "topic/temple-sound-at-hampi",
+   "label": "The sound of two temples in southern India",
+   "kind": "art-form",
+   "file": "articles/doaj/hindu-temple-architecture.jsonl",
+   "tie": "The Vijaya Vittala temple in Hampi and the Virupaksha temple in Pattadakal both have a history of musical performance.",
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "Shashank Aswathanarayana, 2025, abstract of Acoustic analysis of two Hindu temples in Southern India",
+     "url": "https://doaj.org/article/38f5ecc2e9104380ac34f8dd830a0536"
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "place/hampi"
+    ],
+    [
+     "related_to",
+     "place/india"
+    ]
+   ],
+   "said": [
+    {
+     "k": "found",
+     "t": "Shashank Aswathanarayana compared the acoustics of the temples. The study reports amplification at low frequencies and differences in the strength and width of resonances.",
+     "s": 0
+    }
+   ]
+  },
+  {
+   "id": "topic/drawing-a-kolam",
+   "label": "Drawing a kolam at the threshold",
+   "kind": "custom",
+   "file": "articles/doaj/kolam.jsonl",
+   "tie": "Varuni Kanagasundaram describes a tradition of Tamil women in southern India and Sri Lanka drawing a kolam on the ground at a threshold.",
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "Varuni Kanagasundaram, 2026, abstract of Crossing Creative Encounters at Thresholds as Pulse of Suburban and Urban Spaces: Diaspora Performing Material Practice of Culture",
+     "url": "https://doaj.org/article/01f8ff17f4304c27a4e1dbede39d4a7a"
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "place/sri-lanka"
+    ],
+    [
+     "related_to",
+     "place/india"
+    ]
+   ],
+   "said": [
+    {
+     "k": "found",
+     "t": "Varuni Kanagasundaram describes women in the Tamil diaspora drawing kolam in public spaces in Australia and Singapore on auspicious days. She also writes about her own practice as a member of the diaspora.",
+     "s": 0
+    }
+   ]
+  },
+  {
+   "id": "topic/weddings-in-pokhara",
+   "label": "Marriage rites in Pokhara",
+   "kind": "custom",
+   "file": "articles/doaj/hindu-marriage.jsonl",
+   "tie": "The study concerns Hindu marriage rites in Pokhara, in the Kaski district of Nepal.",
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "Kharika Parajuli, 2025, abstract of Exploring symmetry concepts through Hindu's weeding rituals: Ethnomathematics and ethnomodelling perspectives",
+     "url": "https://doaj.org/article/0ae507fcf04c4957a475a50d086f5f0c"
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "place/nepal"
+    ]
+   ],
+   "said": [
+    {
+     "k": "found",
+     "t": "Kharika Parajuli drew on the experiences of local participants. The study describes patterns that mirror each other across a line and patterns that repeat when turned or shifted.",
+     "s": 0
+    }
+   ]
   }
  ]
 }
