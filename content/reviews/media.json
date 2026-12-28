@@ -1,0 +1,813 @@
+{
+ "v": 1,
+ "reviewed": [
+  {
+   "id": "media/cleveland-111811",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "85d835f9396358de2787b84afcd12c89fbf73dc25fc2e224e6fb8c47e102d04c",
+   "reason": "Shiva balances on one leg within a ring of flames. One hand holds a small drum, another a flame. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/cleveland-113024",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "1043b933ef608ec127c44761aa49c2c4a929b6d5c8dab08e1458a1c3737849e4",
+   "reason": "A crowned four-armed figure stands on a round base, with a wheel and another emblem raised beside the head. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/cleveland-114251",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "f9ebd344d235f0f6cc7d59efadfc1ce0f4332bb872fae0b7ab8eecfa68013296",
+   "reason": "A single cream sheet carries a column of dark handwriting under a short heading. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/cleveland-114252",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "5c82c4caccf0da41a4708e16d3e01229cb900487466cec0dd5afe513cc92e858",
+   "reason": "Two manuscript pages lie side by side. A band of red and green ornament crosses the writing on the right. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/cleveland-115988",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "550c8f1960e6af7ab987e424d854b20bc1fbde8b176f71248926f31dba355da7",
+   "reason": "Blue-skinned Krishna reclines on a low bed below an arched window. Two women stand behind him. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/cleveland-119692",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "eb8197b035a02330c3d3312547598f805b82e5a69cc40bd7f8ef03c73ef333cb",
+   "reason": "A carved head with closed eyes, a faint smile and a tall patterned headdress. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/cleveland-120411",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "df99d496cbd3e4c17dd8172b3147f228ff3d8e7ccb7b575bb329f326cc5dad3f",
+   "reason": "A standing stone figure with a high knot of hair and a wrapped garment. Both forearms and one lower leg are missing. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/cleveland-122253",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "7685b3fb1501d1a997ec91fd3a07d794037f5d47323dfbba5d456843a5cba37b",
+   "reason": "The standing figure wears a tall crown and a pleated garment. One leg and parts of both arms are missing. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/cleveland-124773",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "01e4e8b59dfa7825a366a38019fe116051703d0509d2ca16830fdc6d0359f1a1",
+   "reason": "A red and gold pendant shows a dark-faced figure in white between two attendants. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/cleveland-130218",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "b92979d96d70960d012d2012cd0d6dca146ba05088b17daf785a21214a92c79b",
+   "reason": "Shiva and Devi sit on a dark hide above a row of flowering trees. Cloud shapes curl around them. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/cleveland-135272",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "ba40ee60240efe800945fef5a3d19b456536466edc7a1e0e22cb897b360f9c2d",
+   "reason": "Shiva dances between two carved pillars, with one leg raised and arms spread out. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/cleveland-135713",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "183a33a82daaf6e8d6a9167e9e4bfbbd08c4ef62a02af96f785de89028c56116",
+   "reason": "A small golden figure of Ganesha sits on a raised seat with one leg hanging down. The photograph shows a catalogue object with no modern casualties or detainees.",
+   "second": {
+    "reader": "ChatGPT 6.3 Astra Pro, image reader",
+    "date": "2026-12-28"
+   }
+  },
+  {
+   "id": "media/cleveland-135716",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "c7f705b3cf1f1d1c17e390c1bfa3602e13d8284a4c37f0ac51090963c85e02b0",
+   "reason": "Two crowned figures sit close together above Garuda in a dark stone relief. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/cleveland-135942",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "4c243cbca7587c7436ec097b0432738513ae56a6de3057bdfb2848fd708466fa",
+   "reason": "A headless stone figure wears a necklace and a decorated belt over a long skirt. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/cleveland-137023",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "67235104a715771c39ab3d5835853669c8cf3a00cca2707cd372bcf9a2057008",
+   "reason": "Vishnu sits above Garuda’s outstretched wings. A fan of serpent heads rises behind him. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/cleveland-137128",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "5550fb76f5762b4af527dbef5a616b6f009179be11465ea77d8eb00ed4411954",
+   "reason": "The elephant-headed figure bends both knees and lifts his trunk toward a raised hand. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/cleveland-138690",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "e99b1d8894d0f82b0eaefc22d080fbb7fd7fe6db7160d10eea82e40040824853",
+   "reason": "Three standing figures wear high crowns. Vishnu, in the middle, is taller than his two companions. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/cleveland-141219",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "39b612021ae0295acdfbf6a52d73bf49bf28b6d2473c8fabbb52b38657c82616",
+   "reason": "An openwork arch surrounds Vishnu and two smaller figures on a stepped base. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/cleveland-141270",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "b33e6b5a9f9ebf13650a57fe79461923d93ea46ce2db5e01035fd37f9d6d1840",
+   "reason": "Shiva and Parvati sit together on a low lotus seat, turning toward one another. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/cleveland-144279",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "a0b4be3a4898b408ab0176d87dbdaca1430ade25ddeeeebaeddcb6bcdea9c310",
+   "reason": "A green metal figure stands before a bull between the three points of a trident. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/cleveland-146973",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "d3252c9e4f72d04bec84da78639ded4d187f6c36a8d221d0210beff2b92ef428",
+   "reason": "A crowned figure in long robes stands on the back of a reclining bull. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/cleveland-147166",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "5cf933dcc9789c00291dd7ff42bdc9c98fbe1eced333107e06c347be5d950374",
+   "reason": "The surviving piece of a stone carving shows Krishna raising one arm above his head. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/cleveland-147449",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "404eb40214160dd928b3fc0685ba61363db9dee71942cf8e7e5dc538e155bff9",
+   "reason": "A lion-faced figure sits cross-legged on a tiered base. One raised hand holds a wheel. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/cleveland-147575",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "aae3cfb0555fd5ec7c11a8923f70b5b6071def87ed5f77cd19e0dc4e913bffa1",
+   "reason": "A face with swept-up hair projects from the top of a tall stone shaft. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/cleveland-147577",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "638eff3cdbde3842c6e0227e65be2c22144039c6febfecbed52cd885aa827ed7",
+   "reason": "A standing figure with raised arms is embossed on a thin rectangular sheet of gold-colored metal. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/cleveland-150996",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "18bc4b1d352b6aa78c87f60a350cade856bbac6ea53bd857e1f26d538bfd8482",
+   "reason": "Durga bends over a buffalo, pressing a weapon into the figure emerging from its body. The photograph shows a catalogue object with no modern casualties or detainees.",
+   "second": {
+    "reader": "ChatGPT 6.3 Astra Pro, image reader",
+    "date": "2026-12-28"
+   }
+  },
+  {
+   "id": "media/cleveland-153386",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "fce3846f814dc32f8dede0f8b7831a52cb45984bff4ee0bd1665a72a109d3ca5",
+   "reason": "A fragment of a reddish figure shows a bare torso and a garment gathered at the waist. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/cleveland-153636",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "2d3a0a2def7e26eb8d08a88b4dc0febf1caea0b53896663463aa1013c993a091",
+   "reason": "Krishna sits in a yellow chair in a green clearing, surrounded by elders and children. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/cleveland-153739",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "961f200bc94eea4bf936d289e72f450c41eae6fa271ee6eeb19ed2890ba6466a",
+   "reason": "Hanuman kneels with both hands raised and his mouth open. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/cleveland-153993",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "a5c81c02270a18a77c034af0e6fa7e9d1719667618b1e641077bddde900dd0d4",
+   "reason": "Two warriors meet with drawn swords among the horses of a chariot battle. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/cleveland-154792",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "b4462baa5ac7b0b4f7294372412e5f55d2e7530a00169dc0ff97867d02445b7a",
+   "reason": "A gold-colored figure stands beneath an arch with a smaller attendant at either side. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/cleveland-155866",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "55f602a31ae21880bc957aa47f27619d0d1c3438b14d61dcab183a7508b085df",
+   "reason": "Hanuman stretches both arms wide and lifts one leg high above the other. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/cleveland-159635",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "45b12b76f2b64c305d0e4acd9bcfa49fac59893d2d83b075f47b97471e27f86f",
+   "reason": "Small figures, animals and trees fill a cloth bordered by colorful flowers. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/cleveland-162426",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "211df49f3a3a345e5dd0198fc8f3349488de3516ace401d307fe964f5ec23314",
+   "reason": "The four-armed figure has a human upper body and a long, curving fish tail. The photograph shows a catalogue object with no modern casualties or detainees.",
+   "second": {
+    "reader": "ChatGPT 6.3 Astra Pro, image reader",
+    "date": "2026-12-28"
+   }
+  },
+  {
+   "id": "media/cleveland-162857",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "09f5711a097a99a2808676b6dbbbfae5d9205131e06d813f088fb2c35ad62d2a",
+   "reason": "Women surround Krishna beneath trees. A second scene below shows two figures seated by water. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/cleveland-164467",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "4711efb02c27fb00111d680abb7edaa669341c0b72595b3246798562921cdd1b",
+   "reason": "A blue figure holds a trident in front of a spotted bull, surrounded by bright flowers. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/cleveland-169268",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "bd7d8153e9dcdeb87f81065a23b89c2ab7d97ee14fae5287b0346d1e5da92f58",
+   "reason": "Boar-headed Varaha lifts a small figure beside his snout. A ring frames his head. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/cleveland-170075",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "d29ba1314007de98d59bed69b544ece7b131e914f4e154e8b1dfb6c905d5ac45",
+   "reason": "A carved head with a high knot of hair and downcast eyes stands on a black block. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/cleveland-170893",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "1c70a91c8ba6803f84152927e7969526dfbde09c198dc1007098a7fe96ece64d",
+   "reason": "Figures gather beneath trees under a dark sky. Cattle graze beside a winding stream. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/cleveland-447779",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "2a135563e308db99894057ee2d04691c5a0e479d0d9638485b32263569c9fc15",
+   "reason": "A narrow strip of painting shows a group of figures at the left and fine outlines across the rest. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/cleveland-454739",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "5c5d24ce89cf0edad07f5fff7706f7ed7267a9a5a2c5b56ec42aa3b56fded026",
+   "reason": "A carved hand rests at the top of a broken slab of pale stone. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/cleveland-94681",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "859a52ebd3d6380b72a724e54f950605a60536dc2837659c23ac6eda32fee40e",
+   "reason": "Two gold earrings with blue, red and green inlays have different drops at their tips. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/cleveland-94682",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "570e10cf6126701112c1ec977935ab908259f38a8b37155fc80aaea57f921318",
+   "reason": "A gold earring with a winged figure below a smaller green figure and a pearl drop. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/cleveland-94773",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "d1b9e93f4bb55d1b849dedc5be32e9aeb75426132c455c7e418e70e9e3b4bdaf",
+   "reason": "A small green figure sits among colored stones above a fringe of pearls and gold leaves. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/cleveland-95449",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "23bf490b4cf551ce88859ffdef6c95de2f66dadfb0cc964a7b41fd260b4aad2b",
+   "reason": "Gold figures and scrolling vines fill a green rectangle above two dangling teardrops. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/cleveland-95470",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "7131c2219f46ce257e9da7a4fb034a923dcdd782163f54b32c0d1c1acb7e6f4a",
+   "reason": "A square cloth shows a temple surrounded by smaller shrines, with a border of colored flowers. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/cleveland-96665",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "1d68808b291da6b31804418c7b3a9c9c86a375b1ef5c75649a78f636173835e4",
+   "reason": "A dancing figure in relief fills a dark leaf-shaped amulet. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-264539",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "e43fdc26a0a7ef7ae63dba1e9a5db3f80aba7dba02f32564404f4456e48f15bf",
+   "reason": "Two women stand behind a woman seated in a chair. A fourth sits on the ground beside her. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-264550",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "0de326b40a05413b661b97e3177db0908a7d033f249ec2c9986d5e6394587911",
+   "reason": "Two women wearing bracelets and necklaces stand before a painted backdrop of palm trees. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-266095",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "f22093e86de9f17a4b13123a2b029dd0bed5915af56202fc1ebe14c0b8167933",
+   "reason": "A tall decorated temple car with a canopy at the top towers over people standing beside its wheels. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-327831",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "3b4e9d7817d6cf5e21c90ef1ba90afcd94fc3d3c9768fe619c21725c6a81af22",
+   "reason": "Two painted figures are faintly visible on a worn square panel. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-327832",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "698bb7531030ad3d2e4f8c44df38593ed4c580bb495445656a12feb349a358a0",
+   "reason": "A figure with several faces and raised hands survives on a broken reddish panel. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-37427",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "62bef2a78e3df9dcd7dd496ada114b395832ed97fe4dc307f5fb29f61d001ca6",
+   "reason": "A jeweled face and layered wings form a sharply pointed gold-colored ornament. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-37797",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "ae32d2bb7cb108bae57db84ff1cff47a9f15acb96016feb6c6669f8b4c967e08",
+   "reason": "Three seated figures appear in pale circles across a narrow red manuscript cover. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-37815",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "c67f860e12afc32b60a9e0b0f8febffc2d6a5d75372044cba8c8c2ebf3071f48",
+   "reason": "A red-bordered page shows three figures beneath a palace balcony, with lines of writing above. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-37856",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "2b9dcf4fecbeee9e9185bd38df283e180bf8af5ebf204c935bdafa956debbe91",
+   "reason": "A black-and-white scene shows figures on a garden path between a fountain and a stairway. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-37862",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "cb8eac559ee37a69b355acb4965f010abacf1bf56ee6028bc8b0cb3129389a68",
+   "reason": "A blue figure in yellow sits on a low seat under a canopy and speaks to a man standing nearby. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-38131",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "70d592a1b6affa9905e4a85b9d38ff02b75640ad109169991c988ac485e41c52",
+   "reason": "Bands of dark ornament and tiny figures cover the outside of a white conch shell. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-38136",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "f50cbdc06043a8a5f5f4be29890f64cc2162489f6fa9f2d0990e1c56364d13c9",
+   "reason": "A central figure with one hand raised stands between two smaller figures in a stone relief. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-38137",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "25ef97bb873c0a372332086a5a5a9e0cc2c372b987720a4475ed438aaaf0e635",
+   "reason": "A crowned figure stands in an oval recess in a stone pillar, above a small carved animal. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-38143",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "c7a5ccf5115aac296faa035f865269f17bb67b51efbbc5a5f422e661bf967c0f",
+   "reason": "A dark stone slab shows a standing figure framed by elaborate carving and smaller attendants. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-38174",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "5c18f9c93b4033f22e49cd508e972aae94d5c61c50ac1bc93c4d37b4cbb4406c",
+   "reason": "A small face is carved near the rounded top of a tall, many-sided stone shaft. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-38180",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "f96b7129b659d2e5812f39eb48232cef2ee0bcd91d6cb2c2c47c8efce471c216",
+   "reason": "A rectangular stone block has a recessed carving of a figure facing a large animal. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-38246",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "d6764b07f8458c08bb5786a2629747b78b436b91c05f070e6d5fba01e56c8177",
+   "reason": "A face with a necklace and elaborate hair is carved on a rounded stone pillar. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-38251",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "8e2c332c3959136fa78fe9358f809b69812c9c8b32a855938eb93fd702987c83",
+   "reason": "A crowned figure with animal heads on either side raises one hand before a ring of smaller figures. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-38254",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "6fdb6a1e94a3ba901e6685c46aca2246bd7a7a11002326b5a2b2e0fb4b5abfbe",
+   "reason": "A face in profile with a large round earring projects from a polished green stone. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-38271",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "405081288e7165077b0745304d0862d28c5549cf0c4625a85817798c7cdd3ab5",
+   "reason": "A headless standing figure wears layered jewellery and a belt over a pleated garment. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-38302",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "f4cc8db79ec6766c223a71c785d7504bbd8520aeb9c90345a6a4e2cc46e475a7",
+   "reason": "A tiny seated figure occupies the center of a carved lintel with curling leaves on either side. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-38532",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "814493f87db6db19ad6716a9327292d827ef04f18d3cfa5a7e10f4759be589d7",
+   "reason": "A stone spout ends in a carved animal head with an open mouth. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-38538",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "ba206d55c907cadd3477f50c3bcd58f7ef45aa8d90638d88e0c5c786669188a4",
+   "reason": "A thin gold-colored face with wide eyes and a small hole at either temple. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-38539",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "b8442396ff01117f41dce4cd9017de2a95b127bd7343ab471da11f66e0ac7ef3",
+   "reason": "A pale rectangular plaque shows three standing figures beneath a canopy of leaves. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-38593",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "ec40696ac742f3ec4d9abf92b66c2e8ddea2870c4807bd3497cb1d016fa504a1",
+   "reason": "A weathered head with a small smile and tall cylindrical headdress. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-38620",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "edef10c81460046c692b02a083c423b93724f5de441d461d3636408673f4f4d0",
+   "reason": "Three faces look in different directions, with a fourth crowned head above them. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-38650",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "d3432a6ca4105a5d245b59acf35dea7915bb9272b1afcfc15561c74828df755e",
+   "reason": "A small bust and its hollow mold stand side by side. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-38800",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "4b8314cc10faef645e124a222e24178faee808af337d7c229c2891d044d97966",
+   "reason": "A bearded face with piled hair emerges from a rough stone block. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-38905",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "1f82c4ff0a6b024fac11370a181325a4cb665f93c941b423c36371cd966f723f",
+   "reason": "A golden face with a third eye and a high knot of hair rests above a broad collar. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-38930",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "a4d8c5382ef7bd530832472028e33475afcdbb6839c73d6a1c4fe148d15f2fee",
+   "reason": "Two figures sit together on a stepped base inside a circular arch. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-39003",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "4afde4c33c6149a8edecf90a94bfa5c40f4b3bd20ebffada4342f216b022a7ad",
+   "reason": "A seated elephant-headed figure holds several objects in its hands. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-39083",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "8b8f7a092b15e00c2ce8ad02942e2392b6467f53ab109bd7dbf3d8386efc9b97",
+   "reason": "An elephant-headed figure decorates the top of a short, ridged handle. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-39170",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "0bd6d6f2dd89fb6dfa69c120dbb0bdcf8fbf52a07456ef0a19f5b71c7b5dda62",
+   "reason": "A standing figure with a fan of shapes behind the head is flanked by two smaller attendants. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-39325",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "532fbae86bf6afa61270111e3e1af817dcd695871ff6437692fbfe5f2fe1b332",
+   "reason": "A standing figure in a tall crown holds one open hand out in front of her. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-39359",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "8bed6841534a89bb84b5cd27d52ce62669cd9d8aa2ed7e38babfeb310b538f86",
+   "reason": "A fierce face with a third eye projects from a cylindrical cover, with two profiles at the sides. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-39361",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "79f9b56ead856f3b662628632e96d78dabb202df250a3a6aa9f3d8d00b9adf48",
+   "reason": "Small figures decorate a gold-colored sword handle with an upward-curving guard. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-39365",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "074ac471eb62f1fa69dd7e5bbcd0caa88114bb707c986c7742af061b23647568",
+   "reason": "A face with an ornate headdress, large round earrings and a beaded necklace fills a dark plaque. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-39601",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "e9611c6ac711ed5371085e648561789d1ffe9bfa1e6a5cdaadee04f8453db59e",
+   "reason": "A figure inside an open ring stands above smaller figures beneath a pointed crest. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-448183",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "fa24f7f228f2460ff6bdcddad08b2c61e1f72c55469d873a917d54f1ee79854d",
+   "reason": "Krishna stands beneath the lifted mountain at the center of a crowd of villagers and cattle. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-448184",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "de207d44727b4139130ad350e08c7be3704b41a1ae7b7098ebde123c41cf3860",
+   "reason": "Armed figures fight below a rocky hillside, where Krishna stands in yellow. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-448185",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "9e5ac50c1962433a4545f1b665ee47d0e6d887d9dbf60cd4ce5a1a7deea814fa",
+   "reason": "A battle fills the page with horses, chariots and fighters in bright clothes. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-451316",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "fb55a1d0c06b56b6e9751ccb93bb89e64a2621c4dd2a0a131e95813bc5b6a4c1",
+   "reason": "A warrior raises a club above a fallen opponent between two blocks of writing. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-451960",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "7c3ec8c7b541661392e33e765a7cbab285d4b2a968445c04ac29a7ba95bd6e6b",
+   "reason": "Two men meet above a walled city, with a pavilion among clouds at the upper right. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-454739",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "7c20538520276052d89b1adb91878aafecf99b4f9dcc65663cf93b6aeb0a2078",
+   "reason": "A long box has a painted scene of figures among trees, framed by red and green borders. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-49738",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "a8a598bd6aeebaeea65761a2742d60a63aa14703c1bcf534e48328b553936a0c",
+   "reason": "A small golden figure sits within a rounded, decorated clip. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-49739",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "6f9fbd4a1d69ca0a83d12f79eeb84134ba5c52353e75fb024f570e17f4b2f016",
+   "reason": "A face surrounded by curled ornaments fills a small gold clip. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-49755",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "d752b52b5aee7105eb8bb9de8fe022a322e61f064771a5335cbf040c795e5daa",
+   "reason": "A tiny gold figure with a pointed headdress sits with one knee raised. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-500758",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "240c684fb4bfeb7460e85fda1a834973f767fc72d0bdba19ac5ee7bc77fbd820",
+   "reason": "The long red neck and round body of the tambura bear painted figures and ornamental borders. The photograph shows a catalogue object with no modern casualties or detainees.",
+   "second": {
+    "reader": "ChatGPT 6.3 Astra Pro, image reader",
+    "date": "2026-12-28"
+   }
+  },
+  {
+   "id": "media/met-54489",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "a4b8c11e8c18ff72e634c5c66b87a48d67ba3e686b6b2a9a8c64e73bc338f74e",
+   "reason": "A crowned face with a boar’s head projecting from one side. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-688471",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "24c9874eebb329130b88948c8c7ecb4fd8c21377e2c721c53efa61baf8f3ada1",
+   "reason": "A figure with six arms stands on a lotus beneath curtains, holding a flute, bow and water pot. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-72701",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "d54f346131968b313e54eeb27266b16250de059e57319aa43c30fb581c553238",
+   "reason": "Four intricately painted figures appear in a row on a red book cover. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-78257",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "6f6085bd371c2535c62fe58905d6e7b1634bf1a70c05366bb43055a800380555",
+   "reason": "Kali stands over a reclining figure, wearing a garland of heads. Red text frames the scene. The photograph shows a catalogue object with no modern casualties or detainees."
+  }
+ ]
+}

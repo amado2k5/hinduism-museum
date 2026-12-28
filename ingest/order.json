@@ -13,6 +13,12 @@
    "list": "places"
   },
   {
+   "name": "pictures",
+   "run": "selected",
+   "stage": "objects",
+   "list": "pictures"
+  },
+  {
    "name": "first",
    "run": "selected",
    "stage": "objects",
