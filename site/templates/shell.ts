@@ -29,7 +29,7 @@ ${findForm({ label: 'Begin with a name or a place', placeholder: 'Begin with a n
 ${p.main.s.includes('class="land"') ? DOTS : ''}${p.own ? p.main : h`<div class="plain-page">${p.main}</div>`}
 </main>
 <footer class="site-foot">
-<p class="far">${[...f.lists, f.names, ...(f.sounds ? [f.sounds] : []), ...(f.support ? [f.support] : [])].map(([href, words]) => h`<a href="${href}">${words}</a> `)}</p>
+<p class="far">${[...f.lists, f.names, ...(f.sounds ? [f.sounds] : []), ...(f.support ? [f.support] : []), ...(f.shop ? [f.shop] : [])].map(([href, words]) => h`<a href="${href}">${words}</a> `)}</p>
 <p>${f.unchecked} ${links(f.about)}</p>
 <p>Jainism and Sikhism are religions of their own, and so are the religions of many Adivasi peoples. They are not told here as parts of Hinduism.</p>
 <p>${f.email ? h`<a href="mailto:${f.email}">${f.email}</a> · ` : ''}<a href="${f.code[0]}" rel="external">${f.code[1]}</a></p>
