@@ -35,8 +35,8 @@ ${f.rows.map((r) => h`<div class="verse" data-seg="${r.ref}" id="${anchor(r.ref)
     scripts.map((o) => h`<p class="line" data-in="script:${o.e.id}" dir="${o.e.dir}"><span lang="${o.e.lang}">${r.cells[o.i] ?? ''}</span></p>`)}${
     told.map((o) => h`<p class="tr" dir="${o.e.dir}"><span class="tag">${tongue(o.e)}${o.e.translator ? ` by ${o.e.translator}` : ''}</span> <span lang="${o.e.lang}">${r.cells[o.i] ?? ''}</span></p>`)}</div>`)}
 ${f.apart.map((e) => h`<article data-version="${e.id}" data-align="none" data-cite="${citeOf(e)}"><h3>${tongue(e)}</h3><p class="note">${versionLine(e)} A parallel text: nothing is matched verse by verse.</p>${e.lines.map(([ref, words]) => h`<p><span class="meta">${ref}</span> <span lang="${e.lang}" dir="${e.dir}">${words}</span></p>`)}</article>`)}
-<ul class="heads">${heads}</ul></div>
-<details class="care"><summary>The editions, and what each says of its rights</summary>${editions(f.alike)}</details>${readerNotes(x)}`;
+${heads.length ? h`<ul class="heads">${heads}</ul>` : ''}</div>
+${f.alike.length ? h`<details class="care"><summary>The editions, and what each says of its rights</summary>${editions(f.alike)}</details>` : ''}${readerNotes(x)}`;
 }
 
 /** A sentence that belongs to someone: a word, a name, and a line over the words whose shape is its kind. */
