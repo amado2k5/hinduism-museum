@@ -245,6 +245,60 @@
      "s": 0
     }
    ]
+  },
+  {
+   "id": "topic/urdu-studies-after-partition",
+   "label": "The study of Hinduism in Urdu after Partition",
+   "kind": "history",
+   "file": "articles/doaj/hindus-in-pakistan.jsonl",
+   "tie": "The study concerns the effect of the partition of British India on writing about Hinduism in Urdu.",
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "Dr. Muhammad Akram, 2020, abstract of The Impact of the Partition of India on the Study of Hinduism in the Urdu Language",
+     "url": "https://doaj.org/article/e99ededa06954db6b2de5b942e11611c"
+    }
+   ],
+   "said": [
+    {
+     "k": "found",
+     "t": "Muhammad Akram argues that some Hindu scholars became less willing to write about Hinduism in Urdu. He says that Muslims in Pakistan had fewer opportunities to meet Hindus and less access to Hindi and Sanskrit sources. He reports a sharp decline in writing on Hinduism in Urdu.",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "place/pakistan"
+    ]
+   ]
+  },
+  {
+   "id": "topic/food-and-delivery-in-india",
+   "label": "Food choices and online orders in India",
+   "kind": "custom",
+   "file": "articles/doaj/hindu-vegetarianism.jsonl",
+   "tie": "A survey in India compared the food-ordering habits of vegetarians and others.",
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "Samuel Kwabena Chaa Kyire, 2026, abstract of Food preferences, religion and online food delivery behaviour in India",
+     "url": "https://doaj.org/article/187c5a52ebea49ac8f79b0aee2119088"
+    }
+   ],
+   "said": [
+    {
+     "k": "found",
+     "t": "Samuel Kwabena Chaa Kyire reports a survey of 507 people. Vegetarian respondents were less likely to use online delivery, ordered less often and used fewer platforms. The statistical test found no significant interaction between diet and religion.",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "place/india"
+    ]
+   ]
   }
  ]
 }

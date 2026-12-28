@@ -90,3 +90,7 @@ The survey concerns Varanasi. The study of asceticism concerns India. The two pl
 ## Further topics · Gemini, 28 December 2026
 
 The acoustics entry names both temples and limits the findings to the measurements the authors report. The kolam entry distinguishes the threshold practice from its use in public spaces. The marriage entry describes patterns in the rituals that the study observed in Pokhara.
+
+## Further topics · Gemini, 28 December 2026
+
+The note on Urdu distinguishes the experiences of scholars on the two sides of Partition. The note on food gives the three measures used in the survey and limits the findings to those respondents.
