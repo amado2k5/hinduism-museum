@@ -114,3 +114,11 @@ Gemini confirmed the interview sample and distinguished the South African author
 ## The Indus cities · 28 December 2026
 
 Gemini read the two complete UNESCO listings. It flagged the conflicting descriptions of fired and unfired bricks at Moenjodaro and the interpretation of the memorials at Dholavira. I kept the later stupa separate from the early settlement and attributed the interpretation of the cemetery to the listing.
+
+## Ramayan and Mahabharat on Doordarshan · 1 January 2027
+
+Gemini read both announcements through their closing paragraphs. It flagged the channel discrepancy in the April notice and the reported rating for Ramayan. I checked both against the original and distinguished the rating from an audience count.
+
+## Lanka Dahan · 1 January 2027
+
+Gemini read the festival notes through the close of Wadia’s recollection. It confirmed the double role, the special effects and the account of the village audience. I attributed the recollection to Wadia as quoted by Dungarpur.

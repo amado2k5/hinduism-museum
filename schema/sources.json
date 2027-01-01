@@ -758,6 +758,33 @@
    "url": "https://whc.unesco.org/en/list/1645/",
    "lic": "read-only",
    "publisher": "UNESCO World Heritage Centre"
+  },
+  {
+   "id": "source/pib-1610446",
+   "kind": "web-page",
+   "label": "India Watches DD, India Fights Corona",
+   "desc": "Ministry of Information and Broadcasting, 2 April 2020",
+   "publisher": "Press Information Bureau",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1610446&lang=2&reg=48",
+   "lic": "link-only"
+  },
+  {
+   "id": "source/pib-1609384",
+   "kind": "web-page",
+   "label": "Doordarshan set to bring back Golden Era of television",
+   "desc": "Ministry of Information and Broadcasting, 30 March 2020",
+   "publisher": "Press Information Bureau",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1609384&lang=2&reg=48",
+   "lic": "link-only"
+  },
+  {
+   "id": "source/lanka-dahan",
+   "kind": "web-page",
+   "label": "Lanka Dahan",
+   "desc": "Shivendra Singh Dungarpur. Film notes for the 1917 film by Dhundiraj Govind Phalke.",
+   "publisher": "Il Cinema Ritrovato",
+   "lic": "link-only",
+   "url": "https://ilcinemaritrovato.it/en/film/lanka-dahan/"
   }
  ]
 }
