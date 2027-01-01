@@ -595,6 +595,32 @@
     }
    ],
    "unfiled": "The original is cited by section."
+  },
+  {
+   "id": "topic/nataraja-returns",
+   "label": "Four returns of Nataraja images to India",
+   "kind": "history",
+   "tie": "The Indian ministry lists four Nataraja images returned from abroad.",
+   "x": {
+    "s": {
+     "tie": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/india-antiquities-2016",
+     "loc": "Table 1, entries 2, 4, 5 and 14",
+     "url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=141125"
+    }
+   ],
+   "said": [
+    {
+     "k": "found",
+     "s": 0,
+     "t": "The list names Sivapuram, Tiruvilakkadi and Pathur as places of origin."
+    }
+   ],
+   "unfiled": "The text is cited by section."
   }
  ]
 }
