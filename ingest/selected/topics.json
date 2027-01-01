@@ -569,6 +569,32 @@
      "tie": 0
     }
    }
+  },
+  {
+   "id": "topic/india-republic",
+   "label": "The Constitution of India and religious life",
+   "kind": "history",
+   "tie": "The Constitution of India sets out rights of conscience and rules for religious institutions.",
+   "x": {
+    "s": {
+     "tie": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/india-constitution-2026",
+     "loc": "Preamble and Articles 25, 26 and 394",
+     "url": "https://www.legislative.gov.in/static/uploads/2025/07/a9a17323c7cf9baa66a29fa8887e5c3e.pdf"
+    }
+   ],
+   "said": [
+    {
+     "k": "found",
+     "s": 0,
+     "t": "Articles 25 and 26 describe religious freedom and the powers of religious denominations."
+    }
+   ],
+   "unfiled": "The original is cited by section."
   }
  ]
 }
