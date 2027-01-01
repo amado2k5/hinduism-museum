@@ -130,3 +130,7 @@ Gemini read Srinivas Reddy’s article through part of page 242 from the web cop
 ## The Constitution of India and religious life · 1 January 2027
 
 Gemini read all seven parts of the English Constitution. The combined reading of the draft reached page 139. A separate reading confirmed Article 394 on page 252. I checked the exceptions to the date of commencement, the preamble amendments and the specific scope of Article 25(2)(b).
+
+## Nataraja images · 1 January 2027
+
+Gemini read both tables of the Indian ministry’s reply and the full National Gallery of Australia feature, then checked the draft. I checked the four entries and the repeated entry for the Australian return. The account attributes the descriptions of the 2014 return to their respective institutions. The wider subject of stolen temple images remains open.

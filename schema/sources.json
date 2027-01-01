@@ -803,6 +803,24 @@
    "publisher": "Government of India",
    "desc": "Legislative Department, Ministry of Law and Justice, Government of India.",
    "url": "https://www.legislative.gov.in/static/uploads/2025/07/a9a17323c7cf9baa66a29fa8887e5c3e.pdf"
+  },
+  {
+   "id": "source/india-antiquities-2016",
+   "label": "Recovery of Stolen Antiquities from India",
+   "kind": "web-page",
+   "lic": "link-only",
+   "publisher": "Press Information Bureau, Government of India",
+   "desc": "Ministry of Culture, written reply to the Lok Sabha, 25 April 2016.",
+   "url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=141125"
+  },
+  {
+   "id": "source/nga-returning-gods",
+   "label": "Returning the Gods",
+   "kind": "web-page",
+   "lic": "link-only",
+   "publisher": "National Gallery of Australia",
+   "desc": "The gallery’s account of the provenance and return of works from its collection.",
+   "url": "https://nga.gov.au/stories-ideas/returning-the-gods/"
   }
  ]
 }
