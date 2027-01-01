@@ -808,7 +808,10 @@
   {
    "id": "axis/time/the-republic",
    "under": "Time",
-   "name": "the Republic"
+   "name": "the Republic",
+   "has": [
+    "topic/india-republic"
+   ]
   },
   {
    "id": "axis/time/today",

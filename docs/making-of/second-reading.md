@@ -126,3 +126,7 @@ Gemini read the festival notes through the close of Wadia’s recollection. It c
 ## Maya Bazaar and Sasirekha · 1 January 2027
 
 Gemini read Srinivas Reddy’s article through part of page 242 from the web copy. I supplied pages 242–248 separately and Gemini confirmed the final reference on page 248. It located the play on page 245 and the comparison of disguises on page 246. I checked the publication and film dates on pages 240–241 and retained Reddy’s uncertainty about the immediate source of the adaptation. The wider subject of film and television epics stays open.
+
+## The Constitution of India and religious life · 1 January 2027
+
+Gemini read all seven parts of the English Constitution. The combined reading of the draft reached page 139. A separate reading confirmed Article 394 on page 252. I checked the exceptions to the date of commencement, the preamble amendments and the specific scope of Article 25(2)(b).
