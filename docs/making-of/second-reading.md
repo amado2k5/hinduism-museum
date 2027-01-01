@@ -122,3 +122,7 @@ Gemini read both announcements through their closing paragraphs. It flagged the 
 ## Lanka Dahan · 1 January 2027
 
 Gemini read the festival notes through the close of Wadia’s recollection. It confirmed the double role, the special effects and the account of the village audience. I attributed the recollection to Wadia as quoted by Dungarpur.
+
+## Maya Bazaar and Sasirekha · 1 January 2027
+
+Gemini read Srinivas Reddy’s article through part of page 242 from the web copy. I supplied pages 242–248 separately and Gemini confirmed the final reference on page 248. It located the play on page 245 and the comparison of disguises on page 246. I checked the publication and film dates on pages 240–241 and retained Reddy’s uncertainty about the immediate source of the adaptation. The wider subject of film and television epics stays open.
