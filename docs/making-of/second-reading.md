@@ -129,7 +129,7 @@ Gemini read Srinivas Reddy’s article through part of page 242 from the web cop
 
 ## The Constitution of India and religious life · 1 January 2027
 
-Gemini read all seven parts of the English Constitution. The combined reading of the draft reached page 139. A separate reading confirmed Article 394 on page 252. I checked the exceptions to the date of commencement, the preamble amendments and the specific scope of Article 25(2)(b).
+I supplied the English Constitution in seven sections and asked Gemini to check selected passages. Its replies establish those checks. Full reading remains unverified. The combined reading of the draft reached page 139. A separate reading confirmed Article 394 on page 252. I checked the exceptions to the date of commencement, the preamble amendments and the specific scope of Article 25(2)(b).
 
 ## Nataraja images · 1 January 2027
 
